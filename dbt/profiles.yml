@@ -1,0 +1,19 @@
+vnjobs:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      # Relative paths are anchored at the project root (the parent of this directory),
+      # matching vnjobs.config.warehouse_path().
+      path: >-
+        {%- set db = env_var('VNJOBS_DB', '') | trim or 'data/warehouse.duckdb' -%}
+        {%- if modules.re.match('^([A-Za-z]:|[/\\\\])', db) -%}
+        {{ db }}
+        {%- else -%}
+        {{ flags.PROFILES_DIR }}/../{{ db }}
+        {%- endif -%}
+      threads: 4
+      settings:
+        memory_limit: 2GB
+        threads: 4
+        temp_directory: "{{ flags.PROFILES_DIR }}/../data/work/duckdb_tmp"

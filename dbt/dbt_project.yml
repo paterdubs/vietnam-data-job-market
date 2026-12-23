@@ -1,0 +1,6 @@
+name: vnjobs
+version: "0.1.0"
+profile: vnjobs
+
+flags:
+  send_anonymous_usage_stats: false
