@@ -4,7 +4,7 @@ import argparse
 import sys
 from collections.abc import Callable, Sequence
 
-from vnjobs import VnjobsError, config
+from vnjobs import VnjobsError, config, ingest
 
 Handler = Callable[[], None]
 
@@ -22,6 +22,7 @@ HELP: dict[str, str] = {
 # A command is implemented by replacing its ``None`` with a function that takes no
 # arguments and raises ``VnjobsError`` on an expected failure.
 HANDLERS: dict[str, Handler | None] = {name: None for name in PIPELINE}
+HANDLERS["ingest"] = ingest.run
 
 
 def build_parser() -> argparse.ArgumentParser:

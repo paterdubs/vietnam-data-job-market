@@ -23,6 +23,12 @@ DEFAULT_WAREHOUSE = DATA_DIR / "warehouse.duckdb"
 DUCKDB_MEMORY_LIMIT = "2GB"
 DUCKDB_THREADS = 4
 
+DOWNLOAD_USER_AGENT = "vnjobs/0.1"
+DOWNLOAD_TIMEOUT_SECONDS = 60.0  # per socket operation, not for the whole file
+DOWNLOAD_ATTEMPTS = 4
+DOWNLOAD_BACKOFF_SECONDS = 2.0  # doubles after every failed attempt
+DOWNLOAD_CHUNK_BYTES = 1024 * 1024
+
 
 def warehouse_path() -> Path:
     """Return the DuckDB file named by ``VNJOBS_DB``, relative paths anchored at the root."""
@@ -43,6 +49,11 @@ class SourceFile:
     filename: str
     sha256: str
     rows: int
+    url: str
+
+
+def _hugging_face_url(repository: str, revision: str, filename: str) -> str:
+    return f"https://huggingface.co/datasets/{repository}/resolve/{revision}/{filename}"
 
 
 @dataclass(frozen=True)
@@ -60,14 +71,33 @@ POSTINGS_FILE = SourceFile(
     filename="tinix.parquet",
     sha256="4d5e11b58490edc40900386986de71e844cd9f0f3a5fc714418747f66462f834",
     rows=606_878,
+    # A commit rather than "main", so that the bytes behind the URL cannot change.
+    url=_hugging_face_url(
+        "tinixai/vietnamese-job-descriptions",
+        "679c3a17347ff6ce769d9bf510c122a087493cf6",
+        "data.parquet",
+    ),
 )
 VIETJOBS_FILE = SourceFile(
     filename="VietJobs.csv",
     sha256="85862b06fda4e814fe0c1d8622f173d189c92758345f77df16d1232d0c49d477",
     rows=48_092,
+    url=_hugging_face_url(
+        "dinhieufam/VietJobs", "ea140511b77935704e93d21c2973b72f46d48902", "VietJobs.csv"
+    ),
 )
 # Rows repeating an earlier (job_title, description, requirements_text).
 VIETJOBS_DUPLICATE_ROWS = 10_677
+
+# World Bank revises this series, so it is checked by structure instead of by SHA-256.
+CPI_FILENAME = "cpi_vnm.json"
+CPI_COUNTRY = "VNM"
+CPI_INDICATOR = "FP.CPI.TOTL.ZG"
+CPI_URL = (
+    f"https://api.worldbank.org/v2/country/{CPI_COUNTRY}/indicator/{CPI_INDICATOR}"
+    "?format=json&date=2021:2025"
+)
+CPI_REQUIRED_YEARS = (2022, 2023, 2024, 2025)
 
 POSTINGS_BY_YEAR: Mapping[int, YearControl] = MappingProxyType(
     {
