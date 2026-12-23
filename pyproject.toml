@@ -1,0 +1,28 @@
+[project]
+name = "vnjobs"
+version = "0.1.0"
+description = "Vietnam data and AI job market analysis, 2022-2026"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "duckdb",
+    "joblib",
+    "pandas",
+    "plotly",
+    "pyarrow",
+    "pyyaml",
+    "scikit-learn",
+    "streamlit",
+]
+
+[dependency-groups]
+dev = [
+    "dbt-core>=1.12,<2",
+    "dbt-duckdb>=1.12,<2",
+    "pytest",
+    "pytest-cov",
+    "ruff",
+    "statsmodels",
+]
+
+[tool.uv]
+package = false
