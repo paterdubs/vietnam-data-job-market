@@ -55,6 +55,23 @@ def short_answer(
     st.caption(scope)
 
 
+def path_answer(steps: Sequence[tuple[str, str]], headline: str, detail: str, scope: str) -> None:
+    """A short answer that is a sequence: ``steps`` are (name, what it gives) in order."""
+    with st.container(key="answer"):
+        st.caption("TRẢ LỜI NGẮN")
+        with st.container(gap="xsmall"):
+            for index, (name, note) in enumerate(steps):
+                row = st.container(
+                    horizontal=True, vertical_alignment="bottom", key=f"answer-step-{index}"
+                )
+                with row:
+                    st.markdown(f"**{index + 1}\\. {name}**", width="content")
+                    st.caption(note, width="content")
+        st.subheader(headline, anchor=False)
+        st.markdown(detail)
+    st.caption(scope)
+
+
 def figure(title: str, note: str, chart, rows: pd.DataFrame) -> None:
     """A chart titled with its conclusion, plus the same numbers as a table.
 

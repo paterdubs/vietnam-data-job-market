@@ -17,6 +17,8 @@ from vnjobs import config
 
 APP = str(config.PROJECT_ROOT / "app" / "Home.py")
 PAGES = {
+    "roadmap": "app_pages/my_roadmap.py",
+    "salary": "app_pages/salary.py",
     "overview": "app_pages/overview.py",
     "roles": "app_pages/roles.py",
     "skills": "app_pages/skills.py",
@@ -46,7 +48,7 @@ def open_page(page: str, **query: str) -> AppTest:
     app = AppTest.from_file(APP, default_timeout=30)
     app.query_params.update(query)
     app.run()
-    if page != "overview":
+    if page != "roadmap":
         app.switch_page(PAGES[page])
         app.query_params.update(query)
         app.run()
@@ -71,7 +73,7 @@ def assert_clean(app: AppTest) -> None:
 def published_copy(tmp_path, monkeypatch):
     """A copy of the published tables that a test may damage."""
     folder = tmp_path / "published"
-    shutil.copytree(PUBLISHED, folder, ignore=shutil.ignore_patterns("*.joblib", "*.parquet"))
+    shutil.copytree(PUBLISHED, folder)
     monkeypatch.setattr(config, "PUBLISHED_DIR", folder)
     return folder
 
@@ -257,6 +259,8 @@ def test_every_page_shows_the_full_menu(page):
 
     assert_clean(app)
     assert [link.proto.label for link in app.get("page_link")][: len(PAGES)] == [
+        "Lộ trình của tôi",
+        "Ước lượng lương",
         "Toàn cảnh",
         "Nghề Data/AI",
         "Kỹ năng",

@@ -10,6 +10,10 @@ CSS = """
   font-size: 1.25rem; color: #1f4e9c;
 }
 
+/* Six menu entries must stay within three short lines on a phone. */
+.st-key-menu { row-gap: 0.6rem; column-gap: 0.75rem; }
+.st-key-menu [data-testid="stPageLink"] a { padding-top: 0.1rem; padding-bottom: 0.1rem; }
+
 /* The answer: the one dark block on a page. */
 .st-key-answer {
   background: #13294b; color: #fbfaf7; border-radius: 6px;
@@ -22,6 +26,12 @@ CSS = """
   font-family: "Source Serif", "Source Serif Pro", Georgia, serif;
   font-size: clamp(1.9rem, 8.5vw, 3rem); font-weight: 700; line-height: 1.15;
   color: #ffc98f;
+}
+
+.st-key-answer [class*="st-key-answer-step-"] { column-gap: 0.75rem; row-gap: 0; }
+.st-key-answer [class*="st-key-answer-step-"] strong {
+  font-family: "Source Serif", "Source Serif Pro", Georgia, serif;
+  font-size: 1.6rem; line-height: 1.3; color: #ffc98f;
 }
 
 /* Big parts are set apart by a rule and more air than the blocks inside them. */

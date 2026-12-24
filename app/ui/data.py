@@ -4,7 +4,9 @@ Pages read nothing but ``config.PUBLISHED_DIR``. A missing or damaged file raise
 ``DataUnavailable``, which the entry script turns into a message for the visitor.
 """
 
+import importlib
 import json
+import threading
 from pathlib import Path
 from typing import Any
 
@@ -27,6 +29,8 @@ def _read(path: str, stamp: int) -> Any:
     # `stamp` is only part of the cache key: a new export is picked up without a restart.
     if path.endswith(".json"):
         return json.loads(Path(path).read_text(encoding="utf-8"))
+    if path.endswith(".parquet"):
+        return pd.read_parquet(path)
     return pd.read_csv(path, encoding="utf-8")
 
 
@@ -40,6 +44,35 @@ def _load(name: str) -> Any:
 
 def table(name: str) -> pd.DataFrame:
     return _load(f"{name}.csv")
+
+
+def parquet(name: str) -> pd.DataFrame:
+    return _load(f"{name}.parquet")
+
+
+@st.cache_resource(show_spinner="Đang nạp mô hình lương…", max_entries=1)
+def _model(folder: str, stamp: int) -> Any:
+    # Imported here so that pages without an estimate do not pay for scikit-learn.
+    from vnjobs.salary_model import predict
+
+    return predict.load_model(Path(folder))
+
+
+@st.cache_resource(show_spinner=False)
+def warm_up_salary_model() -> None:
+    """Import scikit-learn once, off the page run, so the first estimate does not wait for it."""
+    name = "vnjobs.salary_model.predict"
+    threading.Thread(target=importlib.import_module, args=(name,), daemon=True).start()
+
+
+def salary_model() -> Any:
+    """The published model. It is a pickle, so only the published folder is ever read."""
+    folder = config.PUBLISHED_DIR
+    try:
+        stamp = (folder / "salary_model.joblib").stat().st_mtime_ns
+        return _model(str(folder), stamp)
+    except Exception as error:  # unpickling a damaged file can raise almost anything
+        raise DataUnavailable("salary_model") from error
 
 
 def document(name: str) -> dict:
