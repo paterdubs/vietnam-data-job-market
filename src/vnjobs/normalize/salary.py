@@ -46,6 +46,9 @@ class UnparsedReason(StrEnum):
 MAX_PLAUSIBLE_MONTHLY_VND = 200_000_000
 MIN_PLAUSIBLE_MONTHLY_VND = 1_000_000
 
+# Wording that still means "to be agreed" when it is not one of the known phrases.
+_NEGOTIABLE_WORDS = ("thoa thuan", "thuong luong", "canh tranh", "negotiable")
+
 # A dong amount written without any unit is only unambiguous when it is this large.
 MIN_UNLABELLED_VND = 1_000_000
 
@@ -320,6 +323,9 @@ def parse_salary(text: str | None) -> SalaryResult:
         return SalaryResult(Status.NOT_DISCLOSED)
     if folded in _NEGOTIABLE_TEXTS:
         return SalaryResult(Status.NEGOTIABLE)
+    # Text with no digit states no pay: "Thực tập", "Không giới hạn".
+    if not any(c.isdigit() for c in folded) and not any(w in folded for w in _NEGOTIABLE_WORDS):
+        return SalaryResult(Status.NOT_DISCLOSED)
     try:
         return _read_amounts(folded)
     except _Unreadable as error:

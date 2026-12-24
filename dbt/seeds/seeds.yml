@@ -1,0 +1,83 @@
+version: 2
+
+seeds:
+  - name: province_map
+    description: >
+      The 63 provinces before the 2025 merger and the 34 they belong to now, following
+      National Assembly Resolution 202/2025/QH15, Article 1
+      (https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-202-2025-qh15-ve-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612174148722.htm).
+      The region column is a project choice modelled on the six socio-economic regions and
+      is assigned per new province, so that each new province has exactly one region. It is
+      not part of the resolution.
+    config:
+      column_types:
+        old_province: varchar
+        new_province: varchar
+        region: varchar
+        aliases: varchar
+        abbreviations: varchar
+    columns:
+      - name: old_province
+        description: Province or city before the merger.
+        data_tests: [not_null, unique]
+      - name: new_province
+        description: Province or city after the merger.
+        data_tests: [not_null]
+      - name: region
+        description: Region of the new province.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - Đồng bằng sông Hồng
+                  - Trung du và miền núi phía Bắc
+                  - Bắc Trung Bộ
+                  - Duyên hải Nam Trung Bộ và Tây Nguyên
+                  - Đông Nam Bộ
+                  - Đồng bằng sông Cửu Long
+      - name: aliases
+        description: Other spellings, separated by "|". Matched like the name itself.
+      - name: abbreviations
+        description: >
+          Short forms, separated by "|", that are recognised anywhere in an address.
+
+  - name: district_map
+    description: >
+      District-level units before the 2025 merger. Compiled from
+      thanglequoc/vietnamese-provinces-database (MIT licence), tags v1.0.0 and v2.4.1, so
+      that units renamed or dissolved between the two are both covered. Four former units
+      of Hà Nội and TP. Hồ Chí Minh (districts 2, 9, Thủ Đức and Từ Liêm) were added by
+      hand. Ward names used for is_ward_name_elsewhere come from the same two tags.
+    config:
+      column_types:
+        district: varchar
+        district_type: varchar
+        old_province: varchar
+        is_shared_name: boolean
+        is_ward_name_elsewhere: boolean
+    columns:
+      - name: district
+        description: Name without the unit type.
+        data_tests: [not_null]
+      - name: district_type
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [quận, huyện, thị xã, thành phố]
+      - name: old_province
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('province_map')
+                field: old_province
+      - name: is_shared_name
+        description: The name exists in more than one province, so alone it names none.
+        data_tests: [not_null]
+      - name: is_ward_name_elsewhere
+        description: >
+          A ward of another province has the same name. Unless the unit is an urban
+          district (quận), it is only recognised when written with its type.
+        data_tests: [not_null]

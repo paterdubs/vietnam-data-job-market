@@ -166,8 +166,6 @@ UNPARSED = [
     ("500 USD - 10 triệu VND", UnparsedReason.CONFLICTING_UNITS),
     ("$ 500 VND", UnparsedReason.CONFLICTING_UNITS),
     ("30 nghìn", UnparsedReason.NO_PERIOD),
-    ("Không Giới Hạn", UnparsedReason.UNRECOGNIZED),
-    ("Thực tập", UnparsedReason.UNRECOGNIZED),
     ("10 - 15 triệu phục vụ", UnparsedReason.UNRECOGNIZED),
     ("Upto $1800 x 14 tháng lương/năm + Thưởng", UnparsedReason.UNRECOGNIZED),
     ("Thu nhập lên đến 20 triệu Lương thỏa thuận", UnparsedReason.UNRECOGNIZED),
@@ -200,6 +198,16 @@ def test_reads_amounts(text, expected):
 @pytest.mark.parametrize(("text", "status"), NO_AMOUNT)
 def test_placeholders_have_no_amount(text, status):
     assert parse_salary(text) == SalaryResult(status)
+
+
+@pytest.mark.parametrize("text", ["Thực tập", "Không Giới Hạn", "Hấp dẫn", "Lương cao"])
+def test_text_without_digits_states_no_pay(text):
+    assert parse_salary(text) == SalaryResult(Status.NOT_DISCLOSED)
+
+
+def test_unknown_wording_about_negotiating_stays_unparsed():
+    result = parse_salary("Lương thỏa thuận hấp dẫn khi gặp")
+    assert result == SalaryResult(Status.UNPARSED, reason=UnparsedReason.UNRECOGNIZED)
 
 
 @pytest.mark.parametrize(("text", "reason"), UNPARSED)

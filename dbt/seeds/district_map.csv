@@ -1,0 +1,731 @@
+district,district_type,old_province,is_shared_name,is_ward_name_elsewhere
+An Phú,huyện,An Giang,false,true
+Châu Phú,huyện,An Giang,false,false
+Châu Thành,huyện,An Giang,true,true
+Chợ Mới,huyện,An Giang,true,false
+Phú Tân,huyện,An Giang,true,true
+Thoại Sơn,huyện,An Giang,false,false
+Tri Tôn,huyện,An Giang,false,false
+Tịnh Biên,huyện,An Giang,false,false
+Châu Đốc,thành phố,An Giang,false,false
+Long Xuyên,thành phố,An Giang,false,true
+Tân Châu,thị xã,An Giang,true,true
+Tịnh Biên,thị xã,An Giang,false,false
+Châu Đức,huyện,Bà Rịa–Vũng Tàu,false,false
+Côn Đảo,huyện,Bà Rịa–Vũng Tàu,false,false
+Long Điền,huyện,Bà Rịa–Vũng Tàu,false,true
+Long Đất,huyện,Bà Rịa–Vũng Tàu,false,false
+Xuyên Mộc,huyện,Bà Rịa–Vũng Tàu,false,false
+Đất Đỏ,huyện,Bà Rịa–Vũng Tàu,false,false
+Bà Rịa,thành phố,Bà Rịa–Vũng Tàu,false,false
+Phú Mỹ,thành phố,Bà Rịa–Vũng Tàu,false,true
+Vũng Tàu,thành phố,Bà Rịa–Vũng Tàu,false,false
+Phú Mỹ,thị xã,Bà Rịa–Vũng Tàu,false,true
+Bàu Bàng,huyện,Bình Dương,false,false
+Bắc Tân Uyên,huyện,Bình Dương,false,false
+Dầu Tiếng,huyện,Bình Dương,false,false
+Phú Giáo,huyện,Bình Dương,false,false
+Bến Cát,thành phố,Bình Dương,false,false
+Dĩ An,thành phố,Bình Dương,false,false
+Thuận An,thành phố,Bình Dương,false,true
+Thủ Dầu Một,thành phố,Bình Dương,false,false
+Tân Uyên,thành phố,Bình Dương,true,true
+Bến Cát,thị xã,Bình Dương,false,false
+Tân Uyên,thị xã,Bình Dương,true,true
+Bù Gia Mập,huyện,Bình Phước,false,false
+Bù Đăng,huyện,Bình Phước,false,false
+Bù Đốp,huyện,Bình Phước,false,false
+Chơn Thành,huyện,Bình Phước,false,false
+Hớn Quản,huyện,Bình Phước,false,false
+Lộc Ninh,huyện,Bình Phước,false,true
+Phú Riềng,huyện,Bình Phước,false,false
+Đồng Phú,huyện,Bình Phước,false,true
+Đồng Xoài,thành phố,Bình Phước,false,false
+Bình Long,thị xã,Bình Phước,false,true
+Chơn Thành,thị xã,Bình Phước,false,false
+Phước Long,thị xã,Bình Phước,true,true
+Bắc Bình,huyện,Bình Thuận,false,true
+Hàm Thuận Bắc,huyện,Bình Thuận,false,false
+Hàm Thuận Nam,huyện,Bình Thuận,false,false
+Hàm Tân,huyện,Bình Thuận,false,true
+Phú Quí,huyện,Bình Thuận,false,false
+Tuy Phong,huyện,Bình Thuận,false,false
+Tánh Linh,huyện,Bình Thuận,false,false
+Đức Linh,huyện,Bình Thuận,false,false
+Phan Thiết,thành phố,Bình Thuận,false,true
+La Gi,thị xã,Bình Thuận,false,false
+An Lão,huyện,Bình Định,true,true
+Hoài Ân,huyện,Bình Định,false,false
+Phù Cát,huyện,Bình Định,false,false
+Phù Mỹ,huyện,Bình Định,false,false
+Tuy Phước,huyện,Bình Định,false,false
+Tây Sơn,huyện,Bình Định,false,true
+Vân Canh,huyện,Bình Định,false,true
+Vĩnh Thạnh,huyện,Bình Định,true,true
+Quy Nhơn,thành phố,Bình Định,false,false
+An Nhơn,thị xã,Bình Định,false,true
+Hoài Nhơn,thị xã,Bình Định,false,false
+Hoà Bình,huyện,Bạc Liêu,true,true
+Hồng Dân,huyện,Bạc Liêu,false,false
+Phước Long,huyện,Bạc Liêu,true,true
+Vĩnh Lợi,huyện,Bạc Liêu,false,true
+Đông Hải,huyện,Bạc Liêu,false,true
+Bạc Liêu,thành phố,Bạc Liêu,false,false
+Giá Rai,thị xã,Bạc Liêu,false,false
+Hiệp Hòa,huyện,Bắc Giang,false,true
+Lạng Giang,huyện,Bắc Giang,false,false
+Lục Nam,huyện,Bắc Giang,false,false
+Lục Ngạn,huyện,Bắc Giang,false,false
+Sơn Động,huyện,Bắc Giang,false,false
+Tân Yên,huyện,Bắc Giang,false,true
+Việt Yên,huyện,Bắc Giang,false,true
+Yên Dũng,huyện,Bắc Giang,false,false
+Yên Thế,huyện,Bắc Giang,false,true
+Bắc Giang,thành phố,Bắc Giang,false,false
+Chũ,thị xã,Bắc Giang,false,false
+Việt Yên,thị xã,Bắc Giang,false,true
+Ba Bể,huyện,Bắc Kạn,false,false
+Bạch Thông,huyện,Bắc Kạn,false,false
+Chợ Mới,huyện,Bắc Kạn,true,true
+Chợ Đồn,huyện,Bắc Kạn,false,false
+Na Rì,huyện,Bắc Kạn,false,false
+Ngân Sơn,huyện,Bắc Kạn,false,false
+Pác Nặm,huyện,Bắc Kạn,false,false
+Bắc Kạn,thành phố,Bắc Kạn,false,false
+Gia Bình,huyện,Bắc Ninh,false,true
+Lương Tài,huyện,Bắc Ninh,false,true
+Quế Võ,huyện,Bắc Ninh,false,false
+Thuận Thành,huyện,Bắc Ninh,false,true
+Tiên Du,huyện,Bắc Ninh,false,true
+Yên Phong,huyện,Bắc Ninh,false,true
+Bắc Ninh,thành phố,Bắc Ninh,false,false
+Từ Sơn,thành phố,Bắc Ninh,false,false
+Quế Võ,thị xã,Bắc Ninh,false,false
+Thuận Thành,thị xã,Bắc Ninh,false,true
+Ba Tri,huyện,Bến Tre,false,false
+Bình Đại,huyện,Bến Tre,false,false
+Châu Thành,huyện,Bến Tre,true,true
+Chợ Lách,huyện,Bến Tre,false,false
+Giồng Trôm,huyện,Bến Tre,false,false
+Mỏ Cày Bắc,huyện,Bến Tre,false,false
+Mỏ Cày Nam,huyện,Bến Tre,false,false
+Thạnh Phú,huyện,Bến Tre,false,true
+Bến Tre,thành phố,Bến Tre,false,false
+Bảo Lâm,huyện,Cao Bằng,true,true
+Bảo Lạc,huyện,Cao Bằng,false,false
+Hoà An,huyện,Cao Bằng,false,true
+Hà Quảng,huyện,Cao Bằng,false,false
+Hạ Lang,huyện,Cao Bằng,false,false
+Nguyên Bình,huyện,Cao Bằng,false,true
+Quảng Hòa,huyện,Cao Bằng,false,true
+Thạch An,huyện,Cao Bằng,false,false
+Trùng Khánh,huyện,Cao Bằng,false,true
+Cao Bằng,thành phố,Cao Bằng,false,false
+Cái Nước,huyện,Cà Mau,false,false
+Ngọc Hiển,huyện,Cà Mau,false,false
+Năm Căn,huyện,Cà Mau,false,false
+Phú Tân,huyện,Cà Mau,true,true
+Thới Bình,huyện,Cà Mau,false,true
+Trần Văn Thời,huyện,Cà Mau,false,false
+U Minh,huyện,Cà Mau,false,false
+Đầm Dơi,huyện,Cà Mau,false,false
+Cà Mau,thành phố,Cà Mau,false,false
+Cờ Đỏ,huyện,Cần Thơ,false,true
+Phong Điền,huyện,Cần Thơ,true,true
+Thới Lai,huyện,Cần Thơ,false,true
+Vĩnh Thạnh,huyện,Cần Thơ,true,true
+Bình Thuỷ,quận,Cần Thơ,false,true
+Cái Răng,quận,Cần Thơ,false,false
+Ninh Kiều,quận,Cần Thơ,false,false
+Thốt Nốt,quận,Cần Thơ,false,false
+Ô Môn,quận,Cần Thơ,false,false
+Chư Prông,huyện,Gia Lai,false,false
+Chư Păh,huyện,Gia Lai,false,false
+Chư Pưh,huyện,Gia Lai,false,false
+Chư Sê,huyện,Gia Lai,false,false
+Ia Grai,huyện,Gia Lai,false,false
+Ia Pa,huyện,Gia Lai,false,false
+KBang,huyện,Gia Lai,false,false
+Krông Pa,huyện,Gia Lai,false,true
+Kông Chro,huyện,Gia Lai,false,false
+Mang Yang,huyện,Gia Lai,false,false
+Phú Thiện,huyện,Gia Lai,false,false
+Đăk Pơ,huyện,Gia Lai,false,false
+Đăk Đoa,huyện,Gia Lai,false,false
+Đức Cơ,huyện,Gia Lai,false,false
+Pleiku,thành phố,Gia Lai,false,false
+An Khê,thị xã,Gia Lai,false,true
+Ayun Pa,thị xã,Gia Lai,false,false
+A Lưới,huyện,Huế,false,false
+Nam Đông,huyện,Huế,false,false
+Phong Điền,huyện,Huế,true,true
+Phú Lộc,huyện,Huế,false,true
+Phú Vang,huyện,Huế,false,true
+Quảng Điền,huyện,Huế,false,true
+Phú Xuân,quận,Huế,false,true
+Thuận Hóa,quận,Huế,false,true
+Huế,thành phố,Huế,false,false
+Hương Thủy,thị xã,Huế,false,true
+Hương Trà,thị xã,Huế,false,true
+Phong Điền,thị xã,Huế,true,true
+Bắc Mê,huyện,Hà Giang,false,false
+Bắc Quang,huyện,Hà Giang,false,false
+Hoàng Su Phì,huyện,Hà Giang,false,false
+Mèo Vạc,huyện,Hà Giang,false,false
+Quang Bình,huyện,Hà Giang,false,true
+Quản Bạ,huyện,Hà Giang,false,false
+Vị Xuyên,huyện,Hà Giang,false,true
+Xín Mần,huyện,Hà Giang,false,false
+Yên Minh,huyện,Hà Giang,false,true
+Đồng Văn,huyện,Hà Giang,false,true
+Hà Giang,thành phố,Hà Giang,false,true
+Bình Lục,huyện,Hà Nam,false,false
+Kim Bảng,huyện,Hà Nam,false,true
+Lý Nhân,huyện,Hà Nam,false,true
+Thanh Liêm,huyện,Hà Nam,false,false
+Phủ Lý,thành phố,Hà Nam,false,true
+Duy Tiên,thị xã,Hà Nam,false,false
+Kim Bảng,thị xã,Hà Nam,false,true
+Ba Vì,huyện,Hà Nội,false,true
+Chương Mỹ,huyện,Hà Nội,false,false
+Gia Lâm,huyện,Hà Nội,false,true
+Hoài Đức,huyện,Hà Nội,false,true
+Mê Linh,huyện,Hà Nội,false,true
+Mỹ Đức,huyện,Hà Nội,false,true
+Phú Xuyên,huyện,Hà Nội,false,true
+Phúc Thọ,huyện,Hà Nội,false,true
+Quốc Oai,huyện,Hà Nội,false,true
+Sóc Sơn,huyện,Hà Nội,false,true
+Thanh Oai,huyện,Hà Nội,false,false
+Thanh Trì,huyện,Hà Nội,false,false
+Thường Tín,huyện,Hà Nội,false,false
+Thạch Thất,huyện,Hà Nội,false,false
+Từ Liêm,huyện,Hà Nội,false,false
+Đan Phượng,huyện,Hà Nội,false,true
+Đông Anh,huyện,Hà Nội,false,false
+Ứng Hòa,huyện,Hà Nội,false,false
+Ba Đình,quận,Hà Nội,false,true
+Bắc Từ Liêm,quận,Hà Nội,false,false
+Cầu Giấy,quận,Hà Nội,false,false
+Hai Bà Trưng,quận,Hà Nội,false,true
+Hoàn Kiếm,quận,Hà Nội,false,false
+Hoàng Mai,quận,Hà Nội,true,false
+Hà Đông,quận,Hà Nội,false,true
+Long Biên,quận,Hà Nội,false,false
+Nam Từ Liêm,quận,Hà Nội,false,false
+Thanh Xuân,quận,Hà Nội,false,true
+Tây Hồ,quận,Hà Nội,false,true
+Đống Đa,quận,Hà Nội,false,true
+Sơn Tây,thị xã,Hà Nội,true,true
+Can Lộc,huyện,Hà Tĩnh,false,false
+Cẩm Xuyên,huyện,Hà Tĩnh,false,false
+Hương Khê,huyện,Hà Tĩnh,false,false
+Hương Sơn,huyện,Hà Tĩnh,false,true
+Kỳ Anh,huyện,Hà Tĩnh,false,false
+Lộc Hà,huyện,Hà Tĩnh,false,false
+Nghi Xuân,huyện,Hà Tĩnh,false,true
+Thạch Hà,huyện,Hà Tĩnh,false,false
+Vũ Quang,huyện,Hà Tĩnh,false,false
+Đức Thọ,huyện,Hà Tĩnh,false,false
+Hà Tĩnh,thành phố,Hà Tĩnh,false,false
+Hồng Lĩnh,thị xã,Hà Tĩnh,false,true
+Kỳ Anh,thị xã,Hà Tĩnh,false,false
+Cao Phong,huyện,Hòa Bình,false,true
+Kim Bôi,huyện,Hòa Bình,false,false
+Lương Sơn,huyện,Hòa Bình,false,true
+Lạc Sơn,huyện,Hòa Bình,false,true
+Lạc Thủy,huyện,Hòa Bình,false,false
+Mai Châu,huyện,Hòa Bình,false,false
+Tân Lạc,huyện,Hòa Bình,false,true
+Yên Thủy,huyện,Hòa Bình,false,false
+Đà Bắc,huyện,Hòa Bình,false,false
+Hòa Bình,thành phố,Hòa Bình,true,true
+Khoái Châu,huyện,Hưng Yên,false,false
+Kim Động,huyện,Hưng Yên,false,false
+Phù Cừ,huyện,Hưng Yên,false,false
+Tiên Lữ,huyện,Hưng Yên,false,true
+Văn Giang,huyện,Hưng Yên,false,false
+Văn Lâm,huyện,Hưng Yên,false,false
+Yên Mỹ,huyện,Hưng Yên,false,true
+Ân Thi,huyện,Hưng Yên,false,false
+Hưng Yên,thành phố,Hưng Yên,false,true
+Mỹ Hào,thị xã,Hưng Yên,false,false
+Bình Giang,huyện,Hải Dương,false,true
+Cẩm Giàng,huyện,Hải Dương,false,true
+Gia Lộc,huyện,Hải Dương,false,true
+Kim Thành,huyện,Hải Dương,false,true
+Nam Sách,huyện,Hải Dương,false,false
+Ninh Giang,huyện,Hải Dương,false,true
+Thanh Hà,huyện,Hải Dương,false,true
+Thanh Miện,huyện,Hải Dương,false,false
+Tứ Kỳ,huyện,Hải Dương,false,false
+Chí Linh,thành phố,Hải Dương,false,false
+Hải Dương,thành phố,Hải Dương,false,true
+Kinh Môn,thị xã,Hải Dương,false,false
+An Dương,huyện,Hải Phòng,false,true
+An Lão,huyện,Hải Phòng,true,true
+Bạch Long Vĩ,huyện,Hải Phòng,false,false
+Cát Hải,huyện,Hải Phòng,false,true
+Kiến Thuỵ,huyện,Hải Phòng,false,false
+Thuỷ Nguyên,huyện,Hải Phòng,false,false
+Tiên Lãng,huyện,Hải Phòng,false,true
+Vĩnh Bảo,huyện,Hải Phòng,false,true
+An Dương,quận,Hải Phòng,false,true
+Dương Kinh,quận,Hải Phòng,false,false
+Hải An,quận,Hải Phòng,false,true
+Hồng Bàng,quận,Hải Phòng,false,false
+Kiến An,quận,Hải Phòng,false,true
+Lê Chân,quận,Hải Phòng,false,false
+Ngô Quyền,quận,Hải Phòng,false,true
+Đồ Sơn,quận,Hải Phòng,false,false
+Thuỷ Nguyên,thành phố,Hải Phòng,false,false
+Châu Thành,huyện,Hậu Giang,true,true
+Châu Thành A,huyện,Hậu Giang,false,false
+Long Mỹ,huyện,Hậu Giang,false,true
+Phụng Hiệp,huyện,Hậu Giang,false,false
+Vị Thuỷ,huyện,Hậu Giang,false,false
+Ngã Bảy,thành phố,Hậu Giang,false,false
+Vị Thanh,thành phố,Hậu Giang,false,false
+Long Mỹ,thị xã,Hậu Giang,false,true
+Cam Lâm,huyện,Khánh Hòa,false,true
+Diên Khánh,huyện,Khánh Hòa,false,false
+Khánh Sơn,huyện,Khánh Hòa,false,true
+Khánh Vĩnh,huyện,Khánh Hòa,false,false
+Trường Sa,huyện,Khánh Hòa,false,false
+Vạn Ninh,huyện,Khánh Hòa,false,true
+Cam Ranh,thành phố,Khánh Hòa,false,false
+Nha Trang,thành phố,Khánh Hòa,false,false
+Ninh Hòa,thị xã,Khánh Hòa,false,true
+An Biên,huyện,Kiên Giang,false,true
+An Minh,huyện,Kiên Giang,false,false
+Châu Thành,huyện,Kiên Giang,true,true
+Giang Thành,huyện,Kiên Giang,false,false
+Giồng Riềng,huyện,Kiên Giang,false,false
+Gò Quao,huyện,Kiên Giang,false,false
+Hòn Đất,huyện,Kiên Giang,false,false
+Kiên Hải,huyện,Kiên Giang,false,false
+Kiên Lương,huyện,Kiên Giang,false,false
+Tân Hiệp,huyện,Kiên Giang,false,true
+U Minh Thượng,huyện,Kiên Giang,false,false
+Vĩnh Thuận,huyện,Kiên Giang,false,true
+Hà Tiên,thành phố,Kiên Giang,false,false
+Phú Quốc,thành phố,Kiên Giang,false,false
+Rạch Giá,thành phố,Kiên Giang,false,false
+Ia H' Drai,huyện,Kon Tum,false,false
+Kon Plông,huyện,Kon Tum,false,false
+Kon Rẫy,huyện,Kon Tum,false,false
+Ngọc Hồi,huyện,Kon Tum,false,true
+Sa Thầy,huyện,Kon Tum,false,false
+Tu Mơ Rông,huyện,Kon Tum,false,false
+Đắk Glei,huyện,Kon Tum,false,false
+Đắk Hà,huyện,Kon Tum,false,false
+Đắk Tô,huyện,Kon Tum,false,false
+Kon Tum,thành phố,Kon Tum,false,false
+Mường Tè,huyện,Lai Châu,false,true
+Nậm Nhùn,huyện,Lai Châu,false,false
+Phong Thổ,huyện,Lai Châu,false,false
+Sìn Hồ,huyện,Lai Châu,false,false
+Tam Đường,huyện,Lai Châu,false,false
+Than Uyên,huyện,Lai Châu,false,false
+Tân Uyên,huyện,Lai Châu,true,false
+Lai Châu,thành phố,Lai Châu,false,false
+Bến Lức,huyện,Long An,false,false
+Châu Thành,huyện,Long An,true,true
+Cần Giuộc,huyện,Long An,false,false
+Cần Đước,huyện,Long An,false,false
+Mộc Hóa,huyện,Long An,false,false
+Thạnh Hóa,huyện,Long An,false,false
+Thủ Thừa,huyện,Long An,false,false
+Tân Hưng,huyện,Long An,false,true
+Tân Thạnh,huyện,Long An,false,true
+Tân Trụ,huyện,Long An,false,false
+Vĩnh Hưng,huyện,Long An,false,true
+Đức Huệ,huyện,Long An,false,false
+Đức Hòa,huyện,Long An,false,true
+Tân An,thành phố,Long An,false,true
+Kiến Tường,thị xã,Long An,false,false
+Bát Xát,huyện,Lào Cai,false,false
+Bảo Thắng,huyện,Lào Cai,false,true
+Bảo Yên,huyện,Lào Cai,false,true
+Bắc Hà,huyện,Lào Cai,false,true
+Mường Khương,huyện,Lào Cai,false,false
+Si Ma Cai,huyện,Lào Cai,false,false
+Văn Bàn,huyện,Lào Cai,false,false
+Lào Cai,thành phố,Lào Cai,false,false
+Sa Pa,thị xã,Lào Cai,false,false
+Bảo Lâm,huyện,Lâm Đồng,true,true
+Cát Tiên,huyện,Lâm Đồng,false,false
+Di Linh,huyện,Lâm Đồng,false,false
+Lâm Hà,huyện,Lâm Đồng,false,false
+Lạc Dương,huyện,Lâm Đồng,false,false
+Đam Rông,huyện,Lâm Đồng,false,false
+Đơn Dương,huyện,Lâm Đồng,false,false
+Đạ Huoai,huyện,Lâm Đồng,false,false
+Đạ Tẻh,huyện,Lâm Đồng,false,false
+Đức Trọng,huyện,Lâm Đồng,false,false
+Bảo Lộc,thành phố,Lâm Đồng,false,false
+Đà Lạt,thành phố,Lâm Đồng,false,false
+Bình Gia,huyện,Lạng Sơn,false,false
+Bắc Sơn,huyện,Lạng Sơn,false,true
+Cao Lộc,huyện,Lạng Sơn,false,false
+Chi Lăng,huyện,Lạng Sơn,false,true
+Hữu Lũng,huyện,Lạng Sơn,false,false
+Lộc Bình,huyện,Lạng Sơn,false,true
+Tràng Định,huyện,Lạng Sơn,false,false
+Văn Lãng,huyện,Lạng Sơn,false,false
+Văn Quan,huyện,Lạng Sơn,false,false
+Đình Lập,huyện,Lạng Sơn,false,false
+Lạng Sơn,thành phố,Lạng Sơn,false,true
+Giao Thủy,huyện,Nam Định,false,false
+Hải Hậu,huyện,Nam Định,false,false
+Mỹ Lộc,huyện,Nam Định,false,true
+Nam Trực,huyện,Nam Định,false,false
+Nghĩa Hưng,huyện,Nam Định,false,true
+Trực Ninh,huyện,Nam Định,false,false
+Vụ Bản,huyện,Nam Định,false,true
+Xuân Trường,huyện,Nam Định,false,true
+Ý Yên,huyện,Nam Định,false,false
+Nam Định,thành phố,Nam Định,false,false
+Anh Sơn,huyện,Nghệ An,false,true
+Con Cuông,huyện,Nghệ An,false,false
+Diễn Châu,huyện,Nghệ An,false,false
+Hưng Nguyên,huyện,Nghệ An,false,false
+Kỳ Sơn,huyện,Nghệ An,false,true
+Nam Đàn,huyện,Nghệ An,false,false
+Nghi Lộc,huyện,Nghệ An,false,false
+Nghĩa Đàn,huyện,Nghệ An,false,false
+Quế Phong,huyện,Nghệ An,false,true
+Quỳ Châu,huyện,Nghệ An,false,false
+Quỳ Hợp,huyện,Nghệ An,false,false
+Quỳnh Lưu,huyện,Nghệ An,false,true
+Thanh Chương,huyện,Nghệ An,false,false
+Tân Kỳ,huyện,Nghệ An,false,true
+Tương Dương,huyện,Nghệ An,false,false
+Yên Thành,huyện,Nghệ An,false,true
+Đô Lương,huyện,Nghệ An,false,true
+Vinh,thành phố,Nghệ An,false,false
+Cửa Lò,thị xã,Nghệ An,false,false
+Hoàng Mai,thị xã,Nghệ An,true,false
+Thái Hoà,thị xã,Nghệ An,false,true
+Gia Viễn,huyện,Ninh Bình,false,true
+Hoa Lư,huyện,Ninh Bình,false,true
+Kim Sơn,huyện,Ninh Bình,false,true
+Nho Quan,huyện,Ninh Bình,false,false
+Yên Khánh,huyện,Ninh Bình,false,true
+Yên Mô,huyện,Ninh Bình,false,false
+Hoa Lư,thành phố,Ninh Bình,false,true
+Ninh Bình,thành phố,Ninh Bình,false,true
+Tam Điệp,thành phố,Ninh Bình,false,false
+Bác Ái,huyện,Ninh Thuận,false,false
+Ninh Hải,huyện,Ninh Thuận,false,true
+Ninh Phước,huyện,Ninh Thuận,false,true
+Ninh Sơn,huyện,Ninh Thuận,false,true
+Thuận Bắc,huyện,Ninh Thuận,false,false
+Thuận Nam,huyện,Ninh Thuận,false,true
+Phan Rang-Tháp Chàm,thành phố,Ninh Thuận,false,false
+Cẩm Khê,huyện,Phú Thọ,false,false
+Hạ Hoà,huyện,Phú Thọ,false,false
+Lâm Thao,huyện,Phú Thọ,false,true
+Phù Ninh,huyện,Phú Thọ,false,true
+Tam Nông,huyện,Phú Thọ,true,false
+Thanh Ba,huyện,Phú Thọ,false,false
+Thanh Sơn,huyện,Phú Thọ,false,true
+Thanh Thuỷ,huyện,Phú Thọ,false,true
+Tân Sơn,huyện,Phú Thọ,false,true
+Yên Lập,huyện,Phú Thọ,false,true
+Đoan Hùng,huyện,Phú Thọ,false,true
+Việt Trì,thành phố,Phú Thọ,false,false
+Phú Thọ,thị xã,Phú Thọ,false,true
+Phú Hoà,huyện,Phú Yên,false,true
+Sông Hinh,huyện,Phú Yên,false,false
+Sơn Hòa,huyện,Phú Yên,false,true
+Tuy An,huyện,Phú Yên,false,false
+Tây Hoà,huyện,Phú Yên,false,true
+Đồng Xuân,huyện,Phú Yên,false,true
+Tuy Hoà,thành phố,Phú Yên,false,false
+Sông Cầu,thị xã,Phú Yên,false,true
+Đông Hòa,thị xã,Phú Yên,false,true
+Bố Trạch,huyện,Quảng Bình,false,false
+Lệ Thủy,huyện,Quảng Bình,false,false
+Minh Hóa,huyện,Quảng Bình,false,false
+Quảng Ninh,huyện,Quảng Bình,false,true
+Quảng Trạch,huyện,Quảng Bình,false,true
+Tuyên Hóa,huyện,Quảng Bình,false,false
+Đồng Hới,thành phố,Quảng Bình,false,false
+Ba Đồn,thị xã,Quảng Bình,false,false
+Bắc Trà My,huyện,Quảng Nam,false,false
+Duy Xuyên,huyện,Quảng Nam,false,false
+Hiệp Đức,huyện,Quảng Nam,false,true
+Nam Giang,huyện,Quảng Nam,false,true
+Nam Trà My,huyện,Quảng Nam,false,false
+Nông Sơn,huyện,Quảng Nam,false,false
+Núi Thành,huyện,Quảng Nam,false,false
+Phú Ninh,huyện,Quảng Nam,false,true
+Phước Sơn,huyện,Quảng Nam,false,true
+Quế Sơn,huyện,Quảng Nam,false,false
+Thăng Bình,huyện,Quảng Nam,false,true
+Tiên Phước,huyện,Quảng Nam,false,false
+Tây Giang,huyện,Quảng Nam,false,true
+Đông Giang,huyện,Quảng Nam,false,true
+Đại Lộc,huyện,Quảng Nam,false,true
+Hội An,thành phố,Quảng Nam,false,true
+Tam Kỳ,thành phố,Quảng Nam,false,true
+Điện Bàn,thị xã,Quảng Nam,false,false
+Ba Tơ,huyện,Quảng Ngãi,false,false
+Bình Sơn,huyện,Quảng Ngãi,false,true
+Lý Sơn,huyện,Quảng Ngãi,false,false
+Minh Long,huyện,Quảng Ngãi,false,true
+Mộ Đức,huyện,Quảng Ngãi,false,false
+Nghĩa Hành,huyện,Quảng Ngãi,false,true
+Sơn Hà,huyện,Quảng Ngãi,false,true
+Sơn Tây,huyện,Quảng Ngãi,true,true
+Sơn Tịnh,huyện,Quảng Ngãi,false,false
+Trà Bồng,huyện,Quảng Ngãi,false,false
+Tư Nghĩa,huyện,Quảng Ngãi,false,false
+Quảng Ngãi,thành phố,Quảng Ngãi,false,true
+Đức Phổ,thị xã,Quảng Ngãi,false,true
+Ba Chẽ,huyện,Quảng Ninh,false,false
+Bình Liêu,huyện,Quảng Ninh,false,false
+Cô Tô,huyện,Quảng Ninh,false,true
+Hải Hà,huyện,Quảng Ninh,false,true
+Tiên Yên,huyện,Quảng Ninh,false,true
+Vân Đồn,huyện,Quảng Ninh,false,true
+Đầm Hà,huyện,Quảng Ninh,false,false
+Cẩm Phả,thành phố,Quảng Ninh,false,false
+Hạ Long,thành phố,Quảng Ninh,false,true
+Móng Cái,thành phố,Quảng Ninh,false,false
+Uông Bí,thành phố,Quảng Ninh,false,false
+Đông Triều,thành phố,Quảng Ninh,false,false
+Quảng Yên,thị xã,Quảng Ninh,false,true
+Đông Triều,thị xã,Quảng Ninh,false,false
+Cam Lộ,huyện,Quảng Trị,false,false
+Cồn Cỏ,huyện,Quảng Trị,false,false
+Gio Linh,huyện,Quảng Trị,false,false
+Hướng Hóa,huyện,Quảng Trị,false,false
+Hải Lăng,huyện,Quảng Trị,false,false
+Triệu Phong,huyện,Quảng Trị,false,false
+Vĩnh Linh,huyện,Quảng Trị,false,false
+Đa Krông,huyện,Quảng Trị,false,false
+Đông Hà,thành phố,Quảng Trị,false,true
+Quảng Trị,thị xã,Quảng Trị,false,true
+Châu Thành,huyện,Sóc Trăng,true,true
+Cù Lao Dung,huyện,Sóc Trăng,false,false
+Kế Sách,huyện,Sóc Trăng,false,false
+Long Phú,huyện,Sóc Trăng,false,true
+Mỹ Tú,huyện,Sóc Trăng,false,false
+Mỹ Xuyên,huyện,Sóc Trăng,false,true
+Thạnh Trị,huyện,Sóc Trăng,false,true
+Trần Đề,huyện,Sóc Trăng,false,false
+Sóc Trăng,thành phố,Sóc Trăng,false,false
+Ngã Năm,thị xã,Sóc Trăng,false,false
+Vĩnh Châu,thị xã,Sóc Trăng,false,true
+Bắc Yên,huyện,Sơn La,false,false
+Mai Sơn,huyện,Sơn La,false,true
+Mường La,huyện,Sơn La,false,false
+Mộc Châu,huyện,Sơn La,false,false
+Phù Yên,huyện,Sơn La,false,false
+Quỳnh Nhai,huyện,Sơn La,false,false
+Sông Mã,huyện,Sơn La,false,false
+Sốp Cộp,huyện,Sơn La,false,false
+Thuận Châu,huyện,Sơn La,false,false
+Vân Hồ,huyện,Sơn La,false,false
+Yên Châu,huyện,Sơn La,false,false
+Sơn La,thành phố,Sơn La,false,false
+Mộc Châu,thị xã,Sơn La,false,false
+Bình Chánh,huyện,TP. Hồ Chí Minh,false,true
+Cần Giờ,huyện,TP. Hồ Chí Minh,false,false
+Củ Chi,huyện,TP. Hồ Chí Minh,false,false
+Hóc Môn,huyện,TP. Hồ Chí Minh,false,false
+Nhà Bè,huyện,TP. Hồ Chí Minh,false,false
+1,quận,TP. Hồ Chí Minh,false,true
+10,quận,TP. Hồ Chí Minh,false,true
+11,quận,TP. Hồ Chí Minh,false,true
+12,quận,TP. Hồ Chí Minh,false,true
+2,quận,TP. Hồ Chí Minh,false,true
+3,quận,TP. Hồ Chí Minh,false,true
+4,quận,TP. Hồ Chí Minh,false,true
+5,quận,TP. Hồ Chí Minh,false,true
+6,quận,TP. Hồ Chí Minh,false,true
+7,quận,TP. Hồ Chí Minh,false,true
+8,quận,TP. Hồ Chí Minh,false,true
+9,quận,TP. Hồ Chí Minh,false,true
+Bình Thạnh,quận,TP. Hồ Chí Minh,false,true
+Bình Tân,quận,TP. Hồ Chí Minh,true,true
+Gò Vấp,quận,TP. Hồ Chí Minh,false,false
+Phú Nhuận,quận,TP. Hồ Chí Minh,false,true
+Thủ Đức,quận,TP. Hồ Chí Minh,false,false
+Tân Bình,quận,TP. Hồ Chí Minh,false,true
+Tân Phú,quận,TP. Hồ Chí Minh,true,true
+Thủ Đức,thành phố,TP. Hồ Chí Minh,false,false
+Bá Thước,huyện,Thanh Hóa,false,false
+Cẩm Thủy,huyện,Thanh Hóa,false,true
+Hoằng Hóa,huyện,Thanh Hóa,false,false
+Hà Trung,huyện,Thanh Hóa,false,true
+Hậu Lộc,huyện,Thanh Hóa,false,true
+Lang Chánh,huyện,Thanh Hóa,false,false
+Mường Lát,huyện,Thanh Hóa,false,false
+Nga Sơn,huyện,Thanh Hóa,false,false
+Ngọc Lặc,huyện,Thanh Hóa,false,false
+Như Thanh,huyện,Thanh Hóa,false,false
+Như Xuân,huyện,Thanh Hóa,false,false
+Nông Cống,huyện,Thanh Hóa,false,false
+Quan Hóa,huyện,Thanh Hóa,false,false
+Quan Sơn,huyện,Thanh Hóa,false,true
+Quảng Xương,huyện,Thanh Hóa,false,false
+Thiệu Hóa,huyện,Thanh Hóa,false,false
+Thường Xuân,huyện,Thanh Hóa,false,false
+Thạch Thành,huyện,Thanh Hóa,false,false
+Thọ Xuân,huyện,Thanh Hóa,false,true
+Triệu Sơn,huyện,Thanh Hóa,false,true
+Vĩnh Lộc,huyện,Thanh Hóa,false,true
+Yên Định,huyện,Thanh Hóa,false,true
+Đông Sơn,huyện,Thanh Hóa,false,true
+Sầm Sơn,thành phố,Thanh Hóa,false,false
+Thanh Hóa,thành phố,Thanh Hóa,false,true
+Bỉm Sơn,thị xã,Thanh Hóa,false,false
+Nghi Sơn,thị xã,Thanh Hóa,false,false
+Hưng Hà,huyện,Thái Bình,false,true
+Kiến Xương,huyện,Thái Bình,false,false
+Quỳnh Phụ,huyện,Thái Bình,false,false
+Thái Thụy,huyện,Thái Bình,false,false
+Tiền Hải,huyện,Thái Bình,false,false
+Vũ Thư,huyện,Thái Bình,false,false
+Đông Hưng,huyện,Thái Bình,false,true
+Thái Bình,thành phố,Thái Bình,false,true
+Phú Bình,huyện,Thái Nguyên,false,true
+Phú Lương,huyện,Thái Nguyên,false,true
+Võ Nhai,huyện,Thái Nguyên,false,false
+Đại Từ,huyện,Thái Nguyên,false,false
+Định Hóa,huyện,Thái Nguyên,false,true
+Đồng Hỷ,huyện,Thái Nguyên,false,false
+Phổ Yên,thành phố,Thái Nguyên,false,false
+Sông Công,thành phố,Thái Nguyên,false,false
+Thái Nguyên,thành phố,Thái Nguyên,false,true
+Phổ Yên,thị xã,Thái Nguyên,false,false
+Cai Lậy,huyện,Tiền Giang,false,false
+Châu Thành,huyện,Tiền Giang,true,true
+Chợ Gạo,huyện,Tiền Giang,false,false
+Cái Bè,huyện,Tiền Giang,false,false
+Gò Công Tây,huyện,Tiền Giang,false,false
+Gò Công Đông,huyện,Tiền Giang,false,false
+Tân Phú Đông,huyện,Tiền Giang,false,true
+Tân Phước,huyện,Tiền Giang,false,true
+Gò Công,thành phố,Tiền Giang,false,false
+Mỹ Tho,thành phố,Tiền Giang,false,false
+Cai Lậy,thị xã,Tiền Giang,false,false
+Gò Công,thị xã,Tiền Giang,false,false
+Châu Thành,huyện,Trà Vinh,true,true
+Càng Long,huyện,Trà Vinh,false,false
+Cầu Kè,huyện,Trà Vinh,false,false
+Cầu Ngang,huyện,Trà Vinh,false,false
+Duyên Hải,huyện,Trà Vinh,false,true
+Tiểu Cần,huyện,Trà Vinh,false,false
+Trà Cú,huyện,Trà Vinh,false,false
+Trà Vinh,thành phố,Trà Vinh,false,true
+Duyên Hải,thị xã,Trà Vinh,false,true
+Chiêm Hóa,huyện,Tuyên Quang,false,false
+Hàm Yên,huyện,Tuyên Quang,false,false
+Lâm Bình,huyện,Tuyên Quang,false,false
+Na Hang,huyện,Tuyên Quang,false,false
+Sơn Dương,huyện,Tuyên Quang,false,true
+Yên Sơn,huyện,Tuyên Quang,false,true
+Tuyên Quang,thành phố,Tuyên Quang,false,false
+Bến Cầu,huyện,Tây Ninh,false,false
+Châu Thành,huyện,Tây Ninh,true,true
+Dương Minh Châu,huyện,Tây Ninh,false,false
+Gò Dầu,huyện,Tây Ninh,false,false
+Tân Biên,huyện,Tây Ninh,false,true
+Tân Châu,huyện,Tây Ninh,true,true
+Tây Ninh,thành phố,Tây Ninh,false,true
+Hòa Thành,thị xã,Tây Ninh,false,true
+Trảng Bàng,thị xã,Tây Ninh,false,false
+Bình Tân,huyện,Vĩnh Long,true,true
+Long Hồ,huyện,Vĩnh Long,false,true
+Mang Thít,huyện,Vĩnh Long,false,false
+Tam Bình,huyện,Vĩnh Long,false,true
+Trà Ôn,huyện,Vĩnh Long,false,false
+Vũng Liêm,huyện,Vĩnh Long,false,false
+Vĩnh Long,thành phố,Vĩnh Long,false,true
+Bình Minh,thị xã,Vĩnh Long,false,true
+Bình Xuyên,huyện,Vĩnh Phúc,false,true
+Lập Thạch,huyện,Vĩnh Phúc,false,false
+Sông Lô,huyện,Vĩnh Phúc,false,true
+Tam Dương,huyện,Vĩnh Phúc,false,false
+Tam Đảo,huyện,Vĩnh Phúc,false,false
+Vĩnh Tường,huyện,Vĩnh Phúc,false,true
+Yên Lạc,huyện,Vĩnh Phúc,false,true
+Phúc Yên,thành phố,Vĩnh Phúc,false,true
+Vĩnh Yên,thành phố,Vĩnh Phúc,false,true
+Lục Yên,huyện,Yên Bái,false,false
+Mù Căng Chải,huyện,Yên Bái,false,false
+Trạm Tấu,huyện,Yên Bái,false,false
+Trấn Yên,huyện,Yên Bái,false,true
+Văn Chấn,huyện,Yên Bái,false,false
+Văn Yên,huyện,Yên Bái,false,true
+Yên Bình,huyện,Yên Bái,false,true
+Yên Bái,thành phố,Yên Bái,false,false
+Nghĩa Lộ,thị xã,Yên Bái,false,true
+Mường Chà,huyện,Điện Biên,false,false
+Mường Nhé,huyện,Điện Biên,false,false
+Mường Ảng,huyện,Điện Biên,false,false
+Nậm Pồ,huyện,Điện Biên,false,false
+Tuần Giáo,huyện,Điện Biên,false,false
+Tủa Chùa,huyện,Điện Biên,false,false
+Điện Biên,huyện,Điện Biên,false,true
+Điện Biên Đông,huyện,Điện Biên,false,false
+Điện Biên Phủ,thành phố,Điện Biên,false,false
+Mường Lay,thị xã,Điện Biên,false,false
+Hoàng Sa,huyện,Đà Nẵng,false,false
+Hòa Vang,huyện,Đà Nẵng,false,false
+Cẩm Lệ,quận,Đà Nẵng,false,false
+Hải Châu,quận,Đà Nẵng,false,true
+Liên Chiểu,quận,Đà Nẵng,false,false
+Ngũ Hành Sơn,quận,Đà Nẵng,false,false
+Sơn Trà,quận,Đà Nẵng,false,true
+Thanh Khê,quận,Đà Nẵng,false,true
+Buôn Đôn,huyện,Đắk Lắk,false,false
+Cư Kuin,huyện,Đắk Lắk,false,false
+Cư M'gar,huyện,Đắk Lắk,false,false
+Ea H'leo,huyện,Đắk Lắk,false,false
+Ea Kar,huyện,Đắk Lắk,false,false
+Ea Súp,huyện,Đắk Lắk,false,false
+Krông A Na,huyện,Đắk Lắk,false,false
+Krông Bông,huyện,Đắk Lắk,false,false
+Krông Búk,huyện,Đắk Lắk,false,false
+Krông Năng,huyện,Đắk Lắk,false,true
+Krông Pắc,huyện,Đắk Lắk,false,false
+Lắk,huyện,Đắk Lắk,false,false
+M'Đrắk,huyện,Đắk Lắk,false,false
+Buôn Ma Thuột,thành phố,Đắk Lắk,false,false
+Buôn Hồ,thị xã,Đắk Lắk,false,false
+Cư Jút,huyện,Đắk Nông,false,false
+Krông Nô,huyện,Đắk Nông,false,true
+Tuy Đức,huyện,Đắk Nông,false,false
+Đăk Glong,huyện,Đắk Nông,false,false
+Đắk Mil,huyện,Đắk Nông,false,false
+Đắk R'Lấp,huyện,Đắk Nông,false,false
+Đắk Song,huyện,Đắk Nông,false,false
+Gia Nghĩa,thành phố,Đắk Nông,false,false
+Cẩm Mỹ,huyện,Đồng Nai,false,true
+Long Thành,huyện,Đồng Nai,false,true
+Nhơn Trạch,huyện,Đồng Nai,false,false
+Thống Nhất,huyện,Đồng Nai,false,true
+Trảng Bom,huyện,Đồng Nai,false,false
+Tân Phú,huyện,Đồng Nai,true,true
+Vĩnh Cửu,huyện,Đồng Nai,false,false
+Xuân Lộc,huyện,Đồng Nai,false,true
+Định Quán,huyện,Đồng Nai,false,false
+Biên Hòa,thành phố,Đồng Nai,false,false
+Long Khánh,thành phố,Đồng Nai,false,true
+Cao Lãnh,huyện,Đồng Tháp,false,false
+Châu Thành,huyện,Đồng Tháp,true,true
+Hồng Ngự,huyện,Đồng Tháp,false,false
+Lai Vung,huyện,Đồng Tháp,false,false
+Lấp Vò,huyện,Đồng Tháp,false,false
+Tam Nông,huyện,Đồng Tháp,true,false
+Thanh Bình,huyện,Đồng Tháp,false,true
+Tháp Mười,huyện,Đồng Tháp,false,false
+Tân Hồng,huyện,Đồng Tháp,false,true
+Cao Lãnh,thành phố,Đồng Tháp,false,false
+Hồng Ngự,thành phố,Đồng Tháp,false,false
+Sa Đéc,thành phố,Đồng Tháp,false,false
