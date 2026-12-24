@@ -1,0 +1,419 @@
+# Rules that name the Data/AI job of a posting title.
+#
+# Patterns are regular expressions over the canonical form of a title: lower case, no accents,
+# single spaces, "|" between bracketed, comma or dash separated parts. "<name>" inserts a
+# fragment. Every gap between words is bounded, so no pattern can backtrack exponentially.
+# "~" marks text that a mask removed. "match" and "no_match" are invented titles; the tests
+# run all of them.
+
+# A combined title takes the first of these that any rule finds.
+priority:
+  - Database Administrator
+  - Data Engineer
+  - Data Scientist
+  - AI/ML Engineer
+  - BI
+  - Data Analyst
+
+fragments:
+  # One word inside the same part of a title.
+  # A list is a set of alternatives.
+  w: '[a-z0-9+#]+ '
+  builder: 'engineers?|developers?|dev|researcher|scientist|architect|programmer'
+  builder_vi: 'ky su|ki su|lap trinh vien|lap trinh|developer|engineer|dev'
+  ml_term: 'machine ?learning|deep ?learning|computer vision|nlp|llm|mlops|gen ?ai|generative ai|ml'
+  head_vi: 'chuyen vien|chuyen gia|nhan vien|truong phong|truong nhom|giam doc|ky su|ki su'
+  level: 'thuc tap sinh|thuc tap|intern|fresher|junior|senior|trainee|tap su'
+  # Jobs that mention AI as a tool or a product but do not build AI systems.
+  other_field:
+    - '\b(?:marketing|seo|content|copywriter|video|media|truyen thong|design|designer|do hoa|editor|edit|creator|artist|drawing|ban ve|photoshop|pts|corel|cad|youtube)\b'
+    - '\bthiet ke\b(?! (?:he thong|giai phap))'
+    - '\b(?:kinh doanh|sales?|telesales?|ban hang|tu van|chot don|tuyen sinh|business development)\b'
+    - '\b(?:gan nhan|dan nhan|kiem duyet|phan loai|xu ly du lieu|thu thap|annotat[a-z]*|label[a-z]*|bien phien dich)\b'
+    - '\b(?:business analyst|ba|phan tich nghiep vu)\b'
+    - '\b(?:product (?:manager|owner|executive|delivery)|quan ly (?:du an|san pham)|project (?:manager|coordinator|supporter))\b'
+    - '\b(?:testers?|test|qa|qc|accelerat[a-z]*|hardware|smt|smd)\b'
+    - '\b(?:nhan vien|chuyen vien|chuyen gia|cong tac vien|va) dao tao\b'
+    - '^dao tao\b'
+
+exclusions:
+  - name: negated_data_job
+    pattern: '\b(?:khong phai(?: la)?|not an?) (?:<w>)?(?:data|phan tich|ai|bi|ky su du lieu|dba)\b'
+    match:
+      - "Nhân Viên Kế Toán (Không Phải Data Analyst)"
+      - "Tuyen nhan vien kho, khong phai la phan tich du lieu"
+    no_match:
+      - "Data Analyst (không phải sale)"
+  - name: teaching
+    pattern: '\b(?:giang vien|giao vien|tro giang|gia su|teacher|lecturer|instructor|trainer)\b'
+    match:
+      - "Giảng Viên Khoa Học Dữ Liệu"
+      - "Part-time Lecturer (MBA / DBA)"
+      - "Trainer AI cho doanh nghiệp"
+    no_match:
+      - "Data Analyst (được đào tạo)"
+  # Writing courses about a subject is teaching work, not doing it.
+  - name: course_material
+    pattern: '\b(?:khoa hoc|hoc lieu) (?:data|ai)\b|\bphat trien (?:khoa hoc|hoc lieu)\b(?! du lieu)'
+    match:
+      - "Chuyên viên phát triển khóa học Data Analyst"
+      - "Phát triển học liệu AI"
+    no_match:
+      - "Chuyên viên phát triển khoa học dữ liệu"
+  # Here "AI" is auto insertion, the machine that places electronic components.
+  - name: auto_insertion_machine
+    pattern: '\b(?:may cam linh kien|auto insertion)\b'
+    match:
+      - "Kỹ sư AI - phụ trách máy cắm linh kiện"
+    no_match:
+      - "Kỹ sư AI"
+  # General Sewing Data is a time study method of the garment industry.
+  - name: garment_standard_data
+    pattern: '\b(?:gsd|general sewing data)\b'
+    match:
+      - "GSD Engineer - Kỹ sư dữ liệu chuẩn ngành may"
+    no_match:
+      - "Data Engineer"
+
+masks:
+  # "Company X is hiring ...": words in a company name say nothing about the job.
+  - name: company_name
+    pattern: '^.{0,120}?\b(?:cong ty|ngan hang|tap doan|nen tang|nha hang)\b.{0,100}?\b(?:tuyen dung|is hiring)\b'
+    match:
+      - "[HN] Công Ty Mẫu AI Lab Tuyển Dụng Thực Tập Sinh Kế Toán"
+    no_match:
+      - "Tuyển dụng Business Intelligence"
+  # "data" meaning a list of customers to call.
+  - name: sales_lead_data
+    pattern: >-
+      \bdata (?:khach (?:hang )?)?(?:co san|san co|san|nong|hot|duoc cung cap|cung cap san)\b|\b(?:co|duoc (?:cung cap|ho tro|cap)|cung cap|ho tro(?: 100)?|san|nguon|theo) (?:san )?data\b(?! (?:engineer|analy|scien|architect))
+    match:
+      - "Nhân Viên Telesales - Data Có Sẵn"
+      - "Nhan vien tu van (duoc cung cap data)"
+      - "Chốt đơn theo data khách hàng có sẵn"
+    no_match:
+      - "Senior Data Analyst"
+  - name: data_centre
+    pattern: '\b(?:data ?cent(?:er|re)|trung tam (?:du lieu|data))\b'
+    match:
+      - "Kỹ Sư Vận Hành Data Center"
+      - "Nhân viên trực trung tâm dữ liệu"
+    no_match:
+      - "Data Central Analyst"
+  - name: database_marketing
+    pattern: '\bdatabase marketing\b'
+    match:
+      - "Database Marketing Executive"
+    no_match:
+      - "Database Administrator"
+  # The name of a team or a department the job sits in or works with.
+  - name: team_or_department_name
+    pattern: '\bdata (?:analyst|analytics|science|engineering) team\b|(?:^|(?<=\| ))(?:phong|khoi) [a-z ]{0,60}?\b(?:phan tich du lieu|business intelligence)\b'
+    match:
+      - "Kế Toán Kho (Data Analyst Team)"
+      - "Cộng Tác Viên - Phòng Quản Trị Nợ và Phân Tích Dữ Liệu"
+      - "Trợ Lý Văn Phòng - Phòng Business Intelligence"
+    no_match:
+      - "Trưởng Phòng Phân Tích Dữ Liệu"
+  # A skill the job asks for is not the job.
+  - name: skill_requirement
+    pattern: '\b(?:biet|thanh thao|manh(?: ve)?|kha|co kinh nghiem(?: ve)?|yeu cau|co kien thuc(?: ve)?|uu tien|su dung)\b(?: [a-z0-9+#]+){1,6}|\bwith (?:[a-z0-9+#]+ ){1,3}?skills?\b'
+    match:
+      - "Nhân Viên Kế Hoạch (khá Power BI)"
+      - "Lập Trình Viên (có kinh nghiệm về sản phẩm AI)"
+      - "Nhân viên hành chính có kiến thức về phân tích dữ liệu"
+      - "Senior Developer with AI Skill"
+    no_match:
+      - "Data Analyst"
+
+roles:
+  - name: dba_title
+    role: Database Administrator
+    pattern: '\bdba\b|\bdata ?base admin[a-z]*'
+    match:
+      - "Database Administrator (Oracle)"
+      - "PM-DBA"
+      - "Thực Tập Sinh DBA"
+    no_match:
+      - "Database Developer"
+  - name: dba_operate_database
+    role: Database Administrator
+    pattern: '\b(?:quan tri|quan ly|van hanh) (?:<w>){0,4}?(?:co so du lieu|csdl|database)\b'
+    unless: '\b(?:dat dai|khach hang|marketing|kinh doanh|sales?|du an)\b'
+    match:
+      - "Chuyên Viên Quản Trị Cơ Sở Dữ Liệu"
+      - "Ky su quan tri he thong va CSDL"
+      - "Nhân Viên Vận Hành Server / Database"
+    no_match:
+      - "Chuyên Viên Quản Trị Dữ Liệu"
+      - "Nhân viên quản lý cơ sở dữ liệu khách hàng"
+      - "Cán bộ xây dựng CSDL đất đai"
+
+  - name: data_engineer_title
+    role: Data Engineer
+    pattern: '\bdata ?(?:ai )?(?:engineer(?:ing|s|g)?|architect(?:ure)?)\b'
+    unless: '\b(?:tester|test)\b'
+    match:
+      - "Senior Data Engineer"
+      - "DataEngineer (Junior)"
+      - "Data Architect"
+    no_match:
+      - "Test Engineer, Data Platform"
+      - "Data Center Engineer"
+  - name: data_engineer_vietnamese
+    role: Data Engineer
+    pattern: >-
+      \b(?:ky su|ki su) (?:cong nghe |ve )?(?:du lieu|data)\b(?! (?:~|scien|analy))|\bkien truc(?: su)?(?: truong)?(?: ve)?(?: giai phap)? (?:du lieu|data)\b
+    match:
+      - "Kỹ Sư Dữ Liệu"
+      - "Ky su data"
+      - "Chuyên viên Kiến trúc Giải pháp Dữ liệu"
+    no_match:
+      - "Kỹ sư xây dựng"
+      - "Kiến trúc sư thiết kế nhà ở"
+  - name: data_engineer_pipeline
+    role: Data Engineer
+    pattern: >-
+      \betl\b|\bdata ?warehous[a-z]*|\bdwh\b|\b(?:ky su|ki su|chuyen vien|phat trien) kho du lieu\b|\bbig ?data (?:<w>)?(?:engineer|developer|specialist)\b|\bhe thong big ?data\b|\bdata (?:platform|pipeline|integration|infrastructure)s? (?:engineer|developer|specialist|lead)\b
+    unless: '\b(?:tester|test|business analyst)\b'
+    match:
+      - "ETL Developer"
+      - "Data Warehouse Specialist"
+      - "Big Data Developer"
+    no_match:
+      - "Warehouse Supervisor"
+      - "Nhân viên data kho"
+      - "Mobile Developer (Big Data Retail)"
+
+  - name: data_scientist_title
+    role: Data Scientist
+    pattern: '\bdata ?scien(?:ce|tist)s?\b|\bdata analyst scientist\b|\bkhoa hoc du lieu\b'
+    unless: '\b(?:tu van|tuyen sinh|kinh doanh khoa hoc|sales?|telesales?)\b'
+    match:
+      - "Data Scientist"
+      - "Thực Tập Data Science"
+      - "Chuyên Viên Khoa Học Dữ Liệu"
+      - "Senior Data Analyst/Scientist"
+    no_match:
+      - "Tư vấn tuyển sinh khóa Data Science"
+      - "Analytical Development Scientist"
+
+  - name: ml_engineer
+    role: AI/ML Engineer
+    per_part: true
+    pattern: >-
+      \b(?:<ml_term>) (?:<w>){0,2}?(?:<builder>|specialist|lead|intern)\b|\b(?:<builder_vi>) (?:<w>){0,3}?(?:<ml_term>)\b|\b(?:<builder>|specialist) (?:<w>){0,2}?(?:machine ?learning|deep ?learning|computer vision|nlp|llm)\b|\b(?:<head_vi>) (?:ve )?(?:machine ?learning|deep ?learning|computer vision|nlp|llm|mlops)\b
+    unless: '<other_field>'
+    match:
+      - "Machine Learning Engineer"
+      - "Kỹ Sư Computer Vision"
+      - "Senior NLP Researcher"
+      - "Natural Language Processing (NLP) Engineer"
+      - "Chuyên gia học máy"
+    no_match:
+      - "Chuyên viên tuyển dụng, ML"
+      - "QA Engineer (LLM)"
+      - "Nhân viên dạy học may"
+  - name: ai_engineer
+    role: AI/ML Engineer
+    per_part: true
+    pattern: >-
+      \bai ?(?:ml )?(?:<w>){0,2}?(?:<builder>)\b|\b(?:<builder_vi>) (?:<w>){0,3}?ai\b
+    unless: '<other_field>'
+    match:
+      - "AI Engineer"
+      - "Kỹ sư AI"
+      - "Lập Trình Viên Trí Tuệ Nhân Tạo"
+      - "Software AI Engineer"
+      - "Nhân viên Dev AI"
+      - "Ky su lap trinh A.I"
+      - "AI Engineer (Generative Media)"
+      - "Kỹ sư AI chuyên về thị giác máy"
+      - "Tuyển Kỹ Sư AI, Nhân Viên Content Marketing"
+    no_match:
+      - "Mobile Developer (Data & AI Product)"
+      - "Nhân viên lập trình video AI"
+      - "Kỹ sư cầu đường tại Ái Nghĩa"
+  # "Developer (AI)": a bracket or dash that holds nothing but the AI field names the job.
+  - name: ai_field_of_developer
+    role: AI/ML Engineer
+    pattern: '\b(?:developer|engineer|lap trinh(?: vien)?) \| (?:backend \| )?(?:ai|ai applications?|generative ai|gen ai|computer vision|nlp|llm|machine ?learning|automation ai|ai automation)(?: \||$)'
+    match:
+      - "Python Developer (AI)"
+      - "Kỹ Sư Lập Trình (Computer Vision)"
+      - "Backend Developer - AI"
+      - "R&D Engineer (AI Application)"
+      - "Chuyên Viên Lập Trình (Automation AI)"
+    no_match:
+      - "Mobile Developer (Data & AI Product)"
+      - "Developer (AI project)"
+  - name: ai_generic_title
+    role: AI/ML Engineer
+    per_part: true
+    pattern: >-
+      \b(?:<head_vi>|<level>) (?:cao cap |chinh |ve |phat trien |ung dung |trien khai |nghien cuu |giai phap )?(?:va (?:phat trien |ung dung |trien khai ))?ai\b(?! (?:~|tai|thong|len|lam|cung))|\bai (?:ml\b|specialist|research|intern|trainee|lead|leader|expert|agent|automation|solution|platform|vision|engine\b|application (?:intern|specialist)|consultant)|\b(?:head of|leader|lead) ai\b
+    unless: '<other_field>'
+    match:
+      - "Chuyên Viên AI"
+      - "Thực Tập Sinh AI"
+      - "AI Solution Architect"
+      - "Head of AI"
+      - "Nhân viên AI Vision"
+    no_match:
+      - "Loyalty Data Analyst (AI Applications)"
+      - "AI Content Creator"
+      - "Nhân Viên Kinh Doanh Phần Mềm AI"
+      - "AI Agent Product Manager"
+      - "Công việc tại nhà, ai làm cũng được"
+  - name: ai_build_activity
+    role: AI/ML Engineer
+    per_part: true
+    pattern: '\b(?:nghien cuu|phat trien|trien khai|lap trinh|tich hop|tu dong hoa quy trinh) (?:<w>){0,3}?ai\b'
+    unless: '<other_field>'
+    match:
+      - "Triển Khai AI"
+      - "Phát triển ứng dụng AI"
+      - "Tích hợp hệ thống AI"
+      - "Kỹ Sư Tự Động Hóa Quy Trình AI"
+    no_match:
+      - "Phát triển thị trường cho phần mềm AI, mảng kinh doanh"
+      - "Triển khai phần mềm kế toán"
+
+  - name: bi_business_intelligence
+    role: BI
+    pattern: '\bbusiness intelligen(?:ce|t)\b'
+    unless: '\btester\b'
+    match:
+      - "Business Intelligence Manager"
+      - "Chuyên viên Báo cáo Quản trị (Business Intelligence)"
+    no_match:
+      - "Business Analyst"
+  - name: bi_abbreviation
+    role: BI
+    pattern: >-
+      \bbi (?:data )?(?:analyst|developer|engineer|executive|specialist|manager|lead|leader|intern|consultant|solution)\b|\b(?:chuyen vien(?: cao cap)?|nhan vien|analyst|developer|engineer|kiem|lap trinh vien|thuc tap sinh) bi\b|^(?=.*\b(?:data|du lieu|phan tich|bao cao)\b)(?:.*\| )?bi(?: \||$)
+    unless: '\b(?:vong|xep|cat|uong|bao|thiet) bi\b'
+    match:
+      - "BI Developer"
+      - "Chuyên viên BI"
+      - "Phân tích nghiệp vụ kiêm BI"
+      - "Chuyên viên phân tích số liệu quản trị (BI)"
+    no_match:
+      - "Nhân viên kinh doanh vòng bi"
+      - "Nhân viên tư vấn tại Uông Bí"
+      - "Nhân viên tư vấn (BI)"
+  - name: bi_tool_title
+    role: BI
+    pattern: >-
+      \b(?:power ?bi|tableau) (?:<w>)?(?:developer|specialist|analyst|engineer|consultant|expert)\b|\b(?:developer|engineer|lap trinh(?: vien)?|chuyen vien|phat trien) (?:power ?bi|tableau)\b
+    match:
+      - "Power BI Developer"
+      - "Data Analyst (Power BI Specialist)"
+      - "Lập trình viên PowerBI"
+    no_match:
+      - "Data Analyst (Tableau)"
+      - "Kế toán biết Power BI"
+
+  - name: data_analyst_english
+    role: Data Analyst
+    pattern: >-
+      \bdata ?(?:analyst|analysts|analysis|analysist|analytics?|analyse|analyzer|insights?)\b|\bdata (?:intelligen(?:t|ce)) analyst\b
+    match:
+      - "Data Analyst Intern"
+      - "DataAnalyst"
+      - "HR Data Analysis"
+      - "Senior Data Insight"
+    no_match:
+      - "Business Analyst (Data)"
+      - "Data Entry"
+  - name: analytics_function
+    role: Data Analyst
+    pattern: '\banalytics\b'
+    unless: '\b(?:marketing executive|kinh doanh|sales executive)\b'
+    match:
+      - "Digital Analytics Manager"
+      - "Customer Analytics Officer"
+    no_match:
+      - "Analytical Chemist"
+  - name: data_analyst_vietnamese
+    role: Data Analyst
+    pattern: >-
+      \bphan tich (?:(?:va )?(?:quan ly|quan tri|tong hop|xu ly|bao cao|cap nhat|khai thac) |va (?:<w>){1,3}?)?(?:du lieu|data)\b|\bquan tri du lieu (?:<w>){0,2}?(?:\| )?(?:mang )?phan tich (?:va )?bao cao\b
+    match:
+      - "Chuyên Viên Phân Tích Dữ Liệu"
+      - "nhan vien phan tich du lieu"
+      - "Phân tích và tổng hợp dữ liệu"
+      - "Phân Tích & Quản Lý Dữ Liệu Kinh Doanh"
+      - "Quản trị dữ liệu (Mảng Phân tích & Báo cáo)"
+    no_match:
+      - "Chuyên viên phân tích tài chính"
+      - "Chuyên viên phân tích nghiệp vụ"
+      - "Nhân viên nhập dữ liệu"
+      - "Nhân viên thống kê phân tích số liệu"
+  # "Figures analysis" also names book-keeping and clerical work, so it needs a clean title.
+  - name: data_analyst_figures
+    role: Data Analyst
+    pattern: '\bphan tich so lieu\b'
+    unless: '\b(?:ke toan|thong ke|admin|iso|r d)\b'
+    match:
+      - "Nhân Viên Phân Tích Số Liệu"
+    no_match:
+      - "Nhân viên thống kê phân tích số liệu"
+      - "Sales Admin (phân tích số liệu)"
+      - "Kế toán phân tích số liệu"
+
+# Only explain why a title is OTHER; they never change the role.
+reasons:
+  - name: data_entry
+    pattern: '\b(?:data entry|nhap lieu|nhap (?:<w>)?du lieu|nhap data)\b'
+    match:
+      - "Nhân Viên Nhập Liệu"
+      - "Data Entry Clerk"
+    no_match:
+      - "Nhân viên nhập kho"
+  - name: data_processing
+    pattern: '\b(?:xu ly|gan nhan|dan nhan|phan loai|thu thap|so hoa|kiem tra|doi chieu|xac thuc) (?:<w>)?(?:du lieu|data)\b|\bdata (?:processor|processing|collector|clerk|checker|annotator)\b'
+    match:
+      - "Nhân viên xử lý dữ liệu"
+      - "Data Annotator"
+    no_match:
+      - "Nhân viên xử lý nợ"
+  - name: land_or_map_data
+    pattern: '\b(?:dat dai|gis|ban do|dia chinh|trac dia)\b'
+    match:
+      - "Chuyên viên quản lý đất đai / GIS"
+    no_match:
+      - "Nhân viên kinh doanh"
+  - name: business_analyst
+    pattern: '\b(?:business analyst|phan tich nghiep vu|ba)\b'
+    match:
+      - "Business Analyst"
+      - "Chuyên viên phân tích nghiệp vụ"
+    no_match:
+      - "Bảo vệ"
+  - name: financial_analyst
+    pattern: '\b(?:financial analyst|phan tich tai chinh|phan tich dau tu)\b'
+    match:
+      - "Chuyên viên Phân tích Tài chính"
+    no_match:
+      - "Kế toán tài chính"
+  - name: ai_in_another_job
+    pattern: '\b(?:ai|<ml_term>)\b'
+    match:
+      - "Nhân viên dựng video AI"
+    no_match:
+      - "Nhân viên lái xe"
+  - name: bi_in_another_job
+    pattern: '\b(?:bi|power ?bi|tableau)\b'
+    match:
+      - "Nhân viên tổng hợp (Tableau)"
+    no_match:
+      - "Nhân viên bia"
+  - name: data_job_unclear
+    pattern: '\b(?:data|du lieu|database|csdl)\b'
+    match:
+      - "Data Intern"
+      - "Trưởng nhóm dữ liệu"
+      - "Database Developer"
+    no_match:
+      - "Dataset"
