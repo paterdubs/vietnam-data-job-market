@@ -1,0 +1,226 @@
+role,profile,scenario,status,n_postings,n_matched,skill_1,new_matches_1,matches_after_1,mentions_1,basis_1,skill_2,new_matches_2,matches_after_2,mentions_2,basis_2,skill_3,new_matches_3,matches_after_3,mentions_3,basis_3,same_first,same_set
+Tất cả Data/AI,none,base,ok,833,0,Python,0,0,648,progress,SQL,4,4,492,new_matches,Excel,27,31,161,new_matches,True,True
+Tất cả Data/AI,none,threshold_50,ok,833,0,Python,0,0,648,progress,SQL,15,15,492,new_matches,Power BI,52,67,259,new_matches,True,False
+Tất cả Data/AI,none,threshold_70,ok,833,0,Python,0,0,648,progress,SQL,0,0,492,progress,Excel,8,8,161,new_matches,True,True
+Tất cả Data/AI,none,drop_C,ok,110,0,SQL,0,0,72,progress,Excel,6,6,33,new_matches,Python,7,13,82,new_matches,False,True
+Tất cả Data/AI,none,only_2026,ok,552,0,Python,0,0,426,progress,Excel,3,3,94,new_matches,Power BI,8,11,167,new_matches,True,False
+Tất cả Data/AI,none,min_skills_2,ok,888,0,Python,0,0,657,progress,SQL,6,6,505,new_matches,Excel,29,35,182,new_matches,True,True
+Tất cả Data/AI,none,min_skills_4,ok,787,0,Python,0,0,637,progress,SQL,0,0,468,progress,Excel,13,13,137,new_matches,True,True
+Tất cả Data/AI,none,count_generic,ok,852,0,Python,0,0,655,progress,SQL,5,5,495,new_matches,Excel,23,28,164,new_matches,True,True
+Tất cả Data/AI,none,entry_only,ok,215,0,Python,0,0,171,progress,Machine Learning,1,1,119,new_matches,Deep Learning,5,6,61,new_matches,True,False
+Tất cả Data/AI,excel,base,ok,833,0,SQL,16,16,492,new_matches,Power BI,38,54,259,new_matches,Tableau,25,79,185,new_matches,True,True
+Tất cả Data/AI,excel,threshold_50,ok,833,0,SQL,35,35,492,new_matches,Power BI,51,86,259,new_matches,Python,44,130,648,new_matches,True,False
+Tất cả Data/AI,excel,threshold_70,ok,833,0,Python,0,0,648,progress,SQL,8,8,492,new_matches,Power BI,25,33,259,new_matches,False,False
+Tất cả Data/AI,excel,drop_C,ok,110,0,SQL,6,6,72,new_matches,Python,7,13,82,new_matches,Power BI,10,23,41,new_matches,True,False
+Tất cả Data/AI,excel,only_2026,ok,552,0,SQL,7,7,308,new_matches,Power BI,25,32,167,new_matches,Tableau,20,52,125,new_matches,True,True
+Tất cả Data/AI,excel,min_skills_2,ok,888,0,Power BI,20,20,276,new_matches,SQL,48,68,505,new_matches,Tableau,27,95,187,new_matches,False,True
+Tất cả Data/AI,excel,min_skills_4,ok,787,0,Python,0,0,637,progress,SQL,13,13,468,new_matches,Power BI,37,50,245,new_matches,False,False
+Tất cả Data/AI,excel,count_generic,ok,852,0,SQL,14,14,495,new_matches,Power BI,37,51,260,new_matches,Tableau,23,74,185,new_matches,True,True
+Tất cả Data/AI,excel,entry_only,ok,215,0,SQL,5,5,110,new_matches,Power BI,8,13,62,new_matches,Tableau,4,17,44,new_matches,True,True
+Tất cả Data/AI,excel_sql,base,ok,833,16,Power BI,38,54,259,new_matches,Tableau,25,79,185,new_matches,Python,34,113,648,new_matches,True,True
+Tất cả Data/AI,excel_sql,threshold_50,ok,833,35,Power BI,51,86,259,new_matches,Python,44,130,648,new_matches,Tableau,33,163,185,new_matches,True,True
+Tất cả Data/AI,excel_sql,threshold_70,ok,833,0,Power BI,20,20,259,new_matches,Tableau,25,45,185,new_matches,Python,20,65,648,new_matches,True,True
+Tất cả Data/AI,excel_sql,drop_C,ok,110,6,Python,7,13,82,new_matches,Power BI,10,23,41,new_matches,Data Warehouse,5,28,18,new_matches,False,False
+Tất cả Data/AI,excel_sql,only_2026,ok,552,7,Power BI,25,32,167,new_matches,Tableau,20,52,125,new_matches,Python,14,66,426,new_matches,True,True
+Tất cả Data/AI,excel_sql,min_skills_2,ok,888,18,Power BI,50,68,276,new_matches,Tableau,27,95,187,new_matches,Python,38,133,657,new_matches,True,True
+Tất cả Data/AI,excel_sql,min_skills_4,ok,787,0,Power BI,30,30,245,new_matches,Tableau,24,54,176,new_matches,Python,32,86,637,new_matches,True,True
+Tất cả Data/AI,excel_sql,count_generic,ok,852,14,Power BI,37,51,260,new_matches,Tableau,23,74,185,new_matches,Python,32,106,655,new_matches,True,True
+Tất cả Data/AI,excel_sql,entry_only,ok,215,5,Power BI,8,13,62,new_matches,Tableau,4,17,44,new_matches,Python,10,27,171,new_matches,True,True
+Tất cả Data/AI,python_sql,base,ok,833,4,Excel,27,31,161,new_matches,Power BI,45,76,259,new_matches,Tableau,37,113,185,new_matches,True,True
+Tất cả Data/AI,python_sql,threshold_50,ok,833,15,Power BI,52,67,259,new_matches,Excel,63,130,161,new_matches,Tableau,33,163,185,new_matches,False,True
+Tất cả Data/AI,python_sql,threshold_70,ok,833,0,Excel,8,8,161,new_matches,Power BI,25,33,259,new_matches,Tableau,32,65,185,new_matches,True,True
+Tất cả Data/AI,python_sql,drop_C,ok,110,0,Excel,13,13,33,new_matches,Power BI,10,23,41,new_matches,Data Warehouse,5,28,18,new_matches,True,False
+Tất cả Data/AI,python_sql,only_2026,ok,552,2,Power BI,8,10,167,new_matches,Excel,29,39,94,new_matches,Tableau,27,66,125,new_matches,False,True
+Tất cả Data/AI,python_sql,min_skills_2,ok,888,6,Excel,29,35,182,new_matches,Power BI,59,94,276,new_matches,Tableau,39,133,187,new_matches,True,True
+Tất cả Data/AI,python_sql,min_skills_4,ok,787,0,Excel,13,13,137,new_matches,Power BI,37,50,245,new_matches,Tableau,36,86,176,new_matches,True,True
+Tất cả Data/AI,python_sql,count_generic,ok,852,5,Excel,23,28,164,new_matches,Power BI,39,67,260,new_matches,Tableau,39,106,185,new_matches,True,True
+Tất cả Data/AI,python_sql,entry_only,ok,215,1,Excel,5,6,40,new_matches,Power BI,10,16,62,new_matches,Tableau,11,27,44,new_matches,True,True
+Tất cả Data/AI,sql_powerbi_excel,base,ok,833,54,Tableau,25,79,185,new_matches,Python,34,113,648,new_matches,Data Warehouse,23,136,174,new_matches,True,True
+Tất cả Data/AI,sql_powerbi_excel,threshold_50,ok,833,86,Python,44,130,648,new_matches,Tableau,33,163,185,new_matches,Statistics,28,191,161,new_matches,False,False
+Tất cả Data/AI,sql_powerbi_excel,threshold_70,ok,833,20,Tableau,25,45,185,new_matches,Python,20,65,648,new_matches,Statistics,23,88,161,new_matches,True,False
+Tất cả Data/AI,sql_powerbi_excel,drop_C,ok,110,11,Python,12,23,82,new_matches,Data Warehouse,5,28,18,new_matches,Tableau,2,30,23,new_matches,False,True
+Tất cả Data/AI,sql_powerbi_excel,only_2026,ok,552,32,Tableau,20,52,125,new_matches,Python,14,66,426,new_matches,Data Warehouse,17,83,110,new_matches,True,True
+Tất cả Data/AI,sql_powerbi_excel,min_skills_2,ok,888,68,Tableau,27,95,187,new_matches,Python,38,133,657,new_matches,Data Warehouse,26,159,180,new_matches,True,True
+Tất cả Data/AI,sql_powerbi_excel,min_skills_4,ok,787,30,Tableau,24,54,176,new_matches,Python,32,86,637,new_matches,Data Warehouse,22,108,170,new_matches,True,True
+Tất cả Data/AI,sql_powerbi_excel,count_generic,ok,852,51,Tableau,23,74,185,new_matches,Python,32,106,655,new_matches,Data Warehouse,21,127,175,new_matches,True,True
+Tất cả Data/AI,sql_powerbi_excel,entry_only,ok,215,13,Tableau,4,17,44,new_matches,Python,10,27,171,new_matches,Google Sheets,7,34,19,new_matches,True,False
+Data Analyst,none,base,ok,244,0,SQL,0,0,209,progress,Excel,16,16,140,new_matches,Power BI,37,53,181,new_matches,True,True
+Data Analyst,none,threshold_50,ok,244,0,SQL,0,0,209,progress,Excel,35,35,140,new_matches,Power BI,48,83,181,new_matches,True,True
+Data Analyst,none,threshold_70,ok,244,0,SQL,0,0,209,progress,Power BI,0,0,181,progress,Excel,20,20,140,new_matches,True,True
+Data Analyst,none,drop_C,ok,39,0,SQL,0,0,32,progress,Excel,6,6,28,new_matches,Python,5,11,22,new_matches,True,False
+Data Analyst,none,only_2026,ok,165,0,SQL,0,0,138,progress,Excel,7,7,83,new_matches,Power BI,24,31,125,new_matches,True,True
+Data Analyst,none,min_skills_2,ok,279,0,SQL,0,0,219,progress,Excel,18,18,158,new_matches,Power BI,48,66,197,new_matches,True,True
+Data Analyst,none,min_skills_4,ok,214,0,SQL,0,0,189,progress,Power BI,0,0,168,progress,Excel,30,30,117,new_matches,True,True
+Data Analyst,none,count_generic,ok,248,0,SQL,0,0,211,progress,Excel,14,14,140,new_matches,Power BI,36,50,182,new_matches,True,True
+Data Analyst,none,entry_only,ok,56,0,SQL,0,0,46,progress,Excel,5,5,37,new_matches,Power BI,8,13,46,new_matches,True,True
+Data Analyst,excel,base,ok,244,0,SQL,16,16,209,new_matches,Power BI,37,53,181,new_matches,Tableau,21,74,132,new_matches,True,True
+Data Analyst,excel,threshold_50,ok,244,0,SQL,35,35,209,new_matches,Power BI,48,83,181,new_matches,Python,31,114,145,new_matches,True,False
+Data Analyst,excel,threshold_70,ok,244,0,SQL,0,0,209,progress,Power BI,20,20,181,new_matches,Tableau,23,43,132,new_matches,True,True
+Data Analyst,excel,drop_C,ok,39,0,SQL,6,6,32,new_matches,Python,5,11,22,new_matches,Power BI,7,18,25,new_matches,True,False
+Data Analyst,excel,only_2026,ok,165,0,SQL,7,7,138,new_matches,Power BI,24,31,125,new_matches,Tableau,18,49,95,new_matches,True,True
+Data Analyst,excel,min_skills_2,ok,279,0,Power BI,19,19,197,new_matches,SQL,47,66,219,new_matches,Tableau,23,89,134,new_matches,False,True
+Data Analyst,excel,min_skills_4,ok,214,0,SQL,0,0,189,progress,Power BI,30,30,168,new_matches,Tableau,20,50,127,new_matches,True,True
+Data Analyst,excel,count_generic,ok,248,0,SQL,14,14,211,new_matches,Power BI,36,50,182,new_matches,Tableau,19,69,132,new_matches,True,True
+Data Analyst,excel,entry_only,ok,56,0,SQL,5,5,46,new_matches,Power BI,8,13,46,new_matches,Google Sheets,4,17,18,new_matches,True,False
+Data Analyst,excel_sql,base,ok,244,16,Power BI,37,53,181,new_matches,Tableau,21,74,132,new_matches,Python,26,100,145,new_matches,True,True
+Data Analyst,excel_sql,threshold_50,ok,244,35,Power BI,48,83,181,new_matches,Python,31,114,145,new_matches,Tableau,28,142,132,new_matches,True,True
+Data Analyst,excel_sql,threshold_70,ok,244,0,Power BI,20,20,181,new_matches,Tableau,23,43,132,new_matches,Python,18,61,145,new_matches,True,True
+Data Analyst,excel_sql,drop_C,ok,39,6,Python,5,11,22,new_matches,Power BI,7,18,25,new_matches,Data Warehouse,4,22,4,new_matches,False,False
+Data Analyst,excel_sql,only_2026,ok,165,7,Power BI,24,31,125,new_matches,Tableau,18,49,95,new_matches,Python,13,62,96,new_matches,True,True
+Data Analyst,excel_sql,min_skills_2,ok,279,18,Power BI,48,66,197,new_matches,Tableau,23,89,134,new_matches,Python,29,118,148,new_matches,True,True
+Data Analyst,excel_sql,min_skills_4,ok,214,0,Power BI,30,30,168,new_matches,Tableau,20,50,127,new_matches,Python,26,76,139,new_matches,True,True
+Data Analyst,excel_sql,count_generic,ok,248,14,Power BI,36,50,182,new_matches,Tableau,19,69,132,new_matches,Python,26,95,146,new_matches,True,True
+Data Analyst,excel_sql,entry_only,ok,56,5,Power BI,8,13,46,new_matches,Google Sheets,4,17,18,new_matches,Python,6,23,31,new_matches,True,False
+Data Analyst,python_sql,base,ok,244,3,Excel,24,27,140,new_matches,Power BI,41,68,181,new_matches,Tableau,32,100,132,new_matches,True,True
+Data Analyst,python_sql,threshold_50,ok,244,11,Power BI,46,57,181,new_matches,Excel,57,114,140,new_matches,Tableau,28,142,132,new_matches,False,True
+Data Analyst,python_sql,threshold_70,ok,244,0,Excel,8,8,140,new_matches,Power BI,25,33,181,new_matches,Tableau,28,61,132,new_matches,True,True
+Data Analyst,python_sql,drop_C,ok,39,0,Excel,11,11,28,new_matches,Power BI,7,18,25,new_matches,Data Warehouse,4,22,4,new_matches,True,False
+Data Analyst,python_sql,only_2026,ok,165,2,Power BI,8,10,125,new_matches,Excel,28,38,83,new_matches,Tableau,24,62,95,new_matches,False,True
+Data Analyst,python_sql,min_skills_2,ok,279,4,Excel,26,30,158,new_matches,Power BI,54,84,197,new_matches,Tableau,34,118,134,new_matches,True,True
+Data Analyst,python_sql,min_skills_4,ok,214,0,Excel,10,10,117,new_matches,Power BI,34,44,168,new_matches,Tableau,32,76,127,new_matches,True,True
+Data Analyst,python_sql,count_generic,ok,248,4,Excel,22,26,140,new_matches,Power BI,35,61,182,new_matches,Tableau,34,95,132,new_matches,True,True
+Data Analyst,python_sql,entry_only,ok,56,1,Excel,5,6,37,new_matches,Power BI,8,14,46,new_matches,Tableau,9,23,32,new_matches,True,True
+Data Analyst,sql_powerbi_excel,base,ok,244,53,Tableau,21,74,132,new_matches,Python,26,100,145,new_matches,Data Warehouse,21,121,65,new_matches,True,True
+Data Analyst,sql_powerbi_excel,threshold_50,ok,244,83,Python,31,114,145,new_matches,Tableau,28,142,132,new_matches,Statistics,23,165,74,new_matches,False,False
+Data Analyst,sql_powerbi_excel,threshold_70,ok,244,20,Tableau,23,43,132,new_matches,Python,18,61,145,new_matches,Statistics,22,83,74,new_matches,True,False
+Data Analyst,sql_powerbi_excel,drop_C,ok,39,11,Python,7,18,22,new_matches,Data Warehouse,4,22,4,new_matches,Tableau,2,24,13,new_matches,False,True
+Data Analyst,sql_powerbi_excel,only_2026,ok,165,31,Tableau,18,49,95,new_matches,Python,13,62,96,new_matches,Data Warehouse,16,78,47,new_matches,True,True
+Data Analyst,sql_powerbi_excel,min_skills_2,ok,279,66,Tableau,23,89,134,new_matches,Python,29,118,148,new_matches,Data Warehouse,24,142,70,new_matches,True,True
+Data Analyst,sql_powerbi_excel,min_skills_4,ok,214,30,Tableau,20,50,127,new_matches,Python,26,76,139,new_matches,Data Warehouse,20,96,61,new_matches,True,True
+Data Analyst,sql_powerbi_excel,count_generic,ok,248,50,Tableau,19,69,132,new_matches,Python,26,95,146,new_matches,Data Warehouse,19,114,66,new_matches,True,True
+Data Analyst,sql_powerbi_excel,entry_only,ok,56,13,Google Sheets,4,17,18,new_matches,Python,6,23,31,new_matches,Tableau,6,29,32,new_matches,False,False
+Data Engineer,none,base,ok,148,0,SQL,0,0,134,progress,AWS,1,1,71,new_matches,Data Modeling,2,3,65,new_matches,True,True
+Data Engineer,none,threshold_50,ok,148,0,SQL,0,0,134,progress,Python,2,2,124,new_matches,AWS,4,6,71,new_matches,True,False
+Data Engineer,none,threshold_70,ok,148,0,SQL,0,0,134,progress,Python,0,0,124,progress,Data Warehouse,1,1,86,new_matches,True,False
+Data Engineer,none,drop_C,too_few_postings,20,,,,,,,,,,,,,,,,,,
+Data Engineer,none,only_2026,ok,87,0,SQL,0,0,75,progress,Data Modeling,1,1,43,new_matches,ETL,1,2,59,new_matches,True,False
+Data Engineer,none,min_skills_2,ok,150,0,SQL,0,0,135,progress,Python,1,1,125,new_matches,Azure,2,3,61,new_matches,True,False
+Data Engineer,none,min_skills_4,ok,144,0,SQL,0,0,132,progress,Python,0,0,124,progress,Azure,2,2,61,new_matches,True,False
+Data Engineer,none,count_generic,ok,149,0,SQL,0,0,135,progress,Python,1,1,125,new_matches,Power BI,2,3,33,new_matches,True,False
+Data Engineer,none,entry_only,ok,34,0,Python,0,0,30,progress,SQL,0,0,29,progress,Machine Learning,2,2,10,new_matches,False,False
+Data Engineer,excel,base,ok,148,0,SQL,0,0,134,progress,AWS,1,1,71,new_matches,Data Modeling,2,3,65,new_matches,True,True
+Data Engineer,excel,threshold_50,ok,148,0,SQL,0,0,134,progress,Python,2,2,124,new_matches,AWS,4,6,71,new_matches,True,False
+Data Engineer,excel,threshold_70,ok,148,0,SQL,0,0,134,progress,Python,0,0,124,progress,Data Warehouse,1,1,86,new_matches,True,False
+Data Engineer,excel,drop_C,too_few_postings,20,,,,,,,,,,,,,,,,,,
+Data Engineer,excel,only_2026,ok,87,0,SQL,0,0,75,progress,Data Modeling,1,1,43,new_matches,ETL,1,2,59,new_matches,True,False
+Data Engineer,excel,min_skills_2,ok,150,0,SQL,0,0,135,progress,Python,1,1,125,new_matches,Azure,2,3,61,new_matches,True,False
+Data Engineer,excel,min_skills_4,ok,144,0,SQL,0,0,132,progress,Python,0,0,124,progress,Azure,2,2,61,new_matches,True,False
+Data Engineer,excel,count_generic,ok,149,0,SQL,0,0,135,progress,Python,1,1,125,new_matches,Power BI,2,3,33,new_matches,True,False
+Data Engineer,excel,entry_only,ok,34,0,Python,0,0,30,progress,SQL,0,0,29,progress,Machine Learning,2,2,10,new_matches,False,False
+Data Engineer,excel_sql,base,ok,148,0,AWS,1,1,71,new_matches,Data Modeling,2,3,65,new_matches,Oracle,2,5,33,new_matches,True,True
+Data Engineer,excel_sql,threshold_50,ok,148,0,Python,2,2,124,new_matches,AWS,4,6,71,new_matches,Power BI,4,10,33,new_matches,False,False
+Data Engineer,excel_sql,threshold_70,ok,148,0,Python,0,0,124,progress,Data Warehouse,1,1,86,new_matches,Azure,1,2,61,new_matches,False,False
+Data Engineer,excel_sql,drop_C,too_few_postings,20,,,,,,,,,,,,,,,,,,
+Data Engineer,excel_sql,only_2026,ok,87,0,Data Modeling,1,1,43,new_matches,ETL,1,2,59,new_matches,Python,0,2,72,progress,False,False
+Data Engineer,excel_sql,min_skills_2,ok,150,0,Python,1,1,125,new_matches,Azure,2,3,61,new_matches,Power BI,2,5,33,new_matches,False,False
+Data Engineer,excel_sql,min_skills_4,ok,144,0,Python,0,0,124,progress,Azure,2,2,61,new_matches,Power BI,2,4,33,new_matches,False,False
+Data Engineer,excel_sql,count_generic,ok,149,0,Python,1,1,125,new_matches,Power BI,2,3,33,new_matches,Data Warehouse,1,4,86,new_matches,False,False
+Data Engineer,excel_sql,entry_only,ok,34,0,Data Modeling,1,1,11,new_matches,ETL,1,2,23,new_matches,Python,0,2,30,progress,False,False
+Data Engineer,python_sql,base,ok,148,0,Azure,2,2,61,new_matches,Power BI,2,4,33,new_matches,AWS,2,6,71,new_matches,True,True
+Data Engineer,python_sql,threshold_50,ok,148,2,AWS,4,6,71,new_matches,Power BI,4,10,33,new_matches,Spark,3,13,83,new_matches,False,False
+Data Engineer,python_sql,threshold_70,ok,148,0,Data Warehouse,1,1,86,new_matches,Azure,1,2,61,new_matches,Spark,1,3,83,new_matches,False,False
+Data Engineer,python_sql,drop_C,too_few_postings,20,,,,,,,,,,,,,,,,,,
+Data Engineer,python_sql,only_2026,ok,87,0,Azure,2,2,37,new_matches,Data Warehouse,1,3,45,new_matches,ETL,2,5,59,new_matches,True,False
+Data Engineer,python_sql,min_skills_2,ok,150,1,Azure,2,3,61,new_matches,Power BI,2,5,33,new_matches,AWS,2,7,71,new_matches,True,True
+Data Engineer,python_sql,min_skills_4,ok,144,0,Azure,2,2,61,new_matches,Power BI,2,4,33,new_matches,ETL,1,5,109,new_matches,True,False
+Data Engineer,python_sql,count_generic,ok,149,1,Power BI,2,3,33,new_matches,Data Warehouse,1,4,86,new_matches,ETL,2,6,109,new_matches,False,False
+Data Engineer,python_sql,entry_only,ok,34,0,Machine Learning,2,2,10,new_matches,Data Modeling,1,3,11,new_matches,ETL,1,4,23,new_matches,False,False
+Data Engineer,sql_powerbi_excel,base,ok,148,0,Python,2,2,124,new_matches,Spark,2,4,83,new_matches,ETL,3,7,109,new_matches,True,True
+Data Engineer,sql_powerbi_excel,threshold_50,ok,148,1,Python,5,6,124,new_matches,ETL,4,10,109,new_matches,Data Warehouse,6,16,86,new_matches,True,False
+Data Engineer,sql_powerbi_excel,threshold_70,ok,148,0,Oracle,1,1,33,new_matches,Python,0,1,124,progress,Machine Learning,2,3,40,new_matches,False,False
+Data Engineer,sql_powerbi_excel,drop_C,too_few_postings,20,,,,,,,,,,,,,,,,,,
+Data Engineer,sql_powerbi_excel,only_2026,ok,87,0,Data Modeling,1,1,43,new_matches,ETL,1,2,59,new_matches,Python,1,3,72,new_matches,False,False
+Data Engineer,sql_powerbi_excel,min_skills_2,ok,150,0,Python,3,3,125,new_matches,Spark,2,5,83,new_matches,ETL,3,8,109,new_matches,True,True
+Data Engineer,sql_powerbi_excel,min_skills_4,ok,144,0,Python,2,2,124,new_matches,Spark,2,4,83,new_matches,ETL,3,7,109,new_matches,True,True
+Data Engineer,sql_powerbi_excel,count_generic,ok,149,0,Python,3,3,125,new_matches,Data Warehouse,1,4,86,new_matches,ETL,2,6,109,new_matches,True,False
+Data Engineer,sql_powerbi_excel,entry_only,ok,34,0,Python,2,2,30,new_matches,ETL,1,3,23,new_matches,AWS,2,5,16,new_matches,True,False
+Data Scientist,none,base,ok,85,0,Machine Learning,0,0,82,progress,Statistics,1,1,56,new_matches,Deep Learning,1,2,30,new_matches,True,True
+Data Scientist,none,threshold_50,ok,85,0,Machine Learning,0,0,82,progress,Deep Learning,2,2,30,new_matches,Python,1,3,83,new_matches,True,False
+Data Scientist,none,threshold_70,ok,85,0,Machine Learning,0,0,82,progress,Python,0,0,83,progress,SQL,1,1,65,new_matches,True,False
+Data Scientist,none,drop_C,too_few_postings,4,,,,,,,,,,,,,,,,,,
+Data Scientist,none,only_2026,ok,70,0,Python,0,0,69,progress,Machine Learning,0,0,67,progress,LLM,2,2,12,new_matches,False,False
+Data Scientist,none,min_skills_2,ok,86,0,Machine Learning,0,0,82,progress,Statistics,1,1,57,new_matches,Deep Learning,1,2,30,new_matches,True,True
+Data Scientist,none,min_skills_4,ok,83,0,Python,0,0,83,progress,Machine Learning,0,0,80,progress,SQL,3,3,65,new_matches,False,False
+Data Scientist,none,count_generic,ok,85,0,Python,0,0,83,progress,Machine Learning,0,0,82,progress,SQL,1,1,65,new_matches,False,False
+Data Scientist,none,entry_only,too_few_postings,20,,,,,,,,,,,,,,,,,,
+Data Scientist,excel,base,ok,85,0,Machine Learning,0,0,82,progress,Python,3,3,83,new_matches,Deep Learning,2,5,30,new_matches,True,True
+Data Scientist,excel,threshold_50,ok,85,0,Machine Learning,0,0,82,progress,Python,4,4,83,new_matches,Statistics,3,7,56,new_matches,True,False
+Data Scientist,excel,threshold_70,ok,85,0,Machine Learning,0,0,82,progress,Python,0,0,83,progress,SQL,3,3,65,new_matches,True,False
+Data Scientist,excel,drop_C,too_few_postings,4,,,,,,,,,,,,,,,,,,
+Data Scientist,excel,only_2026,ok,70,0,Python,0,0,69,progress,Machine Learning,1,1,67,new_matches,SQL,1,2,53,new_matches,False,False
+Data Scientist,excel,min_skills_2,ok,86,0,Machine Learning,0,0,82,progress,Python,3,3,83,new_matches,Deep Learning,2,5,30,new_matches,True,True
+Data Scientist,excel,min_skills_4,ok,83,0,Python,0,0,83,progress,Machine Learning,3,3,80,new_matches,SQL,1,4,65,new_matches,False,False
+Data Scientist,excel,count_generic,ok,85,0,Python,0,0,83,progress,Machine Learning,0,0,82,progress,SQL,3,3,65,new_matches,False,False
+Data Scientist,excel,entry_only,too_few_postings,20,,,,,,,,,,,,,,,,,,
+Data Scientist,excel_sql,base,ok,85,0,Machine Learning,2,2,82,new_matches,Python,2,4,83,new_matches,Statistics,3,7,56,new_matches,True,True
+Data Scientist,excel_sql,threshold_50,ok,85,0,Machine Learning,3,3,82,new_matches,Python,2,5,83,new_matches,MLOps,5,10,30,new_matches,True,False
+Data Scientist,excel_sql,threshold_70,ok,85,0,Machine Learning,0,0,82,progress,Python,3,3,83,new_matches,Azure,1,4,24,new_matches,True,False
+Data Scientist,excel_sql,drop_C,too_few_postings,4,,,,,,,,,,,,,,,,,,
+Data Scientist,excel_sql,only_2026,ok,70,0,Python,0,0,69,progress,Machine Learning,2,2,67,new_matches,Statistics,3,5,46,new_matches,False,True
+Data Scientist,excel_sql,min_skills_2,ok,86,0,Machine Learning,2,2,82,new_matches,Python,2,4,83,new_matches,Statistics,3,7,57,new_matches,True,True
+Data Scientist,excel_sql,min_skills_4,ok,83,0,Python,2,2,83,new_matches,Machine Learning,2,4,80,new_matches,Statistics,2,6,55,new_matches,False,True
+Data Scientist,excel_sql,count_generic,ok,85,0,Python,0,0,83,progress,Machine Learning,3,3,82,new_matches,Statistics,1,4,56,new_matches,False,True
+Data Scientist,excel_sql,entry_only,too_few_postings,20,,,,,,,,,,,,,,,,,,
+Data Scientist,python_sql,base,ok,85,0,Machine Learning,3,3,82,new_matches,Statistics,3,6,56,new_matches,LLM,3,9,12,new_matches,True,True
+Data Scientist,python_sql,threshold_50,ok,85,1,Machine Learning,3,4,82,new_matches,MLOps,5,9,30,new_matches,Deep Learning,4,13,30,new_matches,True,False
+Data Scientist,python_sql,threshold_70,ok,85,0,Machine Learning,1,1,82,new_matches,scikit-learn,2,3,35,new_matches,Statistics,0,3,56,progress,True,False
+Data Scientist,python_sql,drop_C,too_few_postings,4,,,,,,,,,,,,,,,,,,
+Data Scientist,python_sql,only_2026,ok,70,0,Machine Learning,1,1,67,new_matches,Statistics,3,4,46,new_matches,LLM,3,7,12,new_matches,True,True
+Data Scientist,python_sql,min_skills_2,ok,86,0,Machine Learning,3,3,82,new_matches,Statistics,3,6,57,new_matches,LLM,3,9,12,new_matches,True,True
+Data Scientist,python_sql,min_skills_4,ok,83,0,Machine Learning,3,3,80,new_matches,Statistics,2,5,55,new_matches,LLM,3,8,12,new_matches,True,True
+Data Scientist,python_sql,count_generic,ok,85,0,Machine Learning,1,1,82,new_matches,scikit-learn,2,3,35,new_matches,Statistics,1,4,56,new_matches,True,False
+Data Scientist,python_sql,entry_only,too_few_postings,20,,,,,,,,,,,,,,,,,,
+Data Scientist,sql_powerbi_excel,base,ok,85,0,Machine Learning,2,2,82,new_matches,Python,2,4,83,new_matches,Statistics,3,7,56,new_matches,True,True
+Data Scientist,sql_powerbi_excel,threshold_50,ok,85,0,Machine Learning,3,3,82,new_matches,Python,2,5,83,new_matches,MLOps,5,10,30,new_matches,True,False
+Data Scientist,sql_powerbi_excel,threshold_70,ok,85,0,Machine Learning,0,0,82,progress,Python,3,3,83,new_matches,Azure,1,4,24,new_matches,True,False
+Data Scientist,sql_powerbi_excel,drop_C,too_few_postings,4,,,,,,,,,,,,,,,,,,
+Data Scientist,sql_powerbi_excel,only_2026,ok,70,0,Python,0,0,69,progress,Machine Learning,2,2,67,new_matches,Statistics,3,5,46,new_matches,False,True
+Data Scientist,sql_powerbi_excel,min_skills_2,ok,86,0,Machine Learning,2,2,82,new_matches,Python,2,4,83,new_matches,Statistics,3,7,57,new_matches,True,True
+Data Scientist,sql_powerbi_excel,min_skills_4,ok,83,0,Python,2,2,83,new_matches,Machine Learning,2,4,80,new_matches,Statistics,2,6,55,new_matches,False,True
+Data Scientist,sql_powerbi_excel,count_generic,ok,85,0,Python,0,0,83,progress,Machine Learning,3,3,82,new_matches,Statistics,1,4,56,new_matches,False,True
+Data Scientist,sql_powerbi_excel,entry_only,too_few_postings,20,,,,,,,,,,,,,,,,,,
+AI/ML Engineer,none,base,ok,322,0,Python,0,0,285,progress,Machine Learning,2,2,244,new_matches,Deep Learning,3,5,179,new_matches,True,True
+AI/ML Engineer,none,threshold_50,ok,322,0,Python,0,0,285,progress,Machine Learning,2,2,244,new_matches,Deep Learning,10,12,179,new_matches,True,True
+AI/ML Engineer,none,threshold_70,ok,322,0,Python,0,0,285,progress,Machine Learning,0,0,244,progress,Deep Learning,1,1,179,new_matches,True,True
+AI/ML Engineer,none,drop_C,ok,38,0,Python,0,0,37,progress,PyTorch,1,1,26,new_matches,JavaScript,1,2,5,new_matches,True,False
+AI/ML Engineer,none,only_2026,ok,218,0,Python,0,0,184,progress,Machine Learning,0,0,155,progress,LLM,2,2,115,new_matches,True,False
+AI/ML Engineer,none,min_skills_2,ok,337,0,Python,0,0,290,progress,Machine Learning,5,5,248,new_matches,Deep Learning,4,9,180,new_matches,True,True
+AI/ML Engineer,none,min_skills_4,ok,315,0,Python,0,0,281,progress,Machine Learning,0,0,242,progress,Deep Learning,3,3,178,new_matches,True,True
+AI/ML Engineer,none,count_generic,ok,336,0,Python,0,0,290,progress,Machine Learning,3,3,248,new_matches,Deep Learning,2,5,180,new_matches,True,True
+AI/ML Engineer,none,entry_only,ok,103,0,Python,0,0,89,progress,Machine Learning,1,1,79,new_matches,Deep Learning,3,4,52,new_matches,True,True
+AI/ML Engineer,excel,base,ok,322,0,Python,0,0,285,progress,Machine Learning,2,2,244,new_matches,Deep Learning,3,5,179,new_matches,True,True
+AI/ML Engineer,excel,threshold_50,ok,322,0,Python,0,0,285,progress,JavaScript,3,3,23,new_matches,Machine Learning,2,5,244,new_matches,True,False
+AI/ML Engineer,excel,threshold_70,ok,322,0,Python,0,0,285,progress,Machine Learning,0,0,244,progress,Deep Learning,1,1,179,new_matches,True,True
+AI/ML Engineer,excel,drop_C,ok,38,0,Python,0,0,37,progress,JavaScript,2,2,5,new_matches,PyTorch,1,3,26,new_matches,True,False
+AI/ML Engineer,excel,only_2026,ok,218,0,Python,0,0,184,progress,Machine Learning,0,0,155,progress,LLM,2,2,115,new_matches,True,False
+AI/ML Engineer,excel,min_skills_2,ok,337,0,Google Sheets,3,3,9,new_matches,JavaScript,3,6,25,new_matches,Python,2,8,290,new_matches,False,False
+AI/ML Engineer,excel,min_skills_4,ok,315,0,Python,0,0,281,progress,JavaScript,1,1,22,new_matches,AI Agents,1,2,75,new_matches,True,False
+AI/ML Engineer,excel,count_generic,ok,336,0,Google Sheets,3,3,8,new_matches,Generative AI,1,4,77,new_matches,Fine-tuning,2,6,88,new_matches,False,False
+AI/ML Engineer,excel,entry_only,ok,103,0,Python,0,0,89,progress,Machine Learning,1,1,79,new_matches,Deep Learning,3,4,52,new_matches,True,True
+AI/ML Engineer,excel_sql,base,ok,322,0,Python,1,1,285,new_matches,JavaScript,2,3,23,new_matches,Machine Learning,1,4,244,new_matches,True,True
+AI/ML Engineer,excel_sql,threshold_50,ok,322,0,Python,1,1,285,new_matches,JavaScript,3,4,23,new_matches,LLM,3,7,169,new_matches,True,False
+AI/ML Engineer,excel_sql,threshold_70,ok,322,0,Python,0,0,285,progress,Machine Learning,1,1,244,new_matches,Deep Learning,1,2,179,new_matches,True,False
+AI/ML Engineer,excel_sql,drop_C,ok,38,0,Python,0,0,37,progress,JavaScript,2,2,5,new_matches,PyTorch,1,3,26,new_matches,True,False
+AI/ML Engineer,excel_sql,only_2026,ok,218,0,Python,0,0,184,progress,Machine Learning,0,0,155,progress,LLM,2,2,115,new_matches,True,False
+AI/ML Engineer,excel_sql,min_skills_2,ok,337,0,Google Sheets,3,3,9,new_matches,Python,3,6,290,new_matches,Machine Learning,4,10,248,new_matches,False,False
+AI/ML Engineer,excel_sql,min_skills_4,ok,315,0,Python,0,0,281,progress,JavaScript,1,1,22,new_matches,AI Agents,1,2,75,new_matches,True,False
+AI/ML Engineer,excel_sql,count_generic,ok,336,0,Google Sheets,3,3,8,new_matches,Generative AI,1,4,77,new_matches,Fine-tuning,2,6,88,new_matches,False,False
+AI/ML Engineer,excel_sql,entry_only,ok,103,0,Python,0,0,89,progress,Machine Learning,1,1,79,new_matches,Deep Learning,3,4,52,new_matches,True,False
+AI/ML Engineer,python_sql,base,ok,322,1,Machine Learning,1,2,244,new_matches,Deep Learning,3,5,179,new_matches,PyTorch,6,11,197,new_matches,True,True
+AI/ML Engineer,python_sql,threshold_50,ok,322,1,Machine Learning,2,3,244,new_matches,Deep Learning,10,13,179,new_matches,Computer Vision,19,32,131,new_matches,True,False
+AI/ML Engineer,python_sql,threshold_70,ok,322,0,Machine Learning,1,1,244,new_matches,Deep Learning,1,2,179,new_matches,LLM,3,5,169,new_matches,True,False
+AI/ML Engineer,python_sql,drop_C,ok,38,0,PyTorch,1,1,26,new_matches,JavaScript,1,2,5,new_matches,REST API,1,3,8,new_matches,False,False
+AI/ML Engineer,python_sql,only_2026,ok,218,0,Machine Learning,0,0,155,progress,LLM,2,2,115,new_matches,RAG,6,8,74,new_matches,True,False
+AI/ML Engineer,python_sql,min_skills_2,ok,337,1,Machine Learning,4,5,248,new_matches,Deep Learning,4,9,180,new_matches,PyTorch,6,15,197,new_matches,True,True
+AI/ML Engineer,python_sql,min_skills_4,ok,315,0,Machine Learning,0,0,242,progress,Deep Learning,3,3,178,new_matches,PyTorch,5,8,196,new_matches,True,True
+AI/ML Engineer,python_sql,count_generic,ok,336,0,Machine Learning,4,4,248,new_matches,Deep Learning,2,6,180,new_matches,LLM,3,9,169,new_matches,True,False
+AI/ML Engineer,python_sql,entry_only,ok,103,0,Machine Learning,1,1,79,new_matches,Deep Learning,3,4,52,new_matches,TensorFlow,4,8,54,new_matches,True,False
+AI/ML Engineer,sql_powerbi_excel,base,ok,322,0,Python,1,1,285,new_matches,JavaScript,3,4,23,new_matches,Machine Learning,1,5,244,new_matches,True,True
+AI/ML Engineer,sql_powerbi_excel,threshold_50,ok,322,0,Python,2,2,285,new_matches,Machine Learning,2,4,244,new_matches,Deep Learning,10,14,179,new_matches,True,False
+AI/ML Engineer,sql_powerbi_excel,threshold_70,ok,322,0,Python,0,0,285,progress,Machine Learning,1,1,244,new_matches,Deep Learning,1,2,179,new_matches,True,False
+AI/ML Engineer,sql_powerbi_excel,drop_C,ok,38,0,Python,0,0,37,progress,JavaScript,2,2,5,new_matches,PyTorch,1,3,26,new_matches,True,False
+AI/ML Engineer,sql_powerbi_excel,only_2026,ok,218,0,Python,0,0,184,progress,JavaScript,1,1,13,new_matches,AI Agents,1,2,64,new_matches,True,False
+AI/ML Engineer,sql_powerbi_excel,min_skills_2,ok,337,0,Google Sheets,3,3,9,new_matches,Python,4,7,290,new_matches,Machine Learning,4,11,248,new_matches,False,False
+AI/ML Engineer,sql_powerbi_excel,min_skills_4,ok,315,0,Python,0,0,281,progress,JavaScript,2,2,22,new_matches,AI Agents,1,3,75,new_matches,True,False
+AI/ML Engineer,sql_powerbi_excel,count_generic,ok,336,0,Google Sheets,3,3,8,new_matches,Python,1,4,290,new_matches,Machine Learning,4,8,248,new_matches,False,False
+AI/ML Engineer,sql_powerbi_excel,entry_only,ok,103,0,Python,0,0,89,progress,Machine Learning,1,1,79,new_matches,Deep Learning,3,4,52,new_matches,True,False

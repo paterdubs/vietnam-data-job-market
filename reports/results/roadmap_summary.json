@@ -1,0 +1,136 @@
+{
+  "baseline": {
+    "cases": 25,
+    "equal": 7,
+    "matches_best_triple": 1032,
+    "matches_popular": 739,
+    "matches_roadmap": 1004,
+    "popular_more": 2,
+    "roadmap_more": 16,
+    "same_first": 13,
+    "same_set": 4
+  },
+  "by_role": {
+    "AI/ML Engineer": {
+      "bootstrap_first_max": 0.993,
+      "bootstrap_first_min": 0.465,
+      "cases": 40,
+      "same_first": 33,
+      "same_set": 10
+    },
+    "Data Analyst": {
+      "bootstrap_first_max": 1.0,
+      "bootstrap_first_min": 0.843,
+      "cases": 40,
+      "same_first": 33,
+      "same_set": 30
+    },
+    "Data Engineer": {
+      "bootstrap_first_max": 0.954,
+      "bootstrap_first_min": 0.259,
+      "cases": 35,
+      "same_first": 20,
+      "same_set": 3
+    },
+    "Data Scientist": {
+      "bootstrap_first_max": 0.86,
+      "bootstrap_first_min": 0.551,
+      "cases": 30,
+      "same_first": 18,
+      "same_set": 13
+    },
+    "Tất cả Data/AI": {
+      "bootstrap_first_max": 0.999,
+      "bootstrap_first_min": 0.666,
+      "cases": 40,
+      "same_first": 31,
+      "same_set": 28
+    }
+  },
+  "counts": {
+    "AI/ML Engineer": {
+      "considered": 322,
+      "considered_entry": 103,
+      "postings": 353
+    },
+    "BI": {
+      "considered": 20,
+      "considered_entry": 2,
+      "postings": 25
+    },
+    "Data Analyst": {
+      "considered": 244,
+      "considered_entry": 56,
+      "postings": 354
+    },
+    "Data Engineer": {
+      "considered": 148,
+      "considered_entry": 34,
+      "postings": 163
+    },
+    "Data Scientist": {
+      "considered": 85,
+      "considered_entry": 20,
+      "postings": 99
+    },
+    "Database Administrator": {
+      "considered": 14,
+      "considered_entry": 0,
+      "postings": 19
+    },
+    "Tất cả Data/AI": {
+      "considered": 833,
+      "considered_entry": 215,
+      "postings": 1013
+    }
+  },
+  "scenarios": {
+    "count_generic": {
+      "cases": 25,
+      "same_first": 16,
+      "same_set": 13
+    },
+    "drop_C": {
+      "cases": 15,
+      "same_first": 9,
+      "same_set": 3
+    },
+    "entry_only": {
+      "cases": 20,
+      "same_first": 15,
+      "same_set": 7
+    },
+    "min_skills_2": {
+      "cases": 25,
+      "same_first": 19,
+      "same_set": 19
+    },
+    "min_skills_4": {
+      "cases": 25,
+      "same_first": 19,
+      "same_set": 15
+    },
+    "only_2026": {
+      "cases": 25,
+      "same_first": 17,
+      "same_set": 12
+    },
+    "threshold_50": {
+      "cases": 25,
+      "same_first": 19,
+      "same_set": 6
+    },
+    "threshold_70": {
+      "cases": 25,
+      "same_first": 21,
+      "same_set": 9
+    }
+  },
+  "stability": {
+    "cases": 25,
+    "cases_at_least_80": 16,
+    "median_same_first": 0.915,
+    "min_same_first": 0.259,
+    "replicates": 1000
+  }
+}
