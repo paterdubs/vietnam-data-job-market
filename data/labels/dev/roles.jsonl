@@ -1,0 +1,150 @@
+{"id": 44, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 147, "role": "AI/ML Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 1117, "role": "Data Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 1497, "role": "Data Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 1509, "role": "Data Analyst", "labeler": "llm_draft", "reviewed": false}
+{"id": 1667, "role": "AI/ML Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 1693, "role": "AI/ML Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 2744, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 3155, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 4158, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 4533, "role": "Data Analyst", "labeler": "llm_draft", "reviewed": false}
+{"id": 4594, "role": "Data Scientist", "labeler": "llm_draft", "reviewed": false}
+{"id": 4613, "role": "AI/ML Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 4659, "role": "AI/ML Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 4690, "role": "AI/ML Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 4725, "role": "AI/ML Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 4730, "role": "AI/ML Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 4742, "role": "AI/ML Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 4819, "role": "BI", "labeler": "llm_draft", "reviewed": false}
+{"id": 4858, "role": "BI", "labeler": "llm_draft", "reviewed": false}
+{"id": 5245, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 7360, "role": "Data Analyst", "labeler": "llm_draft", "reviewed": false}
+{"id": 8014, "role": "Data Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 8838, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 8872, "role": "Data Analyst", "labeler": "llm_draft", "reviewed": false}
+{"id": 8889, "role": "Data Scientist", "labeler": "llm_draft", "reviewed": false}
+{"id": 8891, "role": "Data Scientist", "labeler": "llm_draft", "reviewed": false}
+{"id": 8918, "role": "Data Scientist", "labeler": "llm_draft", "reviewed": false}
+{"id": 8930, "role": "Data Scientist", "labeler": "llm_draft", "reviewed": false}
+{"id": 9004, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 11982, "role": "BI", "labeler": "llm_draft", "reviewed": false}
+{"id": 16076, "role": "Data Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 16388, "role": "Data Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 17951, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 18026, "role": "BI", "labeler": "llm_draft", "reviewed": false}
+{"id": 30211, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 30587, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 33901, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 34665, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 35361, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 38686, "role": "Data Analyst", "labeler": "llm_draft", "reviewed": false}
+{"id": 40013, "role": "AI/ML Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 46842, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 47873, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 48496, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 55106, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 64548, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 86644, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 87453, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 89806, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 90660, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 92126, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 96104, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 101328, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 108182, "role": "BI", "labeler": "llm_draft", "reviewed": false}
+{"id": 111674, "role": "Data Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 116342, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 116532, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 117437, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 158700, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 161349, "role": "BI", "labeler": "llm_draft", "reviewed": false}
+{"id": 181966, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 202852, "role": "BI", "labeler": "llm_draft", "reviewed": false}
+{"id": 209923, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 210930, "role": "Database Administrator", "labeler": "llm_draft", "reviewed": false}
+{"id": 220756, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 226829, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 228542, "role": "Data Analyst", "labeler": "llm_draft", "reviewed": false}
+{"id": 241342, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 247523, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 247545, "role": "Database Administrator", "labeler": "llm_draft", "reviewed": false}
+{"id": 256989, "role": "Database Administrator", "labeler": "llm_draft", "reviewed": false}
+{"id": 257181, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 260697, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 263330, "role": "Database Administrator", "labeler": "llm_draft", "reviewed": false}
+{"id": 270687, "role": "AI/ML Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 274786, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 275921, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 290636, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 301818, "role": "Data Analyst", "labeler": "llm_draft", "reviewed": false}
+{"id": 309957, "role": "Database Administrator", "labeler": "llm_draft", "reviewed": false}
+{"id": 310192, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 312272, "role": "Data Analyst", "labeler": "llm_draft", "reviewed": false}
+{"id": 316624, "role": "AI/ML Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 344665, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 345165, "role": "Database Administrator", "labeler": "llm_draft", "reviewed": false}
+{"id": 345835, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 346844, "role": "Data Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 359731, "role": "Data Analyst", "labeler": "llm_draft", "reviewed": false}
+{"id": 363031, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 370157, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 374796, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 381859, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 389190, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 393289, "role": "BI", "labeler": "llm_draft", "reviewed": false}
+{"id": 411852, "role": "BI", "labeler": "llm_draft", "reviewed": false}
+{"id": 411905, "role": "BI", "labeler": "llm_draft", "reviewed": false}
+{"id": 411908, "role": "Data Analyst", "labeler": "llm_draft", "reviewed": false}
+{"id": 411931, "role": "Data Analyst", "labeler": "llm_draft", "reviewed": false}
+{"id": 419625, "role": "Database Administrator", "labeler": "llm_draft", "reviewed": false}
+{"id": 425960, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 427630, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 430376, "role": "Data Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 439042, "role": "Data Analyst", "labeler": "llm_draft", "reviewed": false}
+{"id": 447773, "role": "AI/ML Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 450076, "role": "Data Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 451705, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 453126, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 459954, "role": "AI/ML Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 463836, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 485218, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 486040, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 491311, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 500985, "role": "Data Analyst", "labeler": "llm_draft", "reviewed": false}
+{"id": 501030, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 505477, "role": "Data Analyst", "labeler": "llm_draft", "reviewed": false}
+{"id": 515085, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 524893, "role": "Data Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 533177, "role": "Database Administrator", "labeler": "llm_draft", "reviewed": false}
+{"id": 538506, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 545213, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 545338, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 550884, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 560305, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 579168, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 581343, "role": "AI/ML Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 585055, "role": "BI", "labeler": "llm_draft", "reviewed": false}
+{"id": 591773, "role": "Data Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 600277, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 601584, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 602361, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 603883, "role": "Data Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 604061, "role": "AI/ML Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 604489, "role": "Data Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 604692, "role": "Database Administrator", "labeler": "llm_draft", "reviewed": false}
+{"id": 604805, "role": "BI", "labeler": "llm_draft", "reviewed": false}
+{"id": 604971, "role": "Data Scientist", "labeler": "llm_draft", "reviewed": false}
+{"id": 604995, "role": "AI/ML Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 605444, "role": "Data Scientist", "labeler": "llm_draft", "reviewed": false}
+{"id": 605596, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 605655, "role": "Data Analyst", "labeler": "llm_draft", "reviewed": false}
+{"id": 605727, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 605999, "role": "AI/ML Engineer", "labeler": "llm_draft", "reviewed": false}
+{"id": 606023, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 606046, "role": "Database Administrator", "labeler": "llm_draft", "reviewed": false}
+{"id": 606074, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 606426, "role": "Data Analyst", "labeler": "llm_draft", "reviewed": false}
+{"id": 606485, "role": "Data Analyst", "labeler": "llm_draft", "reviewed": false}
+{"id": 606681, "role": "Khác", "labeler": "llm_draft", "reviewed": false}
+{"id": 606849, "role": "AI/ML Engineer", "labeler": "llm_draft", "reviewed": false}

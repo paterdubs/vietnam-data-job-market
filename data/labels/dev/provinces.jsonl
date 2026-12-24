@@ -1,0 +1,100 @@
+{"id": 17561, "provinces": [{"province": "Hà Nội", "old_provinces": ["Hà Nội"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 19089, "provinces": [{"province": "Hà Nội", "old_provinces": ["Hà Nội"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 19805, "provinces": [{"province": "Hà Nội", "old_provinces": ["Hà Nội"]}, {"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 20290, "provinces": [{"province": "Hà Nội", "old_provinces": ["Hà Nội"]}, {"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 21865, "provinces": [{"province": "Đắk Lắk", "old_provinces": ["Đắk Lắk"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 22174, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 23138, "provinces": [{"province": "Ninh Bình", "old_provinces": ["Hà Nam"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 23796, "provinces": [{"province": "Hải Phòng", "old_provinces": ["Hải Dương"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 26949, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["Bình Dương"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 27775, "provinces": [{"province": "Hà Nội", "old_provinces": ["Hà Nội"]}, {"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 30397, "provinces": [{"province": "Cần Thơ", "old_provinces": ["Cần Thơ"]}, {"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 30492, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 32721, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 41031, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 52815, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 54268, "provinces": [{"province": "Hà Nội", "old_provinces": ["Hà Nội"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 54837, "provinces": [{"province": "Cà Mau", "old_provinces": ["Bạc Liêu"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 56062, "provinces": [{"province": "Đồng Tháp", "old_provinces": ["Tiền Giang"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 57775, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 59155, "provinces": [{"province": "Tây Ninh", "old_provinces": ["Long An"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 66304, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 75180, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 75523, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 77747, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 87527, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 88785, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["Bình Dương"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 98459, "provinces": [{"province": "Hà Nội", "old_provinces": ["Hà Nội"]}, {"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 105067, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["Bình Dương"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 125640, "provinces": [{"province": "unknown", "old_provinces": []}], "labeler": "llm_draft", "reviewed": false}
+{"id": 131791, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 133085, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 137528, "provinces": [{"province": "Đà Nẵng", "old_provinces": ["Đà Nẵng"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 142349, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 143901, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 148529, "provinces": [{"province": "Hải Phòng", "old_provinces": ["Hải Phòng"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 149220, "provinces": [{"province": "Hà Nội", "old_provinces": ["Hà Nội"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 157133, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 166866, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["Bình Dương"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 172812, "provinces": [{"province": "unknown", "old_provinces": []}], "labeler": "llm_draft", "reviewed": false}
+{"id": 178988, "provinces": [{"province": "Hà Nội", "old_provinces": ["Hà Nội"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 180405, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["Bình Dương"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 186650, "provinces": [{"province": "Đà Nẵng", "old_provinces": ["Đà Nẵng"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 187330, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 220478, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["Bình Dương"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 220692, "provinces": [{"province": "Bắc Ninh", "old_provinces": ["Bắc Giang"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 222635, "provinces": [{"province": "Hà Nội", "old_provinces": ["Hà Nội"]}, {"province": "Hải Phòng", "old_provinces": ["Hải Phòng"]}, {"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 224392, "provinces": [{"province": "Hà Nội", "old_provinces": ["Hà Nội"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 239520, "provinces": [{"province": "unknown", "old_provinces": []}], "labeler": "llm_draft", "reviewed": false}
+{"id": 253413, "provinces": [{"province": "Hà Nội", "old_provinces": ["Hà Nội"]}, {"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 262339, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 265381, "provinces": [{"province": "Hà Nội", "old_provinces": ["Hà Nội"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 275304, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 277722, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 298300, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 302510, "provinces": [{"province": "Gia Lai", "old_provinces": ["Bình Định"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 310085, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 319232, "provinces": [{"province": "An Giang", "old_provinces": ["Kiên Giang"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 325755, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 331040, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 332244, "provinces": [{"province": "Hà Nội", "old_provinces": ["Hà Nội"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 340276, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["Bình Dương"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 356811, "provinces": [{"province": "unknown", "old_provinces": []}], "labeler": "llm_draft", "reviewed": false}
+{"id": 356983, "provinces": [{"province": "Cà Mau", "old_provinces": ["Bạc Liêu"]}, {"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 363378, "provinces": [{"province": "unknown", "old_provinces": []}], "labeler": "llm_draft", "reviewed": false}
+{"id": 366638, "provinces": [{"province": "Hà Nội", "old_provinces": ["Hà Nội"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 377671, "provinces": [{"province": "Hà Nội", "old_provinces": ["Hà Nội"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 381322, "provinces": [{"province": "unknown", "old_provinces": []}], "labeler": "llm_draft", "reviewed": false}
+{"id": 385329, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}, {"province": "Tây Ninh", "old_provinces": ["Long An"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 386229, "provinces": [{"province": "Cần Thơ", "old_provinces": ["Cần Thơ"]}, {"province": "Đà Nẵng", "old_provinces": ["Đà Nẵng"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 386821, "provinces": [{"province": "Hà Nội", "old_provinces": ["Hà Nội"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 389222, "provinces": [{"province": "Tây Ninh", "old_provinces": ["Long An"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 401297, "provinces": [{"province": "Cần Thơ", "old_provinces": ["Cần Thơ"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 410579, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 414608, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 440990, "provinces": [{"province": "unknown", "old_provinces": []}], "labeler": "llm_draft", "reviewed": false}
+{"id": 442946, "provinces": [{"province": "unknown", "old_provinces": []}], "labeler": "llm_draft", "reviewed": false}
+{"id": 453900, "provinces": [{"province": "unknown", "old_provinces": []}], "labeler": "llm_draft", "reviewed": false}
+{"id": 462412, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["Bình Dương"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 471180, "provinces": [{"province": "Hưng Yên", "old_provinces": ["Hưng Yên"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 475387, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["Bình Dương"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 476351, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 483554, "provinces": [{"province": "Ninh Bình", "old_provinces": ["Hà Nam"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 488950, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["Bình Dương"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 489290, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 493546, "provinces": [{"province": "unknown", "old_provinces": []}], "labeler": "llm_draft", "reviewed": false}
+{"id": 496380, "provinces": [{"province": "unknown", "old_provinces": []}], "labeler": "llm_draft", "reviewed": false}
+{"id": 499134, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 509039, "provinces": [{"province": "Hà Nội", "old_provinces": ["Hà Nội"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 531208, "provinces": [{"province": "unknown", "old_provinces": []}], "labeler": "llm_draft", "reviewed": false}
+{"id": 533362, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 545387, "provinces": [{"province": "Đồng Nai", "old_provinces": ["Đồng Nai"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 552639, "provinces": [{"province": "Hà Nội", "old_provinces": ["Hà Nội"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 571047, "provinces": [{"province": "Hà Nội", "old_provinces": ["Hà Nội"]}, {"province": "Hưng Yên", "old_provinces": ["Hưng Yên"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 572850, "provinces": [{"province": "unknown", "old_provinces": []}], "labeler": "llm_draft", "reviewed": false}
+{"id": 576612, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["Bình Dương"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 598362, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 599899, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 602588, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 605850, "provinces": [{"province": "Hà Nội", "old_provinces": ["Hà Nội"]}], "labeler": "llm_draft", "reviewed": false}
+{"id": 605875, "provinces": [{"province": "TP. Hồ Chí Minh", "old_provinces": ["TP. Hồ Chí Minh"]}], "labeler": "llm_draft", "reviewed": false}

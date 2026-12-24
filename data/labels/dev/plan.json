@@ -1,0 +1,975 @@
+{
+ "seed": 20261224,
+ "tasks": {
+  "roles": {
+   "strata": {
+    "ai_ml|2025|A": {
+     "population": 19,
+     "sampled": 3
+    },
+    "ai_ml|2025|C": {
+     "population": 17,
+     "sampled": 3
+    },
+    "ai_ml|2026|C": {
+     "population": 118,
+     "sampled": 9
+    },
+    "ai_ml|rest": {
+     "population": 11,
+     "sampled": 3
+    },
+    "analyst|2022|A": {
+     "population": 33,
+     "sampled": 2
+    },
+    "analyst|2023|A": {
+     "population": 36,
+     "sampled": 2
+    },
+    "analyst|2024|A": {
+     "population": 41,
+     "sampled": 3
+    },
+    "analyst|2025|A": {
+     "population": 44,
+     "sampled": 3
+    },
+    "analyst|2025|C": {
+     "population": 15,
+     "sampled": 2
+    },
+    "analyst|2026|C": {
+     "population": 126,
+     "sampled": 5
+    },
+    "analyst|rest": {
+     "population": 14,
+     "sampled": 1
+    },
+    "bi|2026|C": {
+     "population": 12,
+     "sampled": 6
+    },
+    "bi|rest": {
+     "population": 26,
+     "sampled": 8
+    },
+    "dba|rest": {
+     "population": 23,
+     "sampled": 10
+    },
+    "engineer|2025|A": {
+     "population": 12,
+     "sampled": 3
+    },
+    "engineer|2025|C": {
+     "population": 13,
+     "sampled": 3
+    },
+    "engineer|2026|C": {
+     "population": 54,
+     "sampled": 5
+    },
+    "engineer|rest": {
+     "population": 14,
+     "sampled": 3
+    },
+    "it|2022|A": {
+     "population": 791,
+     "sampled": 2
+    },
+    "it|2022|B": {
+     "population": 356,
+     "sampled": 1
+    },
+    "it|2023|A": {
+     "population": 539,
+     "sampled": 2
+    },
+    "it|2024|A": {
+     "population": 493,
+     "sampled": 2
+    },
+    "it|2025|A": {
+     "population": 431,
+     "sampled": 1
+    },
+    "it|2025|C": {
+     "population": 1018,
+     "sampled": 2
+    },
+    "it|2026|B": {
+     "population": 356,
+     "sampled": 1
+    },
+    "it|2026|C": {
+     "population": 1086,
+     "sampled": 2
+    },
+    "it|rest": {
+     "population": 39,
+     "sampled": 1
+    },
+    "near|2022|A": {
+     "population": 383,
+     "sampled": 5
+    },
+    "near|2022|B": {
+     "population": 114,
+     "sampled": 3
+    },
+    "near|2023|A": {
+     "population": 507,
+     "sampled": 5
+    },
+    "near|2024|A": {
+     "population": 550,
+     "sampled": 5
+    },
+    "near|2025|A": {
+     "population": 1067,
+     "sampled": 8
+    },
+    "near|2025|C": {
+     "population": 124,
+     "sampled": 3
+    },
+    "near|2026|B": {
+     "population": 135,
+     "sampled": 3
+    },
+    "near|2026|C": {
+     "population": 730,
+     "sampled": 6
+    },
+    "near|rest": {
+     "population": 54,
+     "sampled": 2
+    },
+    "other|2022|A": {
+     "population": 41620,
+     "sampled": 2
+    },
+    "other|2022|B": {
+     "population": 12847,
+     "sampled": 1
+    },
+    "other|2023|A": {
+     "population": 50810,
+     "sampled": 2
+    },
+    "other|2024|A": {
+     "population": 62553,
+     "sampled": 3
+    },
+    "other|2025|A": {
+     "population": 67060,
+     "sampled": 3
+    },
+    "other|2026|B": {
+     "population": 11268,
+     "sampled": 1
+    },
+    "other|2026|C": {
+     "population": 13869,
+     "sampled": 1
+    },
+    "other|rest": {
+     "population": 3664,
+     "sampled": 1
+    },
+    "scientist|2026|C": {
+     "population": 42,
+     "sampled": 5
+    },
+    "scientist|rest": {
+     "population": 18,
+     "sampled": 3
+    }
+   },
+   "samples": {
+    "44": "near|2026|C",
+    "147": "ai_ml|2026|C",
+    "1117": "engineer|2026|C",
+    "1497": "engineer|2026|C",
+    "1509": "analyst|2026|C",
+    "1667": "ai_ml|2026|C",
+    "1693": "ai_ml|2026|C",
+    "2744": "near|2026|C",
+    "3155": "other|2026|C",
+    "4158": "it|2026|C",
+    "4533": "analyst|2026|C",
+    "4594": "scientist|2026|C",
+    "4613": "ai_ml|2026|C",
+    "4659": "ai_ml|2026|C",
+    "4690": "ai_ml|2026|C",
+    "4725": "ai_ml|2026|C",
+    "4730": "ai_ml|2026|C",
+    "4742": "ai_ml|2026|C",
+    "4819": "bi|2026|C",
+    "4858": "bi|2026|C",
+    "5245": "it|2026|C",
+    "7360": "analyst|2026|C",
+    "8014": "engineer|2026|C",
+    "8838": "near|2026|C",
+    "8872": "near|2026|C",
+    "8889": "scientist|2026|C",
+    "8891": "scientist|2026|C",
+    "8918": "scientist|2026|C",
+    "8930": "scientist|2026|C",
+    "9004": "near|2026|C",
+    "11982": "bi|2026|C",
+    "16076": "engineer|2026|C",
+    "16388": "engineer|2026|C",
+    "17951": "it|2026|B",
+    "18026": "near|2022|B",
+    "30211": "it|2022|B",
+    "30587": "it|rest",
+    "33901": "near|2022|B",
+    "34665": "near|2022|B",
+    "35361": "other|2022|B",
+    "38686": "analyst|rest",
+    "40013": "ai_ml|rest",
+    "46842": "near|2026|B",
+    "47873": "near|2026|B",
+    "48496": "other|2026|B",
+    "55106": "near|2026|B",
+    "64548": "near|2022|A",
+    "86644": "near|2022|A",
+    "87453": "near|2022|A",
+    "89806": "it|2022|A",
+    "90660": "analyst|2022|A",
+    "92126": "near|2022|A",
+    "96104": "other|2022|A",
+    "101328": "other|2022|A",
+    "108182": "bi|2026|C",
+    "111674": "engineer|rest",
+    "116342": "near|2022|A",
+    "116532": "analyst|2022|A",
+    "117437": "it|2022|A",
+    "158700": "near|2023|A",
+    "161349": "bi|rest",
+    "181966": "near|2023|A",
+    "202852": "bi|rest",
+    "209923": "near|2023|A",
+    "210930": "dba|rest",
+    "220756": "near|2023|A",
+    "226829": "it|2023|A",
+    "228542": "analyst|2023|A",
+    "241342": "near|2023|A",
+    "247523": "other|2023|A",
+    "247545": "dba|rest",
+    "256989": "dba|rest",
+    "257181": "it|2023|A",
+    "260697": "other|2025|A",
+    "263330": "dba|rest",
+    "270687": "ai_ml|rest",
+    "274786": "other|2023|A",
+    "275921": "analyst|2023|A",
+    "290636": "bi|rest",
+    "301818": "analyst|2024|A",
+    "309957": "dba|rest",
+    "310192": "other|2024|A",
+    "312272": "analyst|2024|A",
+    "316624": "ai_ml|rest",
+    "344665": "it|2024|A",
+    "345165": "dba|rest",
+    "345835": "near|2026|C",
+    "346844": "engineer|rest",
+    "359731": "analyst|2024|A",
+    "363031": "near|2024|A",
+    "370157": "near|2024|A",
+    "374796": "near|2024|A",
+    "381859": "it|2025|A",
+    "389190": "other|2024|A",
+    "393289": "bi|rest",
+    "411852": "bi|2026|C",
+    "411905": "bi|2026|C",
+    "411908": "analyst|2026|C",
+    "411931": "analyst|2026|C",
+    "419625": "dba|rest",
+    "425960": "it|2024|A",
+    "427630": "near|2024|A",
+    "430376": "engineer|rest",
+    "439042": "near|2024|A",
+    "447773": "ai_ml|2025|A",
+    "450076": "engineer|2025|A",
+    "451705": "other|2024|A",
+    "453126": "analyst|2025|A",
+    "459954": "ai_ml|2025|A",
+    "463836": "other|2025|A",
+    "485218": "near|2025|A",
+    "486040": "near|2025|A",
+    "491311": "near|2025|A",
+    "500985": "bi|rest",
+    "501030": "analyst|2025|A",
+    "505477": "analyst|2025|A",
+    "515085": "scientist|rest",
+    "524893": "engineer|2025|A",
+    "533177": "dba|rest",
+    "538506": "other|2025|A",
+    "545213": "near|2025|A",
+    "545338": "near|2025|A",
+    "550884": "near|2025|A",
+    "560305": "near|2025|A",
+    "579168": "near|2025|A",
+    "581343": "ai_ml|2025|A",
+    "585055": "bi|rest",
+    "591773": "engineer|2025|A",
+    "600277": "near|rest",
+    "601584": "near|rest",
+    "602361": "other|rest",
+    "603883": "engineer|2025|C",
+    "604061": "near|2025|C",
+    "604489": "engineer|2025|C",
+    "604692": "dba|rest",
+    "604805": "bi|rest",
+    "604971": "scientist|rest",
+    "604995": "ai_ml|2025|C",
+    "605444": "scientist|rest",
+    "605596": "it|2025|C",
+    "605655": "analyst|2025|C",
+    "605727": "near|2025|C",
+    "605999": "ai_ml|2025|C",
+    "606023": "it|2025|C",
+    "606046": "dba|rest",
+    "606074": "engineer|2025|C",
+    "606426": "analyst|2025|C",
+    "606485": "bi|rest",
+    "606681": "near|2025|C",
+    "606849": "ai_ml|2025|C"
+   }
+  },
+  "skills": {
+   "strata": {
+    "data_title|2022|A": {
+     "population": 55,
+     "sampled": 5
+    },
+    "data_title|2023|A": {
+     "population": 68,
+     "sampled": 6
+    },
+    "data_title|2024|A": {
+     "population": 111,
+     "sampled": 7
+    },
+    "data_title|2025|A": {
+     "population": 116,
+     "sampled": 8
+    },
+    "data_title|2025|C": {
+     "population": 167,
+     "sampled": 9
+    },
+    "data_title|2026|C": {
+     "population": 603,
+     "sampled": 17
+    },
+    "data_title|rest": {
+     "population": 24,
+     "sampled": 3
+    },
+    "it_industry|2022|A": {
+     "population": 1258,
+     "sampled": 6
+    },
+    "it_industry|2022|B": {
+     "population": 453,
+     "sampled": 3
+    },
+    "it_industry|2023|A": {
+     "population": 975,
+     "sampled": 5
+    },
+    "it_industry|2024|A": {
+     "population": 928,
+     "sampled": 5
+    },
+    "it_industry|2025|A": {
+     "population": 817,
+     "sampled": 5
+    },
+    "it_industry|2025|C": {
+     "population": 2698,
+     "sampled": 9
+    },
+    "it_industry|2026|B": {
+     "population": 497,
+     "sampled": 4
+    },
+    "it_industry|2026|C": {
+     "population": 1650,
+     "sampled": 7
+    },
+    "it_industry|rest": {
+     "population": 62,
+     "sampled": 1
+    }
+   },
+   "samples": {
+    "164": "data_title|2026|C",
+    "1544": "data_title|2026|C",
+    "3942": "it_industry|2026|C",
+    "4065": "it_industry|2026|C",
+    "4098": "it_industry|2026|C",
+    "4309": "it_industry|2026|C",
+    "4348": "it_industry|2026|C",
+    "4488": "it_industry|2026|C",
+    "4581": "data_title|2026|C",
+    "4695": "data_title|2026|C",
+    "5194": "it_industry|2026|C",
+    "7923": "data_title|2026|C",
+    "8007": "data_title|2026|C",
+    "8014": "data_title|2026|C",
+    "8859": "data_title|2026|C",
+    "8869": "data_title|2026|C",
+    "8871": "data_title|2025|C",
+    "8908": "data_title|2026|C",
+    "8929": "data_title|2026|C",
+    "25969": "it_industry|2022|B",
+    "39439": "it_industry|2022|B",
+    "40013": "data_title|rest",
+    "44756": "it_industry|2022|B",
+    "48480": "it_industry|2026|B",
+    "48871": "data_title|rest",
+    "50228": "data_title|rest",
+    "52111": "it_industry|2026|B",
+    "55285": "it_industry|2026|B",
+    "56408": "it_industry|2026|B",
+    "59622": "data_title|2022|A",
+    "60483": "data_title|2022|A",
+    "72262": "data_title|2022|A",
+    "84243": "data_title|2022|A",
+    "101866": "it_industry|2022|A",
+    "116019": "it_industry|2022|A",
+    "116342": "it_industry|2022|A",
+    "118078": "it_industry|2022|A",
+    "134454": "data_title|2022|A",
+    "145474": "it_industry|2022|A",
+    "146757": "it_industry|2022|A",
+    "163841": "data_title|2023|A",
+    "171279": "it_industry|2023|A",
+    "183416": "it_industry|2023|A",
+    "183772": "data_title|2023|A",
+    "187224": "it_industry|rest",
+    "198891": "it_industry|2023|A",
+    "210911": "data_title|2023|A",
+    "210930": "data_title|2023|A",
+    "212719": "data_title|2023|A",
+    "270687": "data_title|2023|A",
+    "272993": "it_industry|2023|A",
+    "279285": "it_industry|2023|A",
+    "282465": "it_industry|2024|A",
+    "291042": "it_industry|2024|A",
+    "305874": "it_industry|2024|A",
+    "312272": "data_title|2024|A",
+    "330635": "data_title|2024|A",
+    "340573": "data_title|2024|A",
+    "343254": "data_title|2024|A",
+    "346739": "data_title|2024|A",
+    "347169": "it_industry|2024|A",
+    "371204": "data_title|2024|A",
+    "401693": "data_title|2024|A",
+    "411843": "data_title|2026|C",
+    "411893": "data_title|2026|C",
+    "411895": "data_title|2026|C",
+    "411928": "data_title|2026|C",
+    "411957": "data_title|2026|C",
+    "427289": "it_industry|2024|A",
+    "453126": "data_title|2025|A",
+    "477793": "it_industry|2025|A",
+    "486864": "data_title|2025|A",
+    "500985": "data_title|2025|A",
+    "514104": "data_title|2025|A",
+    "520960": "data_title|2025|A",
+    "525255": "it_industry|2025|A",
+    "541506": "data_title|2025|A",
+    "549064": "it_industry|2025|A",
+    "553730": "data_title|2025|A",
+    "557436": "data_title|2026|C",
+    "581343": "data_title|2025|A",
+    "586709": "it_industry|2025|A",
+    "595869": "it_industry|2025|A",
+    "603872": "data_title|2025|C",
+    "603999": "data_title|2025|C",
+    "604064": "it_industry|2025|C",
+    "604161": "it_industry|2025|C",
+    "604305": "it_industry|2025|C",
+    "604313": "it_industry|2025|C",
+    "604450": "data_title|2025|C",
+    "604608": "it_industry|2025|C",
+    "604805": "data_title|2025|C",
+    "604850": "data_title|2025|C",
+    "605463": "data_title|2025|C",
+    "605695": "it_industry|2025|C",
+    "605935": "data_title|2025|C",
+    "606433": "it_industry|2025|C",
+    "606511": "it_industry|2025|C",
+    "606655": "data_title|2025|C",
+    "606681": "it_industry|2025|C"
+   }
+  },
+  "salary": {
+   "strata": {
+    "million_range|C|N - N triệu": {
+     "population": 501,
+     "sampled": 7
+    },
+    "million_range|C|N - N triệu vnd": {
+     "population": 58,
+     "sampled": 2
+    },
+    "million_range|C|N tr - N tr vnd": {
+     "population": 18,
+     "sampled": 1
+    },
+    "million_range|C|N triệu - N triệu": {
+     "population": 267,
+     "sampled": 5
+    },
+    "million_range|C|N-N triệu vnd": {
+     "population": 50,
+     "sampled": 2
+    },
+    "million_range|C|từ N - N triệu vnd": {
+     "population": 25,
+     "sampled": 2
+    },
+    "million_range|rest": {
+     "population": 110,
+     "sampled": 3
+    },
+    "million_single|C|N triệu": {
+     "population": 92,
+     "sampled": 8
+    },
+    "million_single|C|trên N triệu": {
+     "population": 33,
+     "sampled": 5
+    },
+    "million_single|rest": {
+     "population": 56,
+     "sampled": 7
+    },
+    "no_number|rest": {
+     "population": 22,
+     "sampled": 8
+    },
+    "not_monthly|C|N - N triệu/tuần": {
+     "population": 25,
+     "sampled": 4
+    },
+    "not_monthly|C|N nghìn/ngày": {
+     "population": 13,
+     "sampled": 3
+    },
+    "not_monthly|C|N triệu/tuần": {
+     "population": 11,
+     "sampled": 2
+    },
+    "not_monthly|rest": {
+     "population": 40,
+     "sampled": 5
+    },
+    "other|C|N": {
+     "population": 14,
+     "sampled": 2
+    },
+    "other|C|N - N": {
+     "population": 31,
+     "sampled": 3
+    },
+    "other|C|N - N vnd": {
+     "population": 26,
+     "sampled": 2
+    },
+    "other|C|N-N vnd": {
+     "population": 11,
+     "sampled": 2
+    },
+    "other|rest": {
+     "population": 49,
+     "sampled": 3
+    },
+    "usd|C|N - N usd": {
+     "population": 48,
+     "sampled": 4
+    },
+    "usd|C|N usd": {
+     "population": 21,
+     "sampled": 2
+    },
+    "usd|C|N usd - N usd": {
+     "population": 12,
+     "sampled": 2
+    },
+    "usd|rest": {
+     "population": 12,
+     "sampled": 2
+    },
+    "vnd_month|B|N - N vnd month": {
+     "population": 647,
+     "sampled": 6
+    },
+    "vnd_numeric|A|N - N vnd": {
+     "population": 2884,
+     "sampled": 8
+    }
+   },
+   "samples": {
+    "54": "million_single|C|N triệu",
+    "66": "not_monthly|rest",
+    "100": "million_single|C|N triệu",
+    "147": "million_range|C|N - N triệu",
+    "169": "million_range|C|N - N triệu",
+    "305": "not_monthly|C|N triệu/tuần",
+    "580": "usd|C|N - N usd",
+    "604": "not_monthly|C|N - N triệu/tuần",
+    "632": "not_monthly|C|N nghìn/ngày",
+    "711": "million_range|C|N - N triệu",
+    "733": "million_range|C|N - N triệu",
+    "875": "million_single|C|N triệu",
+    "901": "usd|C|N usd",
+    "1098": "usd|C|N - N usd",
+    "1113": "million_single|C|N triệu",
+    "1310": "other|C|N - N",
+    "1617": "not_monthly|rest",
+    "1738": "not_monthly|C|N nghìn/ngày",
+    "1943": "million_range|C|N - N triệu",
+    "2757": "not_monthly|rest",
+    "4036": "million_single|C|N triệu",
+    "4207": "million_range|C|N - N triệu",
+    "5045": "million_single|C|N triệu",
+    "6143": "no_number|rest",
+    "6177": "million_range|C|N-N triệu vnd",
+    "6455": "usd|C|N usd",
+    "6653": "not_monthly|rest",
+    "7254": "million_range|C|N - N triệu",
+    "7533": "million_single|C|N triệu",
+    "7542": "usd|rest",
+    "7567": "million_single|rest",
+    "7660": "usd|C|N - N usd",
+    "8025": "other|C|N",
+    "8453": "million_single|rest",
+    "8458": "million_single|C|trên N triệu",
+    "8695": "million_single|rest",
+    "9518": "not_monthly|C|N - N triệu/tuần",
+    "11002": "million_single|C|N triệu",
+    "11068": "usd|C|N - N usd",
+    "11199": "not_monthly|rest",
+    "11205": "other|C|N - N",
+    "11333": "vnd_month|B|N - N vnd month",
+    "11344": "other|C|N",
+    "12397": "not_monthly|C|N - N triệu/tuần",
+    "12403": "not_monthly|C|N - N triệu/tuần",
+    "14116": "not_monthly|C|N triệu/tuần",
+    "14730": "not_monthly|C|N nghìn/ngày",
+    "18158": "vnd_month|B|N - N vnd month",
+    "18905": "no_number|rest",
+    "19202": "vnd_month|B|N - N vnd month",
+    "29423": "vnd_month|B|N - N vnd month",
+    "43498": "million_range|C|N - N triệu vnd",
+    "46122": "vnd_month|B|N - N vnd month",
+    "50549": "other|C|N - N vnd",
+    "50593": "million_single|rest",
+    "50619": "million_range|C|từ N - N triệu vnd",
+    "50649": "million_range|C|N - N triệu vnd",
+    "50688": "million_range|C|N-N triệu vnd",
+    "50696": "million_range|rest",
+    "50710": "other|C|N-N vnd",
+    "50728": "million_range|rest",
+    "50738": "no_number|rest",
+    "50740": "no_number|rest",
+    "50751": "million_single|rest",
+    "50769": "no_number|rest",
+    "50803": "other|C|N-N vnd",
+    "50875": "million_range|rest",
+    "50934": "million_single|rest",
+    "50969": "usd|rest",
+    "51193": "other|C|N - N",
+    "51275": "million_range|C|N tr - N tr vnd",
+    "51300": "no_number|rest",
+    "51385": "million_single|rest",
+    "56269": "vnd_month|B|N - N vnd month",
+    "56626": "other|rest",
+    "57467": "vnd_numeric|A|N - N vnd",
+    "105978": "other|C|N - N vnd",
+    "106303": "other|rest",
+    "108151": "no_number|rest",
+    "108160": "million_range|C|từ N - N triệu vnd",
+    "108198": "other|rest",
+    "108244": "no_number|rest",
+    "161252": "vnd_numeric|A|N - N vnd",
+    "234739": "vnd_numeric|A|N - N vnd",
+    "255032": "vnd_numeric|A|N - N vnd",
+    "284657": "million_range|C|N triệu - N triệu",
+    "300117": "million_range|C|N triệu - N triệu",
+    "301378": "million_range|C|N triệu - N triệu",
+    "322813": "vnd_numeric|A|N - N vnd",
+    "327750": "usd|C|N usd - N usd",
+    "330257": "million_range|C|N triệu - N triệu",
+    "330830": "million_single|C|trên N triệu",
+    "331775": "usd|C|N usd - N usd",
+    "353228": "million_single|C|trên N triệu",
+    "377500": "vnd_numeric|A|N - N vnd",
+    "380368": "vnd_numeric|A|N - N vnd",
+    "386174": "vnd_numeric|A|N - N vnd",
+    "444274": "million_single|C|trên N triệu",
+    "492466": "million_range|C|N triệu - N triệu",
+    "603255": "million_single|C|trên N triệu"
+   }
+  },
+  "provinces": {
+   "strata": {
+    "merged|2022|A": {
+     "population": 2953,
+     "sampled": 3
+    },
+    "merged|2022|B": {
+     "population": 947,
+     "sampled": 2
+    },
+    "merged|2023|A": {
+     "population": 4560,
+     "sampled": 4
+    },
+    "merged|2024|A": {
+     "population": 6627,
+     "sampled": 5
+    },
+    "merged|2025|A": {
+     "population": 4988,
+     "sampled": 4
+    },
+    "merged|2026|B": {
+     "population": 1697,
+     "sampled": 3
+    },
+    "merged|rest": {
+     "population": 584,
+     "sampled": 1
+    },
+    "no_accent|2022|A": {
+     "population": 392,
+     "sampled": 2
+    },
+    "no_accent|2022|B": {
+     "population": 121,
+     "sampled": 1
+    },
+    "no_accent|2023|A": {
+     "population": 219,
+     "sampled": 2
+    },
+    "no_accent|2024|A": {
+     "population": 269,
+     "sampled": 2
+    },
+    "no_accent|2025|A": {
+     "population": 190,
+     "sampled": 1
+    },
+    "no_accent|2026|B": {
+     "population": 96,
+     "sampled": 1
+    },
+    "no_accent|rest": {
+     "population": 27,
+     "sampled": 1
+    },
+    "no_province|2022|A": {
+     "population": 4559,
+     "sampled": 4
+    },
+    "no_province|2023|A": {
+     "population": 4518,
+     "sampled": 4
+    },
+    "no_province|2024|A": {
+     "population": 8187,
+     "sampled": 6
+    },
+    "no_province|2025|A": {
+     "population": 7116,
+     "sampled": 5
+    },
+    "no_province|rest": {
+     "population": 224,
+     "sampled": 1
+    },
+    "one|2022|A": {
+     "population": 25455,
+     "sampled": 4
+    },
+    "one|2022|B": {
+     "population": 8604,
+     "sampled": 2
+    },
+    "one|2023|A": {
+     "population": 38852,
+     "sampled": 5
+    },
+    "one|2024|A": {
+     "population": 46403,
+     "sampled": 6
+    },
+    "one|2025|A": {
+     "population": 37426,
+     "sampled": 5
+    },
+    "one|2025|C": {
+     "population": 1734,
+     "sampled": 1
+    },
+    "one|2026|A": {
+     "population": 2726,
+     "sampled": 1
+    },
+    "one|2026|B": {
+     "population": 10533,
+     "sampled": 3
+    },
+    "one|rest": {
+     "population": 1312,
+     "sampled": 1
+    },
+    "several|2022|A": {
+     "population": 1323,
+     "sampled": 2
+    },
+    "several|2022|B": {
+     "population": 1757,
+     "sampled": 2
+    },
+    "several|2023|A": {
+     "population": 4448,
+     "sampled": 4
+    },
+    "several|2024|A": {
+     "population": 6678,
+     "sampled": 4
+    },
+    "several|2025|A": {
+     "population": 5835,
+     "sampled": 4
+    },
+    "several|2026|A": {
+     "population": 465,
+     "sampled": 1
+    },
+    "several|2026|B": {
+     "population": 1578,
+     "sampled": 2
+    },
+    "several|rest": {
+     "population": 585,
+     "sampled": 1
+    }
+   },
+   "samples": {
+    "17561": "no_accent|2026|B",
+    "19089": "one|2022|B",
+    "19805": "several|2026|B",
+    "20290": "no_accent|rest",
+    "21865": "one|rest",
+    "22174": "one|2026|B",
+    "23138": "merged|2022|B",
+    "23796": "merged|2026|B",
+    "26949": "merged|2022|B",
+    "27775": "several|2022|B",
+    "30397": "several|2026|B",
+    "30492": "no_accent|2022|B",
+    "32721": "several|2022|B",
+    "41031": "one|2022|B",
+    "52815": "one|2026|B",
+    "54268": "one|2026|B",
+    "54837": "merged|2026|B",
+    "56062": "merged|2026|B",
+    "57775": "several|2022|A",
+    "59155": "merged|2022|A",
+    "66304": "no_accent|2022|A",
+    "75180": "several|2022|A",
+    "75523": "no_province|2022|A",
+    "77747": "no_accent|2022|A",
+    "87527": "no_province|2022|A",
+    "88785": "merged|2022|A",
+    "98459": "several|2026|A",
+    "105067": "merged|2022|A",
+    "125640": "no_province|2022|A",
+    "131791": "one|2022|A",
+    "133085": "no_province|2023|A",
+    "137528": "one|2022|A",
+    "142349": "one|2022|A",
+    "143901": "no_province|2022|A",
+    "148529": "no_accent|2023|A",
+    "149220": "one|2022|A",
+    "157133": "one|2023|A",
+    "166866": "merged|2023|A",
+    "172812": "no_accent|2023|A",
+    "178988": "one|2023|A",
+    "180405": "merged|2023|A",
+    "186650": "one|2023|A",
+    "187330": "no_province|2023|A",
+    "220478": "merged|2023|A",
+    "220692": "merged|2023|A",
+    "222635": "several|2023|A",
+    "224392": "one|2023|A",
+    "239520": "no_province|2023|A",
+    "253413": "several|2023|A",
+    "262339": "several|2023|A",
+    "265381": "one|2023|A",
+    "275304": "no_province|2023|A",
+    "277722": "several|2023|A",
+    "298300": "one|2024|A",
+    "302510": "merged|2024|A",
+    "310085": "several|2024|A",
+    "319232": "merged|rest",
+    "325755": "merged|2024|A",
+    "331040": "no_accent|2024|A",
+    "332244": "one|2024|A",
+    "340276": "merged|2024|A",
+    "356811": "no_province|2024|A",
+    "356983": "several|2024|A",
+    "363378": "no_accent|2024|A",
+    "366638": "one|2024|A",
+    "377671": "one|2024|A",
+    "381322": "merged|2024|A",
+    "385329": "several|2024|A",
+    "386229": "several|2024|A",
+    "386821": "one|2024|A",
+    "389222": "merged|2024|A",
+    "401297": "no_province|2024|A",
+    "410579": "one|2024|A",
+    "414608": "no_province|2024|A",
+    "440990": "no_province|2024|A",
+    "442946": "no_province|2024|A",
+    "453900": "no_province|2024|A",
+    "462412": "merged|2025|A",
+    "471180": "no_province|2025|A",
+    "475387": "merged|2025|A",
+    "476351": "several|2025|A",
+    "483554": "merged|2025|A",
+    "488950": "several|2025|A",
+    "489290": "several|2025|A",
+    "493546": "no_province|2025|A",
+    "496380": "no_province|2025|A",
+    "499134": "one|2025|A",
+    "509039": "one|2025|A",
+    "531208": "no_accent|2025|A",
+    "533362": "no_province|2025|A",
+    "545387": "one|2025|A",
+    "552639": "one|2025|A",
+    "571047": "several|2025|A",
+    "572850": "no_province|2025|A",
+    "576612": "merged|2025|A",
+    "598362": "one|2025|A",
+    "599899": "one|2026|A",
+    "602588": "no_province|rest",
+    "605850": "one|2025|C",
+    "605875": "several|rest"
+   }
+  }
+ }
+}

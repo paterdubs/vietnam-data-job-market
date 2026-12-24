@@ -1,0 +1,100 @@
+{"id": 164, "skills": ["AI", "Computer Vision", "Generative AI", "Java", "LLM", "Python"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 1544, "skills": ["Oracle", "Power BI", "SQL", "Tableau"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 3942, "skills": ["AWS", "CI/CD", "Git", "Grafana", "Java", "Jenkins", "Kubernetes", "Microservices", "MongoDB", "MySQL", "NoSQL", "PostgreSQL", "Prometheus", "REST API", "Redis", "Spring", "gRPC"], "extra_skills": ["ELK Stack", "Helm", "Jaeger"], "labeler": "llm_draft", "reviewed": false}
+{"id": 4065, "skills": ["AWS", "Angular", "Azure", "CI/CD", "GCP", "Java", "Linux", "Microservices", "React", "SQL", "Spring", "Vue.js"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 4098, "skills": ["Git", "Java", "Jira", "Linux", "Oracle", "SQL", "SQL Server", "Spring"], "extra_skills": ["jBase"], "labeler": "llm_draft", "reviewed": false}
+{"id": 4309, "skills": ["C", "Unity"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 4348, "skills": ["Firebase", "Kotlin", "REST API"], "extra_skills": ["Navigation Component"], "labeler": "llm_draft", "reviewed": false}
+{"id": 4488, "skills": ["AWS", "CI/CD", "Linux"], "extra_skills": ["Apache"], "labeler": "llm_draft", "reviewed": false}
+{"id": 4581, "skills": ["AWS", "Azure", "Data Modeling", "Data Warehouse", "Deep Learning", "ETL", "GCP", "Machine Learning", "NLP", "NoSQL", "Python", "SQL"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 4695, "skills": ["AI", "Deep Learning", "Generative AI", "Hadoop", "LLM", "MLOps", "Machine Learning", "Microservices", "NoSQL", "SQL", "Spark"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 5194, "skills": [], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 7923, "skills": ["AI", "AI Agents", "AWS", "Airflow", "Data Lake", "Data Modeling", "Data Warehouse", "Docker", "ETL", "Flink", "Kafka", "Kubernetes", "NoSQL", "OCR", "PostgreSQL", "Python", "Redshift", "SQL", "Scala", "Spark", "Vector Database"], "extra_skills": ["Dagster", "Prefect"], "labeler": "llm_draft", "reviewed": false}
+{"id": 8007, "skills": ["AI", "AWS", "Azure", "Deep Learning", "Docker", "Fine-tuning", "GCP", "Hugging Face", "Kubernetes", "LLM", "LangChain", "MLOps", "Machine Learning", "NumPy", "Pandas", "PyTorch", "Python", "RAG", "Recommender Systems", "SQL", "Statistics", "TensorFlow", "scikit-learn"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 8014, "skills": ["AWS", "ETL", "NoSQL", "Power BI", "Python", "SQL", "Spark"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 8859, "skills": ["AWS", "Azure", "GCP", "Machine Learning", "Power BI", "Python", "R", "SAS", "SQL", "Spark", "Statistics", "Tableau"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 8869, "skills": ["AI", "Machine Learning", "Power BI", "Qlik", "Statistics", "Tableau"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 8871, "skills": ["Excel", "NoSQL", "Power BI", "Power Query", "Python", "SAS", "SQL", "Statistics"], "extra_skills": ["SAP BI"], "labeler": "llm_draft", "reviewed": false}
+{"id": 8908, "skills": ["AI", "AWS", "Deep Learning", "Machine Learning", "Pandas", "Power BI", "PyTorch", "Python", "R", "SQL", "Spark", "Statistics", "Tableau", "TensorFlow", "scikit-learn"], "extra_skills": ["Matplotlib"], "labeler": "llm_draft", "reviewed": false}
+{"id": 8929, "skills": ["AI", "AWS", "Azure", "Databricks", "Deep Learning", "Docker", "GCP", "Generative AI", "Git", "Hugging Face", "LightGBM", "MLOps", "MLflow", "Machine Learning", "PyTorch", "Python", "Statistics", "TensorFlow", "Time Series", "XGBoost", "scikit-learn"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 25969, "skills": [], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 39439, "skills": [".NET", "CSS", "HTML", "JavaScript"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 40013, "skills": ["AI", "C", "C++", "Deep Learning", "Java", "Machine Learning", "Python"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 44756, "skills": ["Angular", "Git", "Linux", "Microservices", "Oracle", "REST API", "React", "SQL", "Spring"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 48480, "skills": [], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 48871, "skills": ["Google Sheets"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 50228, "skills": ["AI", "AI Agents", "Go", "JavaScript", "Python", "REST API"], "extra_skills": ["OpenClaw"], "labeler": "llm_draft", "reviewed": false}
+{"id": 52111, "skills": [], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 55285, "skills": [], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 56408, "skills": [], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 59622, "skills": ["Data Modeling", "Excel", "MySQL", "Power BI", "Python", "R", "Statistics", "VBA"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 60483, "skills": ["Excel"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 72262, "skills": [], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 84243, "skills": [".NET", "Cassandra", "Data Modeling", "ETL", "Hadoop", "Java", "Kafka", "Linux", "MariaDB", "MongoDB", "MySQL", "Oracle", "PostgreSQL", "Python", "R", "SQL Server", "Spark", "Tableau"], "extra_skills": ["RapidMiner"], "labeler": "llm_draft", "reviewed": false}
+{"id": 101866, "skills": ["HTML", "JavaScript", "MySQL", "PHP"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 116019, "skills": [".NET", "C#", "Excel", "SQL"], "extra_skills": ["Ext.NET"], "labeler": "llm_draft", "reviewed": false}
+{"id": 116342, "skills": ["Data Modeling"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 118078, "skills": [], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 134454, "skills": ["Excel", "Power BI", "Python", "SQL", "Tableau"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 145474, "skills": [".NET", "C#", "Java", "MySQL", "SQL Server"], "extra_skills": ["VB.NET"], "labeler": "llm_draft", "reviewed": false}
+{"id": 146757, "skills": [], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 163841, "skills": ["Excel", "Power BI", "Python", "Qlik", "R", "SQL", "Tableau", "VBA"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 171279, "skills": [], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 183416, "skills": [], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 183772, "skills": ["C#", "Java", "JavaScript", "Python"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 187224, "skills": ["Angular", "Bootstrap", "C#", "CSS", "JavaScript", "MySQL", "Oracle", "SQL Server"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 198891, "skills": ["CSS", "Docker", "Git", "JavaScript", "Node.js", "PostgreSQL", "REST API", "React", "Redis", "Ruby"], "extra_skills": ["Ruby on Rails"], "labeler": "llm_draft", "reviewed": false}
+{"id": 210911, "skills": ["Excel"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 210930, "skills": ["C#", "C++", "SQL", "SQL Server"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 212719, "skills": ["Excel", "Power BI"], "extra_skills": ["Microsoft Access"], "labeler": "llm_draft", "reviewed": false}
+{"id": 270687, "skills": ["AI", "C++", "Computer Vision", "Deep Learning", "PyTorch", "Python", "Statistics", "TensorFlow"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 272993, "skills": ["CI/CD", "Flutter", "Git", "React"], "extra_skills": ["Xamarin"], "labeler": "llm_draft", "reviewed": false}
+{"id": 279285, "skills": [], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 282465, "skills": [], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 291042, "skills": [".NET", "C#"], "extra_skills": ["ChatGPT"], "labeler": "llm_draft", "reviewed": false}
+{"id": 305874, "skills": ["CSS", "HTML", "JavaScript", "React", "Swift"], "extra_skills": ["Aurelia", "Ext JS", "Framework7", "Ionic", "Kendo UI", "NativeScript", "Onsen UI", "Quasar"], "labeler": "llm_draft", "reviewed": false}
+{"id": 312272, "skills": ["Excel"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 330635, "skills": ["Excel", "Google Sheets", "Power BI", "Power Query", "SPSS", "SQL"], "extra_skills": ["SPC"], "labeler": "llm_draft", "reviewed": false}
+{"id": 340573, "skills": [], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 343254, "skills": ["Excel"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 346739, "skills": ["SQL"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 347169, "skills": [], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 371204, "skills": ["Excel", "Hive", "MySQL", "Python", "SAS", "SPSS", "SQL"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 401693, "skills": ["Data Modeling", "Excel", "Power BI", "SAS", "SQL", "SQL Server", "Statistics", "Tableau"], "extra_skills": ["ACL"], "labeler": "llm_draft", "reviewed": false}
+{"id": 411843, "skills": ["AWS", "CDC", "Data Modeling", "Data Warehouse", "Databricks", "ETL", "IBM DB2", "Oracle", "SQL"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 411893, "skills": ["Excel", "Google Sheets", "SQL"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 411895, "skills": ["Data Modeling", "Data Warehouse", "Excel", "Oracle", "Power BI", "SQL", "SQL Server", "Tableau"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 411928, "skills": ["Excel", "Google Sheets"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 411957, "skills": ["Data Modeling", "Excel", "Looker", "MySQL", "PostgreSQL", "Power BI", "Python", "R", "Redshift", "SQL", "Statistics", "Tableau"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 427289, "skills": [], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 453126, "skills": ["Excel"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 477793, "skills": ["Bootstrap", "CSS", "Git", "HTML", "JavaScript", "Laravel", "MongoDB", "MySQL", "Next.js", "Node.js", "PHP", "PostgreSQL", "React", "TypeScript", "jQuery"], "extra_skills": ["CakePHP", "CodeIgniter", "Tailwind CSS"], "labeler": "llm_draft", "reviewed": false}
+{"id": 486864, "skills": [], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 500985, "skills": ["Excel", "Power BI", "Power Query"], "extra_skills": ["Power Apps", "Power Automate", "Power Platform"], "labeler": "llm_draft", "reviewed": false}
+{"id": 514104, "skills": ["AI", "Excel", "Machine Learning", "Python", "SQL", "scikit-learn"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 520960, "skills": ["BigQuery", "Data Warehouse", "Excel", "SQL", "dbt"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 525255, "skills": [".NET", "C#", "SQL Server"], "extra_skills": ["DevExpress"], "labeler": "llm_draft", "reviewed": false}
+{"id": 541506, "skills": ["Excel", "Power BI", "Python", "SQL", "Tableau"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 549064, "skills": ["CSS", "Figma", "HTML"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 553730, "skills": ["Excel", "SAS", "SPSS"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 557436, "skills": ["AI", "C#", "C++", "Computer Vision", "Deep Learning", "Machine Learning", "OpenCV", "PyTorch", "Python", "TensorFlow"], "extra_skills": ["AForge", "Cognex", "Halcon"], "labeler": "llm_draft", "reviewed": false}
+{"id": 581343, "skills": ["AI", "C", "C++", "Computer Vision", "Deep Learning", "Machine Learning", "OpenCV", "PyTorch", "Python", "TensorFlow", "YOLO"], "extra_skills": ["Halcon"], "labeler": "llm_draft", "reviewed": false}
+{"id": 586709, "skills": ["Elasticsearch", "Go", "MySQL", "PostgreSQL", "Prometheus", "REST API", "RabbitMQ", "Redis"], "extra_skills": ["GORM", "Gin", "Jaeger", "OpenTelemetry"], "labeler": "llm_draft", "reviewed": false}
+{"id": 595869, "skills": ["Excel"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 603872, "skills": ["AWS", "Cassandra", "Data Warehouse", "ETL", "Elasticsearch", "GCP", "HBase", "Hadoop", "Hive", "Java", "Machine Learning", "MariaDB", "MySQL", "Neo4j", "NoSQL", "Oracle", "PostgreSQL", "Python", "Redis", "SQL", "Scala", "Spark"], "extra_skills": ["Memcached", "Netezza", "Pinot", "TigerGraph"], "labeler": "llm_draft", "reviewed": false}
+{"id": 603999, "skills": ["AI", "C++", "Computer Vision", "Deep Learning", "LLM", "Machine Learning", "OCR", "PyTorch", "Python", "TensorFlow"], "extra_skills": ["VLM"], "labeler": "llm_draft", "reviewed": false}
+{"id": 604064, "skills": [], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 604161, "skills": ["CI/CD", "Jira", "Postman"], "extra_skills": ["TestRail"], "labeler": "llm_draft", "reviewed": false}
+{"id": 604305, "skills": ["Dart", "Firebase", "Flutter", "REST API", "React"], "extra_skills": ["BloC", "Ionic"], "labeler": "llm_draft", "reviewed": false}
+{"id": 604313, "skills": [], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 604450, "skills": ["AWS", "Data Warehouse", "ETL", "Elasticsearch", "GCP", "Hadoop", "Java", "Kafka", "NiFi", "NoSQL", "Python", "SQL", "Scala", "Spark"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 604608, "skills": ["CSS", "Docker", "Git", "HTML", "JavaScript", "Laravel", "MySQL", "PHP", "PostgreSQL", "SQL"], "extra_skills": ["CakePHP"], "labeler": "llm_draft", "reviewed": false}
+{"id": 604805, "skills": ["BigQuery", "Data Modeling", "Excel", "Looker Studio", "Metabase", "MySQL", "PostgreSQL", "Power BI", "Python", "SQL", "Tableau"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 604850, "skills": ["AWS", "Data Warehouse", "Metabase", "NoSQL", "Power BI", "Python", "R", "Redshift", "SQL", "Snowflake", "Statistics", "Tableau"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 605463, "skills": ["AI", "AI Agents", "AWS", "Azure", "CI/CD", "Deep Learning", "Django", "Docker", "FastAPI", "Flask", "Generative AI", "Hugging Face", "Java", "JavaScript", "Jenkins", "Jira", "Kubernetes", "LLM", "LangChain", "LangGraph", "Machine Learning", "MongoDB", "NLP", "NoSQL", "NumPy", "OpenAI API", "Oracle", "Pandas", "PostgreSQL", "Prompt Engineering", "PyTorch", "Python", "RAG", "SQL", "SQL Server", "Scala", "TensorFlow", "Vector Database", "scikit-learn"], "extra_skills": ["Bot Framework", "Kedro", "LanceDB", "OpenSearch", "OpenTelemetry", "Requests", "Streamlit", "spaCy", "uvicorn"], "labeler": "llm_draft", "reviewed": false}
+{"id": 605695, "skills": ["Unity"], "extra_skills": ["Unreal"], "labeler": "llm_draft", "reviewed": false}
+{"id": 605935, "skills": ["AI", "C++", "Computer Vision", "Deep Learning", "Linux", "PyTorch", "Python", "TensorFlow"], "extra_skills": ["CMake", "Makefile"], "labeler": "llm_draft", "reviewed": false}
+{"id": 606433, "skills": ["AWS", "Azure", "CI/CD", "Data Modeling", "Data Warehouse", "ETL", "GCP", "SQL", "SQL Server"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 606511, "skills": [], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
+{"id": 606655, "skills": ["Data Modeling", "ETL", "Oracle", "Power BI", "SQL"], "extra_skills": ["Oracle Analytics Server"], "labeler": "llm_draft", "reviewed": false}
+{"id": 606681, "skills": ["Data Modeling", "Figma", "Jira"], "extra_skills": [], "labeler": "llm_draft", "reviewed": false}
