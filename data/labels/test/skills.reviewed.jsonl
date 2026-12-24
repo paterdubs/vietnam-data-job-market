@@ -1,0 +1,100 @@
+{"id": 157, "decision": "accepted", "skills": ["AI", "Fine-tuning", "Machine Learning", "PyTorch", "Python", "TensorFlow"], "extra_skills": [], "reviewed_at": "2026-12-24T12:08:52+07:00"}
+{"id": 1102, "decision": "accepted", "skills": ["Ansible", "CI/CD", "Docker", "Elasticsearch", "Grafana", "Kubernetes", "Linux", "Prometheus", "Python", "Redis", "Shell"], "extra_skills": ["ArgoCD", "Cilium", "ClickHouse", "CockroachDB", "Helm", "Kustomize", "Loki", "MinIO", "OpenStack", "Podman"], "reviewed_at": "2026-12-24T12:09:00+07:00"}
+{"id": 1325, "decision": "accepted", "skills": ["AI", "CI/CD", "Django", "Docker", "FastAPI", "Flask", "Generative AI", "LLM", "LangChain", "Next.js", "PostgreSQL", "Python", "RAG", "Selenium", "Vector Database"], "extra_skills": ["Haystack", "LlamaIndex", "Pinecone", "Playwright", "Weaviate", "pgvector"], "reviewed_at": "2026-12-24T12:09:01+07:00"}
+{"id": 1508, "decision": "accepted", "skills": ["Excel"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:08+07:00"}
+{"id": 1560, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:13+07:00"}
+{"id": 1687, "decision": "accepted", "skills": ["AI", "AI Agents", "Docker", "FastAPI", "Flask", "Kubernetes", "LLM", "Prompt Engineering", "Python", "RAG", "Vector Database"], "extra_skills": ["FAISS", "Milvus", "Ollama", "TGI", "Weaviate", "vLLM"], "reviewed_at": "2026-12-24T12:09:14+07:00"}
+{"id": 4419, "decision": "accepted", "skills": ["AWS", "Ansible", "Azure", "Docker", "GCP", "Grafana", "Kubernetes", "Linux", "MLOps", "MongoDB", "MySQL", "PostgreSQL", "Prometheus", "Redis", "Terraform"], "extra_skills": ["DataOps", "ELK Stack", "Helm"], "reviewed_at": "2026-12-24T12:09:15+07:00"}
+{"id": 4490, "decision": "accepted", "skills": ["Ansible", "CI/CD", "Java", "Jenkins", "Kafka", "Kubernetes", "Linux", "Microservices", "Prometheus", "Python", "REST API", "RabbitMQ", "Shell", "Spring", "Terraform"], "extra_skills": ["ArgoCD", "ELK Stack"], "reviewed_at": "2026-12-24T12:09:16+07:00"}
+{"id": 4568, "decision": "accepted", "skills": ["BigQuery", "CI/CD", "Docker", "GCP", "Git", "Go", "Python", "SQL", "Terraform", "dbt"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:17+07:00"}
+{"id": 4638, "decision": "accepted", "skills": ["AI", "AI Agents", "Java", "Machine Learning", "Python", "R", "SQL", "Statistics"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:17+07:00"}
+{"id": 4639, "decision": "accepted", "skills": ["AI", "C", "C++", "Computer Vision", "Deep Learning", "Docker", "Linux", "Machine Learning", "OCR", "PyTorch", "Python", "TensorFlow"], "extra_skills": ["Qt"], "reviewed_at": "2026-12-24T12:09:18+07:00"}
+{"id": 4664, "decision": "accepted", "skills": [".NET", "AI", "C", "C++", "Computer Vision", "Java", "OpenCV", "Oracle", "PyTorch", "Python", "TensorFlow"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:19+07:00"}
+{"id": 4749, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:19+07:00"}
+{"id": 8106, "decision": "accepted", "skills": ["AI", "AWS", "Azure", "Computer Vision", "Deep Learning", "Fine-tuning", "GCP", "Generative AI", "Git", "Hugging Face", "LLM", "MLOps", "Machine Learning", "NLP", "PyTorch", "Python", "RAG", "TensorFlow", "Vector Database"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:20+07:00"}
+{"id": 8862, "decision": "accepted", "skills": ["Deep Learning", "Machine Learning", "XGBoost"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:20+07:00"}
+{"id": 8911, "decision": "accepted", "skills": ["Docker", "LightGBM", "MLOps", "MLflow", "Machine Learning", "NumPy", "Pandas", "Python", "SQL", "Statistics", "XGBoost", "scikit-learn"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:21+07:00"}
+{"id": 11334, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:21+07:00"}
+{"id": 15451, "decision": "accepted", "skills": ["AI", "Prompt Engineering", "Statistics", "TypeScript"], "extra_skills": ["Cocos Creator", "GitHub Copilot"], "reviewed_at": "2026-12-24T12:09:22+07:00"}
+{"id": 20326, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:22+07:00"}
+{"id": 22099, "decision": "accepted", "skills": ["Bootstrap", "CI/CD", "CSS", "Figma", "Git", "HTML", "JavaScript", "Laravel", "MongoDB", "MySQL", "NoSQL", "PHP", "REST API", "React", "SQL", "jQuery"], "extra_skills": ["Adobe XD"], "reviewed_at": "2026-12-24T12:09:23+07:00"}
+{"id": 31933, "decision": "accepted", "skills": ["Excel"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:24+07:00"}
+{"id": 37933, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:24+07:00"}
+{"id": 43747, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:25+07:00"}
+{"id": 46041, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:26+07:00"}
+{"id": 47304, "decision": "accepted", "skills": ["Excel", "Power BI", "Power Query", "Tableau"], "extra_skills": ["Power Pivot"], "reviewed_at": "2026-12-24T12:09:26+07:00"}
+{"id": 49970, "decision": "accepted", "skills": ["AI", "AI Agents", "Fine-tuning", "Java", "LLM", "LangChain", "MongoDB", "MySQL", "OpenAI API", "Prompt Engineering", "Python", "RAG", "SQL Server", "Vector Database"], "extra_skills": ["ChromaDB", "Gemini API", "LlamaIndex", "Milvus", "Pinecone", "Qdrant", "Weaviate"], "reviewed_at": "2026-12-24T12:09:27+07:00"}
+{"id": 50591, "decision": "accepted", "skills": ["Data Lake", "Data Modeling", "Data Warehouse", "ETL", "Java", "Python", "SQL", "Scala"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:28+07:00"}
+{"id": 55923, "decision": "accepted", "skills": ["Azure", "Jira", "Power BI", "SQL Server"], "extra_skills": ["Power Platform"], "reviewed_at": "2026-12-24T12:09:30+07:00"}
+{"id": 57089, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:31+07:00"}
+{"id": 58080, "decision": "accepted", "skills": ["CSS", "HTML", "JavaScript", "PHP", "jQuery"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:31+07:00"}
+{"id": 68731, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:32+07:00"}
+{"id": 102606, "decision": "accepted", "skills": ["CSS", "HTML", "JavaScript", "PHP"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:32+07:00"}
+{"id": 108326, "decision": "accepted", "skills": ["Data Warehouse", "ETL", "Oracle", "Power BI", "SQL Server"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:33+07:00"}
+{"id": 119866, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:34+07:00"}
+{"id": 122545, "decision": "accepted", "skills": ["Excel", "Power BI", "Power Query", "SQL"], "extra_skills": ["Power Pivot"], "reviewed_at": "2026-12-24T12:09:34+07:00"}
+{"id": 124233, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:35+07:00"}
+{"id": 128434, "decision": "accepted", "skills": ["Oracle", "SQL"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:35+07:00"}
+{"id": 133694, "decision": "accepted", "skills": ["Excel", "Power BI", "SQL"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:36+07:00"}
+{"id": 146727, "decision": "accepted", "skills": ["Docker", "Elasticsearch", "Git", "Java", "JavaScript", "Kafka", "Linux", "PostgreSQL", "Python", "RabbitMQ", "Redis", "SQL Server"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:36+07:00"}
+{"id": 166066, "decision": "accepted", "skills": ["AWS", "CSS", "Git", "HTML", "JavaScript", "Linux", "PostgreSQL", "Python", "SQL", "jQuery"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:37+07:00"}
+{"id": 171332, "decision": "accepted", "skills": ["AI", "Excel", "Power BI", "Python", "R", "SQL", "Tableau"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:38+07:00"}
+{"id": 181221, "decision": "accepted", "skills": ["Data Warehouse", "Excel", "Oracle", "Power BI"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:39+07:00"}
+{"id": 189630, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:39+07:00"}
+{"id": 201791, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:40+07:00"}
+{"id": 210813, "decision": "accepted", "skills": ["CSS", "JavaScript", "PHP"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:40+07:00"}
+{"id": 258460, "decision": "accepted", "skills": ["Flutter", "JavaScript", "Next.js", "Node.js", "React"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:41+07:00"}
+{"id": 266843, "decision": "accepted", "skills": ["Excel"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:41+07:00"}
+{"id": 269594, "decision": "accepted", "skills": ["DAX", "Excel", "Power BI", "Power Query"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:42+07:00"}
+{"id": 274209, "decision": "accepted", "skills": ["Excel", "Google Sheets"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:42+07:00"}
+{"id": 274768, "decision": "accepted", "skills": ["Azure", "Data Modeling", "Data Warehouse", "ETL", "Hadoop", "Machine Learning", "NoSQL", "Oracle", "Power BI", "SQL", "SQL Server", "SSIS", "SSRS", "Tableau"], "extra_skills": ["Oracle Cloud"], "reviewed_at": "2026-12-24T12:09:43+07:00"}
+{"id": 278546, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:44+07:00"}
+{"id": 291281, "decision": "accepted", "skills": ["CSS", "HTML", "JavaScript", "Linux", "MySQL", "Nginx", "PHP", "jQuery"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:45+07:00"}
+{"id": 294236, "decision": "accepted", "skills": ["Figma", "Jira"], "extra_skills": ["MUI", "Tailwind CSS"], "reviewed_at": "2026-12-24T12:09:46+07:00"}
+{"id": 349497, "decision": "accepted", "skills": ["Django", "Flask", "Machine Learning", "NoSQL", "NumPy", "Pandas", "PostgreSQL", "Power BI", "Python", "SQL Server", "Selenium", "Statistics", "Tableau", "TensorFlow", "scikit-learn"], "extra_skills": ["Beautiful Soup", "SciPy", "Scrapy", "Streamlit"], "reviewed_at": "2026-12-24T12:09:46+07:00"}
+{"id": 353352, "decision": "accepted", "skills": ["CSS", "Cassandra", "HTML", "Java", "JavaScript", "Kafka", "Linux", "MongoDB", "NoSQL", "PostgreSQL", "SQL Server", "Spring"], "extra_skills": ["ActiveMQ", "Hibernate"], "reviewed_at": "2026-12-24T12:09:47+07:00"}
+{"id": 383870, "decision": "accepted", "skills": ["Excel", "Google Sheets", "Looker Studio", "Power BI"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:48+07:00"}
+{"id": 385476, "decision": "accepted", "skills": ["Python", "SQL"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:48+07:00"}
+{"id": 390227, "decision": "accepted", "skills": ["Data Modeling", "MongoDB", "MySQL", "Oracle", "PostgreSQL", "Power BI", "Qlik", "SQL", "Tableau"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:49+07:00"}
+{"id": 404815, "decision": "accepted", "skills": ["Looker", "Power BI", "Python", "R", "SQL"], "extra_skills": ["Make", "Zapier"], "reviewed_at": "2026-12-24T12:09:49+07:00"}
+{"id": 405152, "decision": "accepted", "skills": ["SQL"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:50+07:00"}
+{"id": 411884, "decision": "accepted", "skills": ["AI", "BigQuery", "Data Modeling", "Data Warehouse", "ETL", "Looker Studio", "Metabase", "Power BI", "Python", "SQL", "Tableau"], "extra_skills": ["Apps Script", "ChatGPT", "Claude", "Make", "Zapier", "n8n"], "reviewed_at": "2026-12-24T12:09:51+07:00"}
+{"id": 411914, "decision": "accepted", "skills": ["Excel", "Google Sheets"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:51+07:00"}
+{"id": 412018, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:52+07:00"}
+{"id": 412054, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:53+07:00"}
+{"id": 413562, "decision": "accepted", "skills": ["AI", "Machine Learning", "Power BI", "Python", "R", "SQL", "Statistics"], "extra_skills": ["Matplotlib"], "reviewed_at": "2026-12-24T12:09:53+07:00"}
+{"id": 425312, "decision": "accepted", "skills": ["Data Modeling", "MySQL", "Oracle", "PostgreSQL", "Power BI", "Python", "R", "SQL", "SQL Server"], "extra_skills": ["Julia"], "reviewed_at": "2026-12-24T12:09:54+07:00"}
+{"id": 445724, "decision": "accepted", "skills": ["Selenium"], "extra_skills": ["Redmine", "TestRail"], "reviewed_at": "2026-12-24T12:09:55+07:00"}
+{"id": 452797, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:55+07:00"}
+{"id": 501758, "decision": "accepted", "skills": ["Excel", "Power BI"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:56+07:00"}
+{"id": 505461, "decision": "accepted", "skills": ["Excel", "Power BI"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:56+07:00"}
+{"id": 509211, "decision": "accepted", "skills": ["Excel"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:57+07:00"}
+{"id": 518540, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:57+07:00"}
+{"id": 548805, "decision": "accepted", "skills": ["AWS", "Airflow", "Azure", "Cassandra", "Data Lake", "Data Modeling", "Data Warehouse", "ETL", "GCP", "Hadoop", "Informatica", "Java", "Kafka", "MongoDB", "MySQL", "NoSQL", "PostgreSQL", "Python", "SQL", "SQL Server", "Scala", "Spark", "Talend"], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:58+07:00"}
+{"id": 563020, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:09:59+07:00"}
+{"id": 569930, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:10:00+07:00"}
+{"id": 573044, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:10:00+07:00"}
+{"id": 575316, "decision": "accepted", "skills": ["AI", "AI Agents", "C#", "Docker", "Git", "LLM", "LangChain", "Prompt Engineering", "Python", "SQL", "Vector Database"], "extra_skills": ["Anaconda", "Semantic Kernel"], "reviewed_at": "2026-12-24T12:10:01+07:00"}
+{"id": 588545, "decision": "accepted", "skills": ["AI", "Go", "Java", "Kafka", "Microservices", "OCR", "Python", "REST API", "RabbitMQ", "Redis", "SQL", "Spring", "gRPC"], "extra_skills": [], "reviewed_at": "2026-12-24T12:10:01+07:00"}
+{"id": 590218, "decision": "accepted", "skills": ["C", "C++", "Jira", "MATLAB", "Python"], "extra_skills": ["SVN"], "reviewed_at": "2026-12-24T12:10:02+07:00"}
+{"id": 594874, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:10:03+07:00"}
+{"id": 600068, "decision": "accepted", "skills": ["C", "C++", "Linux", "Python", "Shell"], "extra_skills": ["CMake"], "reviewed_at": "2026-12-24T12:10:04+07:00"}
+{"id": 600673, "decision": "accepted", "skills": ["AI", "ETL", "Excel", "Java", "MongoDB", "Power BI", "Python", "SQL", "Tableau", "VBA"], "extra_skills": [], "reviewed_at": "2026-12-24T12:10:05+07:00"}
+{"id": 604029, "decision": "accepted", "skills": ["AI", "Deep Learning", "LLM", "Machine Learning", "Python", "R", "SQL", "Statistics", "XGBoost"], "extra_skills": [], "reviewed_at": "2026-12-24T12:10:05+07:00"}
+{"id": 604790, "decision": "accepted", "skills": ["Data Modeling", "Data Warehouse", "ETL", "SQL"], "extra_skills": [], "reviewed_at": "2026-12-24T12:10:06+07:00"}
+{"id": 604935, "decision": "accepted", "skills": ["AI", "AWS", "Azure", "C++", "Computer Vision", "Deep Learning", "Fine-tuning", "GCP", "Generative AI", "Machine Learning", "Microservices", "NLP", "OpenCV", "PyTorch", "Python", "Rust", "TensorFlow"], "extra_skills": ["CUDA", "DALL-E", "Diffusers", "Midjourney", "Runway", "Stable Diffusion", "TensorRT"], "reviewed_at": "2026-12-24T12:10:07+07:00"}
+{"id": 604951, "decision": "accepted", "skills": ["AWS", "Azure", "CI/CD", "Docker", "GCP", "Git", "Linux", "Microservices", "MySQL", "Oracle", "PowerShell", "Python", "Shell", "Terraform"], "extra_skills": [], "reviewed_at": "2026-12-24T12:10:07+07:00"}
+{"id": 604973, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:10:08+07:00"}
+{"id": 604981, "decision": "accepted", "skills": ["Git", "Java", "Microservices", "REST API", "SQL", "Spring"], "extra_skills": ["Hibernate"], "reviewed_at": "2026-12-24T12:10:09+07:00"}
+{"id": 604989, "decision": "accepted", "skills": [".NET", "CI/CD", "CSS", "HTML", "JavaScript", "MongoDB", "React", "SQL"], "extra_skills": ["MUI", "React Query", "Redux Toolkit", "Tailwind CSS"], "reviewed_at": "2026-12-24T12:10:10+07:00"}
+{"id": 605026, "decision": "accepted", "skills": ["CI/CD", "Dart", "Firebase", "Flutter", "Git"], "extra_skills": ["Bloc", "Provider", "Riverpod"], "reviewed_at": "2026-12-24T12:10:10+07:00"}
+{"id": 605041, "decision": "accepted", "skills": ["Data Modeling", "Deep Learning", "Figma", "Generative AI", "Machine Learning"], "extra_skills": [], "reviewed_at": "2026-12-24T12:10:11+07:00"}
+{"id": 605812, "decision": "accepted", "skills": ["AI", "ETL", "Elasticsearch", "Hadoop", "Kafka", "Machine Learning", "MongoDB", "Oracle", "Python", "SQL", "Spark"], "extra_skills": ["Zookeeper"], "reviewed_at": "2026-12-24T12:10:12+07:00"}
+{"id": 605915, "decision": "accepted", "skills": ["Excel", "Google Analytics", "Power BI", "SQL", "Statistics", "Tableau"], "extra_skills": [], "reviewed_at": "2026-12-24T12:10:12+07:00"}
+{"id": 606047, "decision": "accepted", "skills": ["Jira"], "extra_skills": ["Redmine", "Trello"], "reviewed_at": "2026-12-24T12:10:13+07:00"}
+{"id": 606139, "decision": "accepted", "skills": ["AI", "AI Agents", "Deep Learning", "Hugging Face", "LLM", "Machine Learning", "PyTorch", "Python", "RAG", "TensorFlow"], "extra_skills": [], "reviewed_at": "2026-12-24T12:10:14+07:00"}
+{"id": 606173, "decision": "accepted", "skills": [], "extra_skills": [], "reviewed_at": "2026-12-24T12:10:14+07:00"}
+{"id": 606187, "decision": "accepted", "skills": ["Excel", "Google Sheets", "Looker", "Looker Studio", "Power BI", "SQL", "Tableau"], "extra_skills": [], "reviewed_at": "2026-12-24T12:10:15+07:00"}
+{"id": 606285, "decision": "accepted", "skills": ["AI", "C", "C++", "Computer Vision", "Deep Learning", "LLM", "Machine Learning", "PyTorch", "Python", "TensorFlow"], "extra_skills": ["ONNX"], "reviewed_at": "2026-12-24T12:10:16+07:00"}
+{"id": 606554, "decision": "accepted", "skills": ["Airflow", "BigQuery", "Data Modeling", "Data Warehouse", "ETL", "Looker", "MySQL", "PostgreSQL", "Power BI", "Python", "R", "Redshift", "SQL", "SQL Server", "Tableau", "dbt"], "extra_skills": ["Fivetran", "Stitch"], "reviewed_at": "2026-12-24T12:10:16+07:00"}
+{"id": 606576, "decision": "accepted", "skills": ["AWS", "CI/CD", "CSS", "GCP", "Git", "HTML", "JavaScript", "Microservices", "MongoDB", "MySQL", "PHP", "PostgreSQL", "REST API", "React", "Vue.js"], "extra_skills": [], "reviewed_at": "2026-12-24T12:10:18+07:00"}
