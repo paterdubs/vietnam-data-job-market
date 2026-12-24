@@ -249,7 +249,7 @@ Thử nhanh ngày 23/12/2026 trên VietJobs, chia theo nhóm: trung vị cho MAE
 ### 8.3 Gợi ý lộ trình
 
 - Một tin được coi là "phù hợp" khi người dùng có ít nhất 60% kỹ năng cứng mà tin nhắc tới. Chỉ xét tin có từ 3 kỹ năng.
-- Kỹ năng nên học tiếp là kỹ năng làm tăng nhiều nhất số tin phù hợp.
+- Kỹ năng nên học tiếp là kỹ năng làm tăng nhiều nhất số tin phù hợp, nếu mức tăng đạt ít nhất 5% số tin được xét. Nhỏ hơn thì con số chỉ do vài tin quyết định, nên xếp theo tiến bộ về ngưỡng: mỗi tin chưa phù hợp có nhắc kỹ năng đóng góp 1 chia cho số kỹ năng còn thiếu.
 - Kiểm tra độ nhạy ở ngưỡng 50% và 70%. Giao diện ghi rõ đây là mô phỏng trên tin tuyển dụng, không phải xác suất trúng tuyển.
 
 ## 9. Web demo
