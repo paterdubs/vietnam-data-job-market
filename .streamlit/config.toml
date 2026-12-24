@@ -24,3 +24,7 @@ baseRadius = "4px"
 paddingTop = "2.75rem"
 paddingBottom = "2rem"
 chartCategoricalColors = ["#1f5fbf", "#b04e16", "#0a7b5c"]
+
+[server]
+# A first run would otherwise stop and wait for an e-mail address.
+showEmailPrompt = false

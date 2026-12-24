@@ -24,7 +24,7 @@ ROLES = ("Data Analyst", "Data Engineer", "Khác")
 BANDS = ("1 năm", "3-4 năm")
 PROVINCES = ("Hà Nội", "TP. Hồ Chí Minh")
 SKILLS = ("Excel", "Python", "SQL")
-TITLE = "Chuyên viên bí mật của Công ty Hoa Sen Đỏ"
+TITLE = "Chuyên viên bí mật của Công ty Giả Lập Tím"
 COMPANY_HASH = "0123456789abcdef0123456789abcdef"
 
 
@@ -226,7 +226,7 @@ def test_the_published_model_predicts_as_the_original_and_holds_no_names(exporte
     name = settings.MODEL_FILE
     assert (exported / name).read_bytes() == (model_dir / name).read_bytes()
     content = export.checks.zlib.decompress((exported / name).read_bytes())
-    for private in ("Hoa Sen", "bí mật", COMPANY_HASH):
+    for private in ("Giả Lập Tím", "bí mật", COMPANY_HASH):
         assert private.encode() not in content
 
 
@@ -242,7 +242,7 @@ def test_the_published_model_predicts_as_the_original_and_holds_no_names(exporte
         ("https://example.com/job", "URL"),
         (COMPANY_HASH, "hash of 32"),
         ("Python " * 20, "longer than"),
-        ("Công ty TNHH Hoa Sen Đỏ", "not a known skill"),
+        ("Công ty TNHH Giả Lập Tím", "not a known skill"),
     ],
 )
 def test_private_text_is_blocked_and_the_old_folder_stays(
@@ -315,7 +315,7 @@ def test_a_phone_number_in_the_licence_text_is_blocked(previous, sources, monkey
 @pytest.mark.parametrize(
     ("content", "message"),
     [
-        ({"form": {"note": "Công ty Hoa Sen Đỏ"}}, "not a known json"),
+        ({"form": {"note": "Công ty Giả Lập Tím"}}, "not a known json"),
         ({"company_name": 1}, "private key"),
         ({"note": "0912345678"}, "phone number"),
     ],
@@ -332,9 +332,9 @@ def test_private_values_in_a_json_result_are_blocked(previous, sources, results,
 @pytest.mark.parametrize(
     ("statement", "message"),
     [
-        ("update dim_skill set skill = 'Công ty Hoa Sen' where skill = 'SQL'", "known skill"),
+        ("update dim_skill set skill = 'Công ty Giả Lập Tím' where skill = 'SQL'", "known skill"),
         (
-            "update bridge_posting_skill set skill = 'Công ty Hoa Sen' where id in "
+            "update bridge_posting_skill set skill = 'Công ty Giả Lập Tím' where id in "
             "(select id from fact_postings where is_data_ai and in_current_scope)",
             "known skill",
         ),
@@ -358,7 +358,7 @@ def test_unknown_values_in_the_warehouse_are_blocked(
 @pytest.mark.parametrize(
     ("change", "message"),
     [
-        (lambda m: replace(m, skills=(*m.skills, "Công ty Hoa Sen")), "not a known skill"),
+        (lambda m: replace(m, skills=(*m.skills, "Công ty Giả Lập Tím")), "not a known skill"),
         (
             lambda m: replace(m, similar={("Khác", COMPANY_HASH, frozenset()): 1}),
             "hash of 32",

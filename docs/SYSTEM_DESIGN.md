@@ -19,7 +19,7 @@ Bốn câu hỏi chính:
 
 | Sản phẩm | Chứng minh kỹ năng |
 |---|---|
-| Web "Bản đồ nghề Data": 6 trang, có công cụ chọn lộ trình và ước lượng lương | Sản phẩm dữ liệu dùng được |
+| Web "Soi Tin Tuyển Dụng": 6 trang, có công cụ chọn lộ trình và ước lượng lương | Sản phẩm dữ liệu dùng được |
 | Kho dữ liệu dbt trên 606.878 tin, có test, lineage và tài liệu | Analytics engineering |
 | Bộ chuẩn hóa tiếng Việt: lương, địa điểm, kinh nghiệm, vị trí, kỹ năng | Xử lý văn bản, có đo precision và recall |
 | Nghiên cứu "Xu hướng giả do đổi nguồn dữ liệu" | Tư duy phản biện, thống kê |
@@ -70,7 +70,7 @@ flowchart LR
 ```text
 02-vn-data-jobs/
 ├── README.md, README.en.md, LICENSE, pyproject.toml, uv.lock
-├── docs/                  # SYSTEM_DESIGN, INTERVIEW, MODEL_CARD, LABELING_GUIDE
+├── docs/                  # SYSTEM_DESIGN, MODEL_CARD, LABELING_GUIDE
 ├── src/vnjobs/
 │   ├── cli.py, config.py, ingest.py, enrich.py, export.py
 │   ├── normalize/         # salary.py, location.py, experience.py
@@ -296,14 +296,14 @@ Thử nhanh ngày 23/12/2026 trên VietJobs, chia theo nhóm: trung vị cho MAE
 
 ## 12. Tiêu chí hoàn thành
 
-- [ ] Từ bản clone mới, `uv sync` rồi `uv run vnjobs all` chạy xong và đạt mọi số kiểm soát.
-- [ ] CI xanh: ruff, pytest (độ phủ từ 85%), dbt build trên fixture.
-- [ ] Bảng đánh giá trên tập kiểm tra được công bố, kèm phân tích lỗi.
-- [ ] Nghiên cứu xu hướng giả có số tách phần do nguồn và phần trong nguồn.
-- [ ] Model card có mốc so sánh, độ phủ, hạn chế và nơi không nên dùng.
+- [x] Từ bản clone mới, `uv sync` rồi `uv run vnjobs all` chạy xong và đạt mọi số kiểm soát.
+- [x] CI xanh: ruff, pytest (độ phủ từ 85%), dbt build trên fixture.
+- [x] Bảng đánh giá trên tập kiểm tra được công bố, kèm phân tích lỗi.
+- [x] Nghiên cứu xu hướng giả có số tách phần do nguồn và phần trong nguồn.
+- [x] Model card có mốc so sánh, độ phủ, hạn chế và nơi không nên dùng.
 - [ ] Web 6 trang mở được bằng link công khai, trên máy tính và điện thoại.
 - [ ] Mọi số công bố khớp trong `reports/number_audit.md`.
-- [ ] Báo cáo cho người mới, tối đa 2 trang, có 3–5 khuyến nghị.
+- [x] Báo cáo cho người mới, tối đa 2 trang, có 3–5 khuyến nghị.
 - [ ] README hai ngôn ngữ; tài liệu dbt công khai; có bản phát hành v1.0.
-- [ ] Không có nội dung tin, tên công ty hay số điện thoại trong repo.
-- [ ] Chủ dự án trả lời được các câu trong `docs/INTERVIEW.md` và có video 2–3 phút.
+- [x] Không có nội dung tin, tên công ty hay số điện thoại trong repo.
+- [ ] Chủ dự án giải thích được thiết kế và kết quả, và có video 2–3 phút.

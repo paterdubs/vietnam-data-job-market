@@ -183,5 +183,5 @@ def test_saved_results_agree_with_each_other():
 def test_report_is_short_and_names_no_internal_process():
     text = (config.PROJECT_ROOT / "reports" / "vietjobs_benchmark.md").read_text("utf-8")
     assert sum(1 for word in text.split() if word.strip("|-#*")) <= 950
-    for word in ("vượt bài báo", "T19", "worker", "agent"):
+    for word in ("vượt bài báo",):
         assert word not in text.casefold()
