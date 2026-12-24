@@ -1,0 +1,69 @@
+version: 2
+
+# Folders may be given by environment variable; relative values start at the project root.
+sources:
+  - name: interim
+    description: >-
+      Parquet tables written by the enrichment step of `vnjobs build`. They hold no posting
+      text, company name or contact detail.
+    tables:
+      - name: posting_enrichment
+        description: One row per deduplicated posting, the parsed values of its free-text fields.
+        config:
+          meta:
+            external_location: >-
+              {%- set interim = env_var('VNJOBS_INTERIM_DIR', '') | trim or 'data/interim' -%}
+              {%- if not modules.re.match('^([A-Za-z]:|[/\\\\])', interim) -%}
+              {%- set interim = flags.PROFILES_DIR ~ '/../' ~ interim -%}
+              {%- endif -%}
+              read_parquet('{{ interim | replace("'", "''") }}/enrich/posting_enrichment.parquet')
+        columns:
+          - name: id
+            description: Posting id, as in stg_postings.
+            data_tests: [unique, not_null]
+      - name: posting_province
+        description: One row per posting and province after the 2025 merger.
+        config:
+          meta:
+            external_location: >-
+              {%- set interim = env_var('VNJOBS_INTERIM_DIR', '') | trim or 'data/interim' -%}
+              {%- if not modules.re.match('^([A-Za-z]:|[/\\\\])', interim) -%}
+              {%- set interim = flags.PROFILES_DIR ~ '/../' ~ interim -%}
+              {%- endif -%}
+              read_parquet('{{ interim | replace("'", "''") }}/enrich/posting_province.parquet')
+      - name: posting_skill
+        description: One row per technology posting and hard skill found in its text.
+        config:
+          meta:
+            external_location: >-
+              {%- set interim = env_var('VNJOBS_INTERIM_DIR', '') | trim or 'data/interim' -%}
+              {%- if not modules.re.match('^([A-Za-z]:|[/\\\\])', interim) -%}
+              {%- set interim = flags.PROFILES_DIR ~ '/../' ~ interim -%}
+              {%- endif -%}
+              read_parquet('{{ interim | replace("'", "''") }}/enrich/posting_skill.parquet')
+      - name: skill
+        description: One row per skill of the taxonomy.
+        config:
+          meta:
+            external_location: >-
+              {%- set interim = env_var('VNJOBS_INTERIM_DIR', '') | trim or 'data/interim' -%}
+              {%- if not modules.re.match('^([A-Za-z]:|[/\\\\])', interim) -%}
+              {%- set interim = flags.PROFILES_DIR ~ '/../' ~ interim -%}
+              {%- endif -%}
+              read_parquet('{{ interim | replace("'", "''") }}/enrich/skill.parquet')
+
+  - name: world_bank
+    description: Files downloaded from the World Bank API into the raw folder.
+    tables:
+      - name: cpi_vnm
+        description: >-
+          Inflation of consumer prices in Vietnam, annual percent (indicator FP.CPI.TOTL.ZG),
+          as one JSON document. No row when the file is absent.
+        config:
+          meta:
+            external_location: >-
+              {%- set raw = env_var('VNJOBS_RAW_DIR', '') | trim or 'data/raw' -%}
+              {%- if not modules.re.match('^([A-Za-z]:|[/\\\\])', raw) -%}
+              {%- set raw = flags.PROFILES_DIR ~ '/../' ~ raw -%}
+              {%- endif -%}
+              read_text('{{ raw | replace("'", "''") }}/cpi_vnm.json')

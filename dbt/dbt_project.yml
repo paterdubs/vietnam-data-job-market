@@ -12,6 +12,8 @@ models:
   vnjobs:
     staging:
       +materialized: table
+    marts:
+      +materialized: table
 
 vars:
   # Row counts the raw postings file must reproduce, per year. vnjobs.config.POSTINGS_BY_YEAR
@@ -28,3 +30,8 @@ vars:
   source_check_min_rows: 1000
   source_shared_vocabulary_min_share: 0.99
   source_other_vocabulary_max_share: 0.5
+  # A percentile or share over fewer postings than this is marked not reportable.
+  min_reportable_n: 30
+  # From this many raw postings on, the price index must cover 2022-2025. Small made-up data
+  # sets may come without the inflation file.
+  price_index_required_min_postings: 100000

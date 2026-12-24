@@ -1,0 +1,43 @@
+version: 2
+
+exposures:
+  - name: web_app
+    label: Bản đồ nghề Data
+    type: application
+    maturity: low
+    description: >-
+      The web app. It shows aggregates exported from these tables, never posting text.
+    depends_on:
+      - ref('fact_postings')
+      - ref('bridge_posting_skill')
+      - ref('bridge_posting_province')
+      - ref('dim_role')
+      - ref('dim_skill')
+      - ref('dim_province')
+      - ref('dim_year')
+      - ref('mart_trend')
+      - ref('mart_role_skill')
+      - ref('mart_salary')
+    owner:
+      name: vnjobs
+
+  - name: reports
+    label: Báo cáo phân tích
+    type: analysis
+    maturity: low
+    description: >-
+      The written analyses: source shift, the whole market, Data/AI jobs, and advice for
+      newcomers.
+    depends_on:
+      - ref('fact_postings')
+      - ref('bridge_posting_skill')
+      - ref('bridge_posting_province')
+      - ref('dim_role')
+      - ref('dim_skill')
+      - ref('dim_province')
+      - ref('dim_year')
+      - ref('mart_trend')
+      - ref('mart_role_skill')
+      - ref('mart_salary')
+    owner:
+      name: vnjobs

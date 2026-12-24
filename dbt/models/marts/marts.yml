@@ -1,0 +1,652 @@
+version: 2
+models:
+  - name: fact_postings
+    description: One row per deduplicated posting. Count postings here. No title, company name or posting
+      text. Money is million VND per month, nominal unless the name says real.
+    config:
+      contract:
+        enforced: true
+    columns:
+      - name: id
+        description: Posting id, as in stg_postings.
+        data_type: bigint
+        data_tests:
+          - unique
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_postings')
+                field: id
+      - name: year
+        description: Year of the posting as given by the dataset.
+        data_type: bigint
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_year')
+                field: year
+      - name: source_group
+        description: Inferred source of the posting (A, B or C).
+        data_type: varchar
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - A
+                  - B
+                  - C
+      - name: role
+        description: Data/AI role read from the title, or Khác.
+        data_type: varchar
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_role')
+                field: role
+      - name: is_data_ai
+        description: The role is not Khác.
+        data_type: boolean
+        data_tests:
+          - not_null
+      - name: industry_group
+        description: Broad group of the first industry listed, by keyword rules of this project.
+        data_type: varchar
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - Công nghệ thông tin
+                  - Giáo dục và biên phiên dịch
+                  - Tài chính, kế toán và ngân hàng
+                  - Xây dựng và bất động sản
+                  - Marketing, truyền thông và thiết kế
+                  - Kho vận và thu mua
+                  - Khách sạn, nhà hàng và du lịch
+                  - Y tế, dược, thực phẩm và nông nghiệp
+                  - Kinh doanh và chăm sóc khách hàng
+                  - Hành chính, nhân sự và pháp lý
+                  - Sản xuất và kỹ thuật
+                  - Khác hoặc chưa xác định
+      - name: is_it_industry
+        description: Any listed industry names information technology.
+        data_type: boolean
+        data_tests:
+          - not_null
+      - name: job_level
+        description: Job level mapped from the source's wording; sources use different lists.
+        data_type: varchar
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - Thực tập hoặc mới đi làm
+                  - Nhân viên
+                  - Cộng tác viên
+                  - Chuyên gia
+                  - Trưởng nhóm hoặc giám sát
+                  - Quản lý hoặc trưởng phòng
+                  - Giám đốc trở lên
+                  - Không rõ
+      - name: experience_status
+        description: Whether the experience field could be read.
+        data_type: varchar
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - ok
+                  - not_required
+                  - not_specified
+                  - unparsed
+      - name: experience_min
+        description: Lowest required years; NULL if not stated.
+        data_type: double
+      - name: experience_max
+        description: Highest required years; NULL if open-ended or not stated.
+        data_type: double
+      - name: experience_band
+        description: Band of the lowest required years.
+        data_type: varchar
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - Không rõ
+                  - Không yêu cầu hoặc dưới 1 năm
+                  - 1 năm
+                  - 2 năm
+                  - 3-4 năm
+                  - 5 năm trở lên
+      - name: salary_status
+        description: Outcome of reading the salary text.
+        data_type: varchar
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - ok
+                  - not_disclosed
+                  - negotiable
+                  - implausible
+                  - unparsed
+      - name: salary_min
+        description: Lower end in whole units of salary_currency.
+        data_type: bigint
+      - name: salary_max
+        description: Upper end in whole units of salary_currency.
+        data_type: bigint
+      - name: salary_currency
+        description: VND or USD.
+        data_type: varchar
+        data_tests:
+          - accepted_values:
+              arguments:
+                values:
+                  - VND
+                  - USD
+      - name: salary_period
+        description: Pay period of salary_min and salary_max.
+        data_type: varchar
+        data_tests:
+          - accepted_values:
+              arguments:
+                values:
+                  - month
+                  - week
+                  - day
+                  - hour
+      - name: is_one_sided
+        description: Only one end of the salary is stated.
+        data_type: boolean
+        data_tests:
+          - not_null
+      - name: monthly_salary_million_vnd
+        description: sqrt(min x max) in million VND per month, dollars converted at one fixed rate.
+          NULL unless has_comparable_salary.
+        data_type: double
+      - name: has_comparable_salary
+        description: 'Use this to select salaries for statistics: status ok, monthly, both ends.'
+        data_type: boolean
+        data_tests:
+          - not_null
+      - name: real_monthly_salary_million_vnd
+        description: Monthly salary in 2022 prices. NULL for 2026, which has no price index.
+        data_type: double
+      - name: is_tech
+        description: IT industry or Data/AI role; only these have skills.
+        data_type: boolean
+        data_tests:
+          - not_null
+      - name: is_entry_level
+        description: Open to people without experience (any reason below).
+        data_type: boolean
+        data_tests:
+          - not_null
+      - name: entry_from_experience
+        description: The experience field asks for none or under one year.
+        data_type: boolean
+        data_tests:
+          - not_null
+      - name: entry_from_title
+        description: The title asks for an intern or fresher.
+        data_type: boolean
+        data_tests:
+          - not_null
+      - name: entry_from_job_type
+        description: The job type is internship.
+        data_type: boolean
+        data_tests:
+          - not_null
+      - name: entry_from_text
+        description: The text invites newcomers. Read only when exactly one year is asked, else NULL.
+        data_type: boolean
+      - name: in_trend_scope
+        description: Group A, 2022-2025. The only scope for comparing years.
+        data_type: boolean
+        data_tests:
+          - not_null
+      - name: in_current_scope
+        description: All groups, 2025-2026. Describes the present.
+        data_type: boolean
+        data_tests:
+          - not_null
+      - name: repost_count
+        description: Raw postings represented by this row, itself included.
+        data_type: bigint
+        data_tests:
+          - not_null
+      - name: has_requirements
+        description: Has requirements text; condition of the skill share denominator.
+        data_type: boolean
+        data_tests:
+          - not_null
+      - name: company_key
+        description: Hash of the company name for resampling by company; NULL if missing. Local use,
+          not for publication.
+        data_type: varchar
+  - name: bridge_posting_skill
+    description: One row per posting and hard skill (technology postings only). Joining it repeats postings.
+    config:
+      contract:
+        enforced: true
+    columns:
+      - name: id
+        description: Posting id.
+        data_type: bigint
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('fact_postings')
+                field: id
+      - name: skill
+        description: Canonical skill name.
+        data_type: varchar
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_skill')
+                field: skill
+      - name: in_description
+        description: Found in the description.
+        data_type: boolean
+        data_tests:
+          - not_null
+      - name: in_requirements
+        description: Found in the requirements.
+        data_type: boolean
+        data_tests:
+          - not_null
+  - name: bridge_posting_province
+    description: One row per posting and province. Sum weight, not rows, to count postings by place.
+    config:
+      contract:
+        enforced: true
+    columns:
+      - name: id
+        description: Posting id.
+        data_type: bigint
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('fact_postings')
+                field: id
+      - name: province
+        description: Province after the 2025 merger, or unknown.
+        data_type: varchar
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_province')
+                field: province
+      - name: weight
+        description: 1/n for a posting in n provinces; sums to 1 per posting.
+        data_type: double
+        data_tests:
+          - not_null
+      - name: old_provinces
+        description: Pre-merger provinces read from the address.
+        data_type: varchar[]
+        data_tests:
+          - not_null
+  - name: dim_role
+    description: One row per role.
+    config:
+      contract:
+        enforced: true
+    columns:
+      - name: role
+        description: Role name.
+        data_type: varchar
+        data_tests:
+          - unique
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - Data Analyst
+                  - BI
+                  - Data Engineer
+                  - Data Scientist
+                  - AI/ML Engineer
+                  - Database Administrator
+                  - Khác
+      - name: role_order
+        description: Display order.
+        data_type: integer
+        data_tests:
+          - unique
+          - not_null
+      - name: is_data_ai
+        description: A Data/AI role.
+        data_type: boolean
+        data_tests:
+          - not_null
+  - name: dim_skill
+    description: One row per skill of the taxonomy, whether found or not.
+    config:
+      contract:
+        enforced: true
+    columns:
+      - name: skill
+        description: Canonical skill name.
+        data_type: varchar
+        data_tests:
+          - unique
+          - not_null
+      - name: skill_group
+        description: Group of the skill.
+        data_type: varchar
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - language
+                  - bi
+                  - spreadsheet
+                  - database
+                  - cloud
+                  - pipeline
+                  - big_data
+                  - ml
+                  - llm
+                  - dev_tools
+      - name: is_generic
+        description: Too broad to be a learning recommendation on its own.
+        data_type: boolean
+        data_tests:
+          - not_null
+  - name: dim_province
+    description: The 34 provinces after the 2025 merger, plus unknown.
+    config:
+      contract:
+        enforced: true
+    columns:
+      - name: province
+        description: Province name.
+        data_type: varchar
+        data_tests:
+          - unique
+          - not_null
+      - name: region
+        description: Region of the province (a project choice), or unknown.
+        data_type: varchar
+        data_tests:
+          - not_null
+      - name: old_provinces
+        description: Pre-merger provinces it is made of.
+        data_type: varchar[]
+        data_tests:
+          - not_null
+  - name: dim_year
+    description: One row per posting year.
+    config:
+      contract:
+        enforced: true
+    columns:
+      - name: year
+        description: Posting year.
+        data_type: bigint
+        data_tests:
+          - unique
+          - not_null
+      - name: inflation_rate_pct
+        description: Consumer price inflation of the year (World Bank).
+        data_type: double
+      - name: price_index
+        description: Consumer prices with 2022 = 100. NULL where inflation is not yet known.
+        data_type: double
+  - name: mart_trend
+    description: Posting counts by year, source group and role. Includes every year and group to contrast
+      pooled and within-group figures; compare years only where in_trend_scope. One row per year, source_group
+      and role.
+    columns:
+      - name: year
+        description: Posting year.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_year')
+                field: year
+      - name: source_group
+        description: A, B, C, or all for the three pooled.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - A
+                  - B
+                  - C
+                  - all
+      - name: role
+        description: A role, or the totals Data/AI and Tất cả.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - Data Analyst
+                  - BI
+                  - Data Engineer
+                  - Data Scientist
+                  - AI/ML Engineer
+                  - Database Administrator
+                  - Khác
+                  - Data/AI
+                  - Tất cả
+      - name: role_level
+        description: Add up rows of one level only.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - role
+                  - data_ai_total
+                  - all_postings
+      - name: in_trend_scope
+        description: Group A, 2022-2025.
+        data_tests:
+          - not_null
+      - name: n
+        description: Postings of this role in this year and group.
+        data_tests:
+          - not_null
+      - name: n_total
+        description: All postings of this year and group.
+        data_tests:
+          - not_null
+      - name: group_share_of_year
+        description: n_total over all postings of the year, 0-1.
+        data_tests:
+          - not_null
+      - name: per_10k
+        description: n per 10,000 postings of the year and group.
+        data_tests:
+          - not_null
+      - name: n_entry_by_experience_field
+        description: Entry level going by the experience field alone.
+        data_tests:
+          - not_null
+      - name: n_entry_level
+        description: Entry level after also reading title, job type and text.
+        data_tests:
+          - not_null
+      - name: entry_share_by_experience_field
+        description: n_entry_by_experience_field over n, 0-1; NULL when n is 0.
+      - name: entry_share
+        description: n_entry_level over n, 0-1; NULL when n is 0.
+  - name: mart_role_skill
+    description: 'Skill share by Data/AI role. Scopes are separate populations: trend (group A, 2022-2025
+      pooled) and current (all groups, 2025-2026). A missing row means no posting mentions the skill.
+      One row per scope, audience, role and skill.'
+    columns:
+      - name: scope
+        description: trend or current.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - trend
+                  - current
+      - name: audience
+        description: all postings, or entry_level ones only.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - all
+                  - entry_level
+      - name: role
+        description: A Data/AI role, or Data/AI for all of them.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - Data Analyst
+                  - BI
+                  - Data Engineer
+                  - Data Scientist
+                  - AI/ML Engineer
+                  - Database Administrator
+                  - Data/AI
+      - name: skill
+        description: Canonical skill name.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_skill')
+                field: skill
+      - name: n
+        description: Postings with requirements text that mention the skill.
+        data_tests:
+          - not_null
+      - name: n_postings
+        description: Postings of the role with requirements text.
+        data_tests:
+          - not_null
+      - name: share
+        description: n over n_postings, 0-1.
+        data_tests:
+          - not_null
+      - name: is_reportable
+        description: n_postings reaches the reporting minimum.
+        data_tests:
+          - not_null
+  - name: mart_salary
+    description: 'Monthly salary quartiles (million VND, interpolated) of postings with a comparable
+      salary. Scope trend: all jobs, group A, 2022-2025, per year. Scope current: Data/AI jobs, all
+      groups, 2025-2026 pooled. A NULL dimension means not split by it.'
+    columns:
+      - name: scope
+        description: trend or current.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - trend
+                  - current
+      - name: breakdown
+        description: Which dimensions split the row; add up within one only.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - year
+                  - year_experience
+                  - year_industry
+                  - year_experience_industry
+                  - all
+                  - role
+                  - experience
+                  - role_experience
+      - name: year
+        description: Posting year (trend scope only).
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_year')
+                field: year
+      - name: role
+        description: Data/AI role (current scope only).
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_role')
+                field: role
+      - name: experience_band
+        description: Band of required years.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values:
+                  - Không rõ
+                  - Không yêu cầu hoặc dưới 1 năm
+                  - 1 năm
+                  - 2 năm
+                  - 3-4 năm
+                  - 5 năm trở lên
+      - name: industry_group
+        description: Industry group (trend scope only).
+        data_tests:
+          - accepted_values:
+              arguments:
+                values:
+                  - Công nghệ thông tin
+                  - Giáo dục và biên phiên dịch
+                  - Tài chính, kế toán và ngân hàng
+                  - Xây dựng và bất động sản
+                  - Marketing, truyền thông và thiết kế
+                  - Kho vận và thu mua
+                  - Khách sạn, nhà hàng và du lịch
+                  - Y tế, dược, thực phẩm và nông nghiệp
+                  - Kinh doanh và chăm sóc khách hàng
+                  - Hành chính, nhân sự và pháp lý
+                  - Sản xuất và kỹ thuật
+                  - Khác hoặc chưa xác định
+      - name: n
+        description: Postings behind the quartiles.
+        data_tests:
+          - not_null
+      - name: p25
+        description: 25th percentile, nominal.
+        data_tests:
+          - not_null
+      - name: median
+        description: Median, nominal.
+        data_tests:
+          - not_null
+      - name: p75
+        description: 75th percentile, nominal.
+        data_tests:
+          - not_null
+      - name: real_p25
+        description: 25th percentile in 2022 prices; NULL in current scope.
+      - name: real_median
+        description: Median in 2022 prices; NULL in current scope.
+      - name: real_p75
+        description: 75th percentile in 2022 prices; NULL in current scope.
+      - name: is_reportable
+        description: n reaches the reporting minimum.
+        data_tests:
+          - not_null

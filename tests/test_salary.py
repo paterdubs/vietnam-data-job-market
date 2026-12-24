@@ -9,6 +9,7 @@ from pathlib import Path
 
 import pytest
 
+from vnjobs import config
 from vnjobs.normalize.salary import (
     MAX_PLAUSIBLE_MONTHLY_VND,
     MIN_PLAUSIBLE_MONTHLY_VND,
@@ -315,7 +316,7 @@ def test_matches_fixture_answers(text, posting):
         "is_one_sided": result.is_one_sided,
         "status": result.status,
     } == posting["salary"]
-    monthly = monthly_million_vnd(result)
+    monthly = monthly_million_vnd(result, usd_to_vnd=config.USD_TO_VND)
     if posting["monthly_million_vnd"] is None:
         assert monthly is None
     else:

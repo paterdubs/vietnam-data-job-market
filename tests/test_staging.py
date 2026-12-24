@@ -15,7 +15,7 @@ import pytest
 import yaml
 from fixtures.build import FIXTURE_DIR, POSTINGS_SCHEMA, write_fixtures
 
-from vnjobs import config
+from vnjobs import build, config
 
 EXPECTED = json.loads((FIXTURE_DIR / "expected.json").read_text(encoding="utf-8"))
 KEPT = {p["id"]: p for p in EXPECTED["postings"] if p["kept"]}
@@ -79,6 +79,8 @@ def run_dbt(
     arguments = [sys.executable, "-m", "dbt.cli.main", "--no-use-colors", command]
     arguments += ["--project-dir", str(config.DBT_DIR), "--profiles-dir", str(config.DBT_DIR)]
     arguments += ["--target-path", str(work / "target"), "--log-path", str(work / "logs")]
+    if command == "build":
+        arguments += ["--exclude", *build.MARTS_SELECTION]
     if variables is not None:
         arguments += ["--vars", json.dumps(variables)]
     # Run outside the project so that nothing depends on the current directory.

@@ -1316,6 +1316,7 @@ source = { editable = "." }
 dependencies = [
     { name = "duckdb" },
     { name = "joblib" },
+    { name = "numpy" },
     { name = "pandas" },
     { name = "plotly" },
     { name = "pyarrow" },
@@ -1338,6 +1339,7 @@ dev = [
 requires-dist = [
     { name = "duckdb" },
     { name = "joblib" },
+    { name = "numpy", specifier = ">=2.5.5" },
     { name = "pandas" },
     { name = "plotly" },
     { name = "pyarrow" },

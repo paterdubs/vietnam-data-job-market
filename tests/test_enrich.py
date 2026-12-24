@@ -376,7 +376,9 @@ sources:
 
 def test_marts_run_after_enrichment_once_they_exist(built, tmp_path, monkeypatch, capsys):
     project = tmp_path / "dbt"
-    shutil.copytree(config.DBT_DIR, project, ignore=shutil.ignore_patterns("target", "logs"))
+    # The real marts and what refers to them are left out; the probe below stands in for them.
+    ignored = shutil.ignore_patterns("target", "logs", "marts", "exposures.yml")
+    shutil.copytree(config.DBT_DIR, project, ignore=ignored)
     (project / "models" / "marts").mkdir(exist_ok=True)
     (project / "models" / "marts" / "probe_sources.yml").write_text(SOURCES, encoding="utf-8")
     (project / "models" / "marts" / "probe_mart.sql").write_text(

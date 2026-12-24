@@ -8,6 +8,7 @@ license-files = ["LICENSE"]
 dependencies = [
     "duckdb",
     "joblib",
+    "numpy>=2.5.5",
     "pandas",
     "plotly",
     "pyarrow",
