@@ -1,0 +1,774 @@
+{
+  "usd_to_vnd": 26388,
+  "scikit_learn": "1.10.0",
+  "money_unit": "triệu VND/tháng, danh nghĩa, trừ cột ghi lương thực",
+  "periods": {
+    "trend": "2022-2025, nhóm nguồn A",
+    "current": "2025-2026, mọi nhóm nguồn"
+  },
+  "samples": {
+    "trend_postings": 484159,
+    "current_data_ai_postings": 1013,
+    "current_data_ai_with_comparable_salary": 503,
+    "salary_premium_postings": 420,
+    "salary_model_postings": 8452
+  },
+  "salary_model_shown_on_web": true,
+  "files": [
+    {
+      "file": "market_salary_year.csv",
+      "pages": "1",
+      "rows": 12,
+      "one_row_is": "một cách đo lương × một năm",
+      "source": "reports/results/b_b1_salary_year.csv",
+      "period": "2022-2025, nhóm nguồn A",
+      "columns": {
+        "measure": "cách đo",
+        "year": "năm",
+        "n": "cỡ mẫu (mẫu số) của dòng",
+        "nominal": "lương danh nghĩa, triệu VND/tháng",
+        "nominal_low": "cận dưới khoảng 95% (danh nghĩa)",
+        "nominal_high": "cận trên khoảng 95% (danh nghĩa)",
+        "real": "lương thực theo giá 2022, triệu VND/tháng",
+        "real_low": "cận dưới khoảng 95% (lương thực)",
+        "real_high": "cận trên khoảng 95% (lương thực)"
+      }
+    },
+    {
+      "file": "market_salary_change.csv",
+      "pages": "1",
+      "rows": 3,
+      "one_row_is": "một cách đo lương, thay đổi 2025 so với 2022",
+      "source": "reports/results/b_b1_changes.csv",
+      "period": "2022-2025, nhóm nguồn A",
+      "columns": {
+        "measure": "cách đo",
+        "value_2022": "giá trị năm 2022",
+        "value_2025": "giá trị năm 2025",
+        "n_2022": "cỡ mẫu 2022",
+        "n_2025": "cỡ mẫu 2025",
+        "nominal_change_pct": "thay đổi danh nghĩa, %",
+        "nominal_low": "cận dưới khoảng 95% (danh nghĩa)",
+        "nominal_high": "cận trên khoảng 95% (danh nghĩa)",
+        "real_change_pct": "thay đổi lương thực, %",
+        "real_low": "cận dưới khoảng 95% (lương thực)",
+        "real_high": "cận trên khoảng 95% (lương thực)",
+        "real_reading": "kết luận về lương thực"
+      }
+    },
+    {
+      "file": "market_price_index.csv",
+      "pages": "1",
+      "rows": 4,
+      "one_row_is": "một năm",
+      "source": "reports/results/b_b1_price_index.csv",
+      "period": "2022-2025",
+      "columns": {
+        "year": "năm",
+        "inflation_rate_pct": "lạm phát cả năm, % (World Bank)",
+        "price_index": "chỉ số giá, 2022 = 100"
+      }
+    },
+    {
+      "file": "market_salary_experience.csv",
+      "pages": "1",
+      "rows": 16,
+      "one_row_is": "một nhóm kinh nghiệm × một năm",
+      "source": "reports/results/b_b2_salary_groups.csv",
+      "period": "2022-2025, nhóm nguồn A",
+      "columns": {
+        "group": "nhóm của dòng (vị trí; với bảng kinh nghiệm là nhóm số năm)",
+        "year": "năm",
+        "n": "cỡ mẫu (mẫu số) của dòng",
+        "p25": "phân vị 25, triệu VND/tháng",
+        "median": "trung vị lương, triệu VND/tháng",
+        "p75": "phân vị 75, triệu VND/tháng",
+        "ci_low": "cận dưới khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ci_high": "cận trên khoảng tin cậy 95% (lấy mẫu lại theo công ty)"
+      }
+    },
+    {
+      "file": "market_entry_share.csv",
+      "pages": "1",
+      "rows": 15,
+      "one_row_is": "một cách xác định người mới × một thời kỳ",
+      "source": "reports/results/b_b3_entry_year.csv",
+      "period": "2022-2025, nhóm nguồn A",
+      "columns": {
+        "measure": "cách đo",
+        "period": "năm hoặc khoảng năm",
+        "count": "số tin thỏa điều kiện (tin nhiều tỉnh tính theo trọng số)",
+        "n": "cỡ mẫu (mẫu số) của dòng",
+        "share": "tỷ lệ (0-1)",
+        "ci_low": "cận dưới khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ci_high": "cận trên khoảng tin cậy 95% (lấy mẫu lại theo công ty)"
+      }
+    },
+    {
+      "file": "market_entry_change.csv",
+      "pages": "1",
+      "rows": 12,
+      "one_row_is": "một kịch bản đếm × một cách xác định người mới",
+      "source": "reports/results/b_b3_entry_changes.csv",
+      "period": "2022-2025, nhóm nguồn A",
+      "columns": {
+        "scenario": "kịch bản đếm hoặc bỏ nhóm nguồn",
+        "measure": "cách đo",
+        "value_2022": "giá trị năm 2022",
+        "value_2025": "giá trị năm 2025",
+        "difference": "chênh lệch (đơn vị như cột được so; với tỷ lệ là 0-1)",
+        "ci_low": "cận dưới khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ci_high": "cận trên khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "n_2022": "cỡ mẫu 2022",
+        "n_2025": "cỡ mẫu 2025",
+        "verdict": "kết luận"
+      }
+    },
+    {
+      "file": "market_entry_by_source.csv",
+      "pages": "1",
+      "rows": 5,
+      "one_row_is": "một nhóm nguồn (gồm tỷ lệ tin ghi '1 năm' nhưng nhận người mới)",
+      "source": "reports/results/b_b3_entry_by_source.csv",
+      "period": "2022-2025; dòng cuối gồm mọi năm",
+      "columns": {
+        "source_group": "nhóm nguồn suy đoán A, B, C (all: gộp; AB: A và B)",
+        "n": "cỡ mẫu (mẫu số) của dòng",
+        "experience_field_share": "tỷ lệ người mới theo riêng ô kinh nghiệm (0-1)",
+        "full_share": "tỷ lệ người mới sau khi đọc cả tiêu đề và nội dung (0-1)",
+        "n_one_year": "số tin ghi '1 năm'",
+        "one_year_open": "số tin ghi '1 năm' nhưng nhận người mới",
+        "one_year_open_share": "tỷ lệ tin ghi '1 năm' nhưng nhận người mới (0-1)"
+      }
+    },
+    {
+      "file": "market_entry_salary.csv",
+      "pages": "1",
+      "rows": 4,
+      "one_row_is": "một năm: lương tin cho người mới so với tin khác, mọi ngành",
+      "source": "reports/results/b_b3_entry_salary.csv",
+      "period": "2022-2025, nhóm nguồn A",
+      "columns": {
+        "year": "năm",
+        "n_entry": "số tin cho người mới",
+        "median_entry": "trung vị lương tin cho người mới, triệu VND/tháng",
+        "n_other": "số tin khác",
+        "median_other": "trung vị lương tin khác, triệu VND/tháng",
+        "difference": "chênh lệch (đơn vị như cột được so; với tỷ lệ là 0-1)",
+        "ci_low": "cận dưới khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ci_high": "cận trên khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "verdict": "kết luận",
+        "trimmed_mean_difference": "chênh theo trung bình cắt, triệu VND/tháng",
+        "trimmed_low": "cận dưới khoảng 95% của chênh trung bình cắt",
+        "trimmed_high": "cận trên khoảng 95% của chênh trung bình cắt"
+      }
+    },
+    {
+      "file": "market_province_share.csv",
+      "pages": "1",
+      "rows": 355,
+      "one_row_is": "một mẫu số × một thời kỳ × một tỉnh",
+      "source": "reports/results/b_b4_province_shares.csv",
+      "period": "2022-2025, nhóm nguồn A",
+      "columns": {
+        "denominator": "all_postings: mọi tin; known_place: chỉ tin đọc được tỉnh",
+        "period": "năm hoặc khoảng năm",
+        "province": "tỉnh sau sáp nhập (34 tỉnh); unknown: không rõ",
+        "count": "số tin thỏa điều kiện (tin nhiều tỉnh tính theo trọng số)",
+        "n": "cỡ mẫu (mẫu số) của dòng",
+        "share": "tỷ lệ (0-1)",
+        "ci_low": "cận dưới khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ci_high": "cận trên khoảng tin cậy 95% (lấy mẫu lại theo công ty)"
+      }
+    },
+    {
+      "file": "market_province_change.csv",
+      "pages": "1",
+      "rows": 21,
+      "one_row_is": "một kịch bản đếm × một mẫu số × một tỉnh",
+      "source": "reports/results/b_b4_province_changes.csv",
+      "period": "2022-2025, nhóm nguồn A",
+      "columns": {
+        "scenario": "kịch bản đếm hoặc bỏ nhóm nguồn",
+        "denominator": "all_postings: mọi tin; known_place: chỉ tin đọc được tỉnh",
+        "province": "tỉnh sau sáp nhập (34 tỉnh); unknown: không rõ",
+        "value_2022": "giá trị năm 2022",
+        "value_2025": "giá trị năm 2025",
+        "difference": "chênh lệch (đơn vị như cột được so; với tỷ lệ là 0-1)",
+        "ci_low": "cận dưới khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ci_high": "cận trên khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "n_2022": "cỡ mẫu 2022",
+        "n_2025": "cỡ mẫu 2025",
+        "verdict": "kết luận"
+      }
+    },
+    {
+      "file": "market_province_salary.csv",
+      "pages": "1",
+      "rows": 33,
+      "one_row_is": "một thời kỳ × một tỉnh",
+      "source": "reports/results/b_b4_province_salary.csv",
+      "period": "2022-2025, nhóm nguồn A",
+      "columns": {
+        "period": "năm hoặc khoảng năm",
+        "province": "tỉnh sau sáp nhập (34 tỉnh); unknown: không rõ",
+        "n": "cỡ mẫu (mẫu số) của dòng",
+        "p25": "phân vị 25, triệu VND/tháng",
+        "median": "trung vị lương, triệu VND/tháng",
+        "p75": "phân vị 75, triệu VND/tháng",
+        "ci_low": "cận dưới khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ci_high": "cận trên khoảng tin cậy 95% (lấy mẫu lại theo công ty)"
+      }
+    },
+    {
+      "file": "roles_structure.csv",
+      "pages": "2",
+      "rows": 70,
+      "one_row_is": "một nhóm vị trí × một chiều × một giá trị",
+      "source": "reports/results/c_structure_shares.csv",
+      "period": "2025-2026, mọi nhóm nguồn",
+      "columns": {
+        "group": "nhóm của dòng (vị trí; với bảng kinh nghiệm là nhóm số năm)",
+        "dimension": "chiều được chia",
+        "item": "giá trị được xếp hạng hoặc đếm",
+        "count": "số tin thỏa điều kiện (tin nhiều tỉnh tính theo trọng số)",
+        "n": "cỡ mẫu (mẫu số) của dòng",
+        "share": "tỷ lệ (0-1)",
+        "wilson_low": "cận dưới khoảng Wilson 95%",
+        "wilson_high": "cận trên khoảng Wilson 95%",
+        "company_low": "cận dưới khoảng 95% lấy mẫu lại theo công ty",
+        "company_high": "cận trên khoảng 95% lấy mẫu lại theo công ty"
+      }
+    },
+    {
+      "file": "roles_totals.csv",
+      "pages": "2, 3",
+      "rows": 1,
+      "one_row_is": "tổng số tin Data/AI (một dòng)",
+      "source": "reports/results/c_structure_scenarios.csv",
+      "period": "2025-2026, mọi nhóm nguồn",
+      "columns": {
+        "n": "cỡ mẫu (mẫu số) của dòng",
+        "n_companies": "số công ty",
+        "n_with_requirements": "số tin có nội dung yêu cầu",
+        "n_with_salary": "số tin có lương so được",
+        "n_entry_level": "số tin nhận người mới",
+        "largest_company_share": "phần tin của công ty đăng nhiều nhất (0-1)",
+        "top10_company_share": "phần tin của 10 công ty đăng nhiều nhất (0-1)"
+      }
+    },
+    {
+      "file": "roles_salary.csv",
+      "pages": "2, 5",
+      "rows": 22,
+      "one_row_is": "một ô lương theo cách chia ghi ở cột breakdown",
+      "source": "reports/results/c_salary_cells.csv",
+      "period": "2025-2026, mọi nhóm nguồn",
+      "columns": {
+        "breakdown": "cách chia nhóm của dòng",
+        "role": "vị trí Data/AI (trống nếu dòng không chia theo vị trí)",
+        "experience_band": "nhóm số năm kinh nghiệm yêu cầu",
+        "source_group": "nhóm nguồn suy đoán A, B, C (all: gộp; AB: A và B)",
+        "n": "cỡ mẫu (mẫu số) của dòng",
+        "n_companies": "số công ty",
+        "p25": "phân vị 25, triệu VND/tháng",
+        "median": "trung vị lương, triệu VND/tháng",
+        "p75": "phân vị 75, triệu VND/tháng",
+        "ci_low": "cận dưới khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ci_high": "cận trên khoảng tin cậy 95% (lấy mẫu lại theo công ty)"
+      }
+    },
+    {
+      "file": "roles_salary_contrast.csv",
+      "pages": "2",
+      "rows": 4,
+      "one_row_is": "một cặp so sánh lương",
+      "source": "reports/results/c_salary_contrast.csv",
+      "period": "2025-2026, mọi nhóm nguồn",
+      "columns": {
+        "breakdown": "cách chia nhóm của dòng",
+        "item_a": "nhóm thứ nhất",
+        "item_b": "nhóm thứ hai",
+        "median_a": "trung vị lương nhóm thứ nhất, triệu VND/tháng",
+        "n_a": "cỡ mẫu của nhóm a (hoặc số tin có kỹ năng a)",
+        "median_b": "trung vị lương nhóm thứ hai, triệu VND/tháng",
+        "n_b": "cỡ mẫu của nhóm b (hoặc số tin có kỹ năng b)",
+        "difference": "chênh lệch (đơn vị như cột được so; với tỷ lệ là 0-1)",
+        "ci_low": "cận dưới khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ci_high": "cận trên khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "verdict": "kết luận"
+      }
+    },
+    {
+      "file": "roles_salary_disclosure.csv",
+      "pages": "2",
+      "rows": 13,
+      "one_row_is": "tỷ lệ tin có lương so được, theo cách chia ghi ở cột breakdown",
+      "source": "reports/results/c_salary_disclosure.csv",
+      "period": "2025-2026, mọi nhóm nguồn",
+      "columns": {
+        "breakdown": "cách chia nhóm của dòng",
+        "role": "vị trí Data/AI (trống nếu dòng không chia theo vị trí)",
+        "source_group": "nhóm nguồn suy đoán A, B, C (all: gộp; AB: A và B)",
+        "count": "số tin thỏa điều kiện (tin nhiều tỉnh tính theo trọng số)",
+        "n": "cỡ mẫu (mẫu số) của dòng",
+        "share": "tỷ lệ (0-1)",
+        "wilson_low": "cận dưới khoảng Wilson 95%",
+        "wilson_high": "cận trên khoảng Wilson 95%",
+        "company_low": "cận dưới khoảng 95% lấy mẫu lại theo công ty",
+        "company_high": "cận trên khoảng 95% lấy mẫu lại theo công ty",
+        "readable_count": "số tin đọc được lương",
+        "readable_share": "tỷ lệ tin đọc được lương (0-1)"
+      }
+    },
+    {
+      "file": "roles_entry.csv",
+      "pages": "2",
+      "rows": 5,
+      "one_row_is": "một nhóm vị trí",
+      "source": "reports/results/c_entry_by_role.csv",
+      "period": "2025-2026, mọi nhóm nguồn",
+      "columns": {
+        "group": "nhóm của dòng (vị trí; với bảng kinh nghiệm là nhóm số năm)",
+        "count": "số tin thỏa điều kiện (tin nhiều tỉnh tính theo trọng số)",
+        "n": "cỡ mẫu (mẫu số) của dòng",
+        "share": "tỷ lệ (0-1)",
+        "wilson_low": "cận dưới khoảng Wilson 95%",
+        "wilson_high": "cận trên khoảng Wilson 95%",
+        "company_low": "cận dưới khoảng 95% lấy mẫu lại theo công ty",
+        "company_high": "cận trên khoảng 95% lấy mẫu lại theo công ty",
+        "role_share_of_entry": "phần của vị trí trong tin Data/AI cho người mới (0-1)",
+        "role_share_of_all": "phần của vị trí trong mọi tin Data/AI (0-1)"
+      }
+    },
+    {
+      "file": "skills_by_role.csv",
+      "pages": "3, 2",
+      "rows": 325,
+      "one_row_is": "một nhóm vị trí × một kỹ năng",
+      "source": "reports/results/c_skills_by_role.csv",
+      "period": "2025-2026, mọi nhóm nguồn",
+      "columns": {
+        "group": "nhóm của dòng (vị trí; với bảng kinh nghiệm là nhóm số năm)",
+        "skill": "tên chuẩn của kỹ năng",
+        "skill_group": "nhóm kỹ năng",
+        "is_generic": "kỹ năng quá rộng, không dùng để gợi ý học",
+        "rank": "thứ hạng",
+        "count": "số tin thỏa điều kiện (tin nhiều tỉnh tính theo trọng số)",
+        "n": "cỡ mẫu (mẫu số) của dòng",
+        "share": "tỷ lệ (0-1)",
+        "wilson_low": "cận dưới khoảng Wilson 95%",
+        "wilson_high": "cận trên khoảng Wilson 95%",
+        "company_low": "cận dưới khoảng 95% lấy mẫu lại theo công ty",
+        "company_high": "cận trên khoảng 95% lấy mẫu lại theo công ty",
+        "wider_interval": "khoảng rộng hơn trong hai cách tính"
+      }
+    },
+    {
+      "file": "skills_contrast.csv",
+      "pages": "3, 2",
+      "rows": 195,
+      "one_row_is": "một cặp vị trí × một kỹ năng",
+      "source": "reports/results/c_skills_contrast.csv",
+      "period": "2025-2026, mọi nhóm nguồn",
+      "columns": {
+        "role_a": "vị trí thứ nhất",
+        "role_b": "vị trí thứ hai",
+        "skill": "tên chuẩn của kỹ năng",
+        "is_generic": "kỹ năng quá rộng, không dùng để gợi ý học",
+        "share_a": "tỷ lệ tin có kỹ năng ở vị trí a (0-1)",
+        "n_a": "cỡ mẫu của nhóm a (hoặc số tin có kỹ năng a)",
+        "share_b": "tỷ lệ tin có kỹ năng ở vị trí b (0-1)",
+        "n_b": "cỡ mẫu của nhóm b (hoặc số tin có kỹ năng b)",
+        "difference": "chênh lệch (đơn vị như cột được so; với tỷ lệ là 0-1)",
+        "ci_low": "cận dưới khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ci_high": "cận trên khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "mentions": "số tin của hai nhóm nhắc kỹ năng",
+        "verdict": "kết luận"
+      }
+    },
+    {
+      "file": "skills_pairs.csv",
+      "pages": "3",
+      "rows": 381,
+      "one_row_is": "một cặp kỹ năng, mọi vị trí",
+      "source": "reports/results/c_pairs_all.csv",
+      "period": "2025-2026, mọi nhóm nguồn",
+      "columns": {
+        "skill_a": "kỹ năng thứ nhất",
+        "skill_b": "kỹ năng thứ hai",
+        "shared": "số tin nhắc cả hai kỹ năng",
+        "n_a": "cỡ mẫu của nhóm a (hoặc số tin có kỹ năng a)",
+        "n_b": "cỡ mẫu của nhóm b (hoặc số tin có kỹ năng b)",
+        "n": "cỡ mẫu (mẫu số) của dòng",
+        "lift": "số lần đi cùng so với ngẫu nhiên (1 là ngẫu nhiên)",
+        "ci_low": "cận dưới khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ci_high": "cận trên khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "role_lift": "lift khi đã tính đến vị trí",
+        "role_ci_low": "cận dưới khoảng 95% của role_lift",
+        "role_ci_high": "cận trên khoảng 95% của role_lift",
+        "verdict": "kết luận"
+      }
+    },
+    {
+      "file": "skills_pairs_by_role.csv",
+      "pages": "3",
+      "rows": 276,
+      "one_row_is": "một vị trí × một cặp kỹ năng",
+      "source": "reports/results/c_pairs_by_role.csv",
+      "period": "2025-2026, mọi nhóm nguồn",
+      "columns": {
+        "role": "vị trí Data/AI (trống nếu dòng không chia theo vị trí)",
+        "skill_a": "kỹ năng thứ nhất",
+        "skill_b": "kỹ năng thứ hai",
+        "shared": "số tin nhắc cả hai kỹ năng",
+        "n_a": "cỡ mẫu của nhóm a (hoặc số tin có kỹ năng a)",
+        "n_b": "cỡ mẫu của nhóm b (hoặc số tin có kỹ năng b)",
+        "n": "cỡ mẫu (mẫu số) của dòng",
+        "lift": "số lần đi cùng so với ngẫu nhiên (1 là ngẫu nhiên)",
+        "ci_low": "cận dưới khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ci_high": "cận trên khoảng tin cậy 95% (lấy mẫu lại theo công ty)"
+      }
+    },
+    {
+      "file": "skills_premium.csv",
+      "pages": "3",
+      "rows": 42,
+      "one_row_is": "một kỹ năng: chênh lương đi kèm",
+      "source": "reports/results/c5_skills.csv",
+      "period": "Tin Data/AI 2025-2026 có lương so được và có nội dung yêu cầu",
+      "columns": {
+        "skill": "tên chuẩn của kỹ năng",
+        "is_generic": "kỹ năng quá rộng, không dùng để gợi ý học",
+        "n_with": "số tin có kỹ năng",
+        "n_without": "số tin không có kỹ năng",
+        "companies_with": "số công ty có tin nhắc kỹ năng",
+        "raw_difference": "chênh lương chưa kiểm soát yếu tố nào (0-1)",
+        "raw_ci_low": "cận dưới khoảng 95%, chưa kiểm soát",
+        "raw_ci_high": "cận trên khoảng 95%, chưa kiểm soát",
+        "role_only_difference": "chênh lương khi chỉ giữ vị trí như nhau (0-1)",
+        "difference": "chênh lệch (đơn vị như cột được so; với tỷ lệ là 0-1)",
+        "ci_low": "cận dưới khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ci_high": "cận trên khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "p_adjusted": "p sau hiệu chỉnh Benjamini-Hochberg",
+        "reading": "kết luận"
+      }
+    },
+    {
+      "file": "skills_premium_stability.csv",
+      "pages": "3",
+      "rows": 42,
+      "one_row_is": "một kỹ năng: kết quả giữ dấu qua bao nhiêu cách tính",
+      "source": "reports/results/c5_stability.csv",
+      "period": "Như skills_premium.csv",
+      "columns": {
+        "skill": "tên chuẩn của kỹ năng",
+        "scenarios": "số cách tính được thử",
+        "same_sign": "số cách tính giữ nguyên dấu",
+        "same_sign_excluding_zero": "số cách tính giữ dấu và khoảng không chứa 0"
+      }
+    },
+    {
+      "file": "skills_entry.csv",
+      "pages": "3",
+      "rows": 195,
+      "one_row_is": "một nhóm vị trí × một kỹ năng: tin cho người mới so với mọi tin",
+      "source": "reports/results/c_entry_skills.csv",
+      "period": "2025-2026, mọi nhóm nguồn",
+      "columns": {
+        "group": "nhóm của dòng (vị trí; với bảng kinh nghiệm là nhóm số năm)",
+        "skill": "tên chuẩn của kỹ năng",
+        "is_generic": "kỹ năng quá rộng, không dùng để gợi ý học",
+        "rank_entry": "thứ hạng trong tin cho người mới",
+        "count_entry": "số tin người mới có kỹ năng",
+        "n_entry": "số tin cho người mới",
+        "share_entry": "tỷ lệ kỹ năng trong tin cho người mới (0-1)",
+        "entry_company_low": "cận dưới khoảng 95% của share_entry (theo công ty)",
+        "entry_company_high": "cận trên khoảng 95% của share_entry (theo công ty)",
+        "count_all": "số tin có kỹ năng, mọi tin",
+        "n_all": "cỡ mẫu mọi tin",
+        "share_all": "tỷ lệ kỹ năng trong mọi tin (0-1)",
+        "difference": "chênh lệch (đơn vị như cột được so; với tỷ lệ là 0-1)",
+        "ci_low": "cận dưới khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ci_high": "cận trên khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "verdict": "kết luận"
+      }
+    },
+    {
+      "file": "roadmap_stability.csv",
+      "pages": "4",
+      "rows": 25,
+      "one_row_is": "một vị trí × một hồ sơ mẫu",
+      "source": "reports/results/roadmap_stability.csv",
+      "period": "2025-2026, mọi nhóm nguồn",
+      "columns": {
+        "role": "vị trí Data/AI (trống nếu dòng không chia theo vị trí)",
+        "profile": "hồ sơ kỹ năng mẫu đã có",
+        "n_postings": "số tin được xét",
+        "replicates": "số lần lấy mẫu lại",
+        "skill_1": "kỹ năng được gợi ý đầu tiên",
+        "share_same_first": "tỷ lệ lần lấy mẫu lại giữ nguyên kỹ năng đầu tiên (0-1)",
+        "share_same_set": "tỷ lệ lần lấy mẫu lại giữ nguyên cả ba kỹ năng (0-1)"
+      }
+    },
+    {
+      "file": "model_errors.csv",
+      "pages": "5, 6",
+      "rows": 46,
+      "one_row_is": "một nhóm tin × một mô hình",
+      "source": "reports/results/model_errors.csv",
+      "period": "Tập kiểm tra của mô hình lương",
+      "columns": {
+        "dimension": "chiều được chia",
+        "value": "giá trị của dòng; với model_errors.csv là tên nhóm tin",
+        "model": "form: mô hình trên web; role_experience_median: mốc trung vị",
+        "n": "cỡ mẫu (mẫu số) của dòng",
+        "mae": "sai số tuyệt đối trung bình, triệu VND/tháng",
+        "mae_ci_low": "cận dưới khoảng 95% của MAE",
+        "mae_ci_high": "cận trên khoảng 95% của MAE",
+        "within_25pct": "tỷ lệ dự đoán sai dưới 25% (0-1)",
+        "coverage": "tỷ lệ lương thật nằm trong khoảng 80% dự đoán (0-1)",
+        "median_salary": "trung vị lương thật của nhóm, triệu VND/tháng",
+        "mean_error": "sai lệch trung bình (dự đoán trừ thực tế), triệu VND/tháng",
+        "conclusive": "đủ tin để kết luận"
+      }
+    },
+    {
+      "file": "trust_source_mix.csv",
+      "pages": "6",
+      "rows": 30,
+      "one_row_is": "một cách đếm × một năm × một nhóm nguồn",
+      "source": "reports/results/a_a1_composition.csv",
+      "period": "2022-2026",
+      "columns": {
+        "basis": "raw: tin gốc; deduplicated: đã bỏ tin đăng lại",
+        "year": "năm",
+        "source_group": "nhóm nguồn suy đoán A, B, C (all: gộp; AB: A và B)",
+        "n": "cỡ mẫu (mẫu số) của dòng",
+        "n_year": "số tin của cả năm",
+        "share": "tỷ lệ (0-1)",
+        "ci_low": "cận dưới khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ci_high": "cận trên khoảng tin cậy 95% (lấy mẫu lại theo công ty)"
+      }
+    },
+    {
+      "file": "trust_rates.csv",
+      "pages": "6",
+      "rows": 25,
+      "one_row_is": "một năm × một nhóm nguồn: số tin Data/AI trên 10.000 tin",
+      "source": "reports/results/a_a2_rates.csv",
+      "period": "2022-2026",
+      "columns": {
+        "year": "năm",
+        "source_group": "nhóm nguồn suy đoán A, B, C (all: gộp; AB: A và B)",
+        "n": "cỡ mẫu (mẫu số) của dòng",
+        "data_ai": "số tin Data/AI",
+        "data_ai_companies": "số công ty có tin Data/AI",
+        "per_10k": "tin Data/AI trên 10.000 tin (hoặc phần đóng góp, cùng đơn vị)",
+        "ci_low": "cận dưới khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ci_high": "cận trên khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "reportable": "đủ tin để báo",
+        "few_data_ai": "ít tin Data/AI"
+      }
+    },
+    {
+      "file": "trust_changes.csv",
+      "pages": "6",
+      "rows": 10,
+      "one_row_is": "một nhóm nguồn × một cặp năm",
+      "source": "reports/results/a_a2_changes.csv",
+      "period": "So hai năm ghi ở start_year và end_year",
+      "columns": {
+        "source_group": "nhóm nguồn suy đoán A, B, C (all: gộp; AB: A và B)",
+        "start_year": "năm đầu",
+        "end_year": "năm cuối",
+        "start_per_10k": "tin Data/AI trên 10.000 tin, năm đầu",
+        "end_per_10k": "tin Data/AI trên 10.000 tin, năm cuối",
+        "change_per_10k": "mức đổi của tin Data/AI trên 10.000 tin",
+        "ci_low": "cận dưới khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ci_high": "cận trên khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ratio": "năm cuối chia năm đầu",
+        "start_n": "số tin năm đầu",
+        "end_n": "số tin năm cuối",
+        "start_data_ai": "số tin Data/AI năm đầu",
+        "end_data_ai": "số tin Data/AI năm cuối"
+      }
+    },
+    {
+      "file": "trust_decomposition.csv",
+      "pages": "6",
+      "rows": 74,
+      "one_row_is": "một thành phần của mức tăng số tin Data/AI",
+      "source": "reports/results/a_a2_decomposition.csv",
+      "period": "So hai năm ghi ở start_year và end_year",
+      "columns": {
+        "grouping": "abc: ba nhóm nguồn; ab_merged: gộp A và B",
+        "start_year": "năm đầu",
+        "end_year": "năm cuối",
+        "method": "cách tách mức tăng",
+        "component": "thành phần: total, composition (cơ cấu nguồn), within (trong nguồn), interaction",
+        "source_group": "nhóm nguồn suy đoán A, B, C (all: gộp; AB: A và B)",
+        "per_10k": "tin Data/AI trên 10.000 tin (hoặc phần đóng góp, cùng đơn vị)",
+        "ci_low": "cận dưới khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ci_high": "cận trên khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "share_of_total": "phần trong tổng mức tăng"
+      }
+    },
+    {
+      "file": "trust_trend_by_source.csv",
+      "pages": "6",
+      "rows": 25,
+      "one_row_is": "một kết quả × một kịch bản bỏ nhóm nguồn",
+      "source": "reports/results/a_a3_trend.csv",
+      "period": "2022 so với 2025",
+      "columns": {
+        "result": "kết quả được kiểm tra",
+        "scenario": "kịch bản đếm hoặc bỏ nhóm nguồn",
+        "value_2022": "giá trị năm 2022",
+        "value_2025": "giá trị năm 2025",
+        "difference": "chênh lệch (đơn vị như cột được so; với tỷ lệ là 0-1)",
+        "ci_low": "cận dưới khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ci_high": "cận trên khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "n_2022": "cỡ mẫu 2022",
+        "n_2025": "cỡ mẫu 2025",
+        "verdict": "kết luận"
+      }
+    },
+    {
+      "file": "trust_entry_gap.csv",
+      "pages": "6",
+      "rows": 4,
+      "one_row_is": "một kịch bản: tỷ lệ tin người mới, Data/AI so với mọi tin",
+      "source": "reports/results/a_a3_entry_gap.csv",
+      "period": "2025-2026, mọi nhóm nguồn",
+      "columns": {
+        "scenario": "kịch bản đếm hoặc bỏ nhóm nguồn",
+        "data_ai_share": "tỷ lệ người mới trong tin Data/AI (0-1)",
+        "all_share": "tỷ lệ người mới trong mọi tin (0-1)",
+        "difference": "chênh lệch (đơn vị như cột được so; với tỷ lệ là 0-1)",
+        "ci_low": "cận dưới khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ci_high": "cận trên khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "n_data_ai": "số tin Data/AI",
+        "n_all": "cỡ mẫu mọi tin",
+        "verdict": "kết luận"
+      }
+    },
+    {
+      "file": "trust_orderings.csv",
+      "pages": "6",
+      "rows": 94,
+      "one_row_is": "một vị trí trong một bảng xếp hạng × một kịch bản bỏ nhóm nguồn",
+      "source": "reports/results/a_a3_orderings.csv",
+      "period": "Xu hướng: 2022-2025; hiện trạng: 2025-2026",
+      "columns": {
+        "part": "trend: xu hướng; current: hiện trạng",
+        "result": "kết quả được kiểm tra",
+        "scenario": "kịch bản đếm hoặc bỏ nhóm nguồn",
+        "rank": "thứ hạng",
+        "item": "giá trị được xếp hạng hoặc đếm",
+        "value": "giá trị của dòng; với model_errors.csv là tên nhóm tin",
+        "ci_low": "cận dưới khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "ci_high": "cận trên khoảng tin cậy 95% (lấy mẫu lại theo công ty)",
+        "n": "cỡ mẫu (mẫu số) của dòng",
+        "verdict": "kết luận"
+      }
+    },
+    {
+      "file": "accuracy_errors.csv",
+      "pages": "6",
+      "rows": 14,
+      "one_row_is": "một loại lỗi của một bộ trích xuất",
+      "source": "reports/results/eval_test_error_categories.csv",
+      "period": "Tập kiểm tra",
+      "columns": {
+        "task": "bộ trích xuất",
+        "kind": "fn: bỏ sót; fp: bắt thừa; wrong: đọc sai",
+        "category": "loại lỗi",
+        "errors": "số lỗi",
+        "analysed": "số lỗi đã xem từng cái"
+      }
+    },
+    {
+      "file": "roadmap_postings.parquet",
+      "pages": "4",
+      "rows": 1013,
+      "one_row_is": "một tin Data/AI 2025-2026",
+      "source": "mart fact_postings, bridge_posting_skill",
+      "period": "2025-2026, mọi nhóm nguồn",
+      "columns": {
+        "posting_no": "số thứ tự đã xáo trộn, không phải mã tin của bộ dữ liệu gốc",
+        "role": "vị trí Data/AI (trống nếu dòng không chia theo vị trí)",
+        "is_entry_level": "tin nhận người chưa có kinh nghiệm",
+        "skills": "danh sách kỹ năng tin nhắc tới"
+      }
+    },
+    {
+      "file": "skill_catalog.csv",
+      "pages": "3, 4",
+      "rows": 149,
+      "one_row_is": "một kỹ năng trong danh mục",
+      "source": "mart dim_skill",
+      "period": "2025-2026, mọi nhóm nguồn",
+      "columns": {
+        "skill": "tên chuẩn của kỹ năng",
+        "skill_group": "nhóm kỹ năng",
+        "is_generic": "kỹ năng quá rộng, không dùng để gợi ý học"
+      }
+    },
+    {
+      "file": "skills_premium_summary.json",
+      "pages": "3",
+      "content": "Cỡ mẫu và số kỹ năng còn ý nghĩa của phân tích lương theo kỹ năng",
+      "source": "reports/results/c5_summary.json",
+      "keys": [
+        "postings_data_ai",
+        "postings_comparable_salary",
+        "postings_in_sample",
+        "companies_in_sample",
+        "raw_interval_excludes_zero",
+        "controlled_interval_excludes_zero",
+        "significant_after_adjustment"
+      ]
+    },
+    {
+      "file": "model_metrics.json",
+      "pages": "5, 6",
+      "content": "Chỉ số của mô hình lương trên tập kiểm tra và điều kiện đưa lên web (web_gate)",
+      "source": "reports/results/model_metrics.json",
+      "keys": [
+        "seed",
+        "scikit_learn",
+        "data",
+        "best_baseline",
+        "test",
+        "web_gate"
+      ]
+    },
+    {
+      "file": "accuracy.json",
+      "pages": "6",
+      "content": "Độ chính xác của bốn bộ trích xuất trên tập kiểm tra và cách duyệt nhãn",
+      "source": "reports/results/eval_test.json",
+      "keys": [
+        "split",
+        "date",
+        "verdicts",
+        "tasks",
+        "review",
+        "error_counts"
+      ]
+    },
+    {
+      "file": "salary_model.joblib",
+      "pages": "5",
+      "content": "Mô hình lương bản biểu mẫu (pickle; nạp bằng predict.load_model)",
+      "source": "vnjobs train"
+    },
+    {
+      "file": "salary_model.json",
+      "pages": "5",
+      "content": "Định dạng và phiên bản scikit-learn của mô hình",
+      "source": "vnjobs train"
+    }
+  ]
+}

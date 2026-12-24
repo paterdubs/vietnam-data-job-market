@@ -1,0 +1,43 @@
+skill,scenarios,same_sign,same_sign_excluding_zero
+AI,8,7,0
+AI Agents,8,8,0
+AWS,6,5,0
+Azure,6,5,0
+BigQuery,4,4,0
+C++,6,6,0
+Computer Vision,7,6,0
+Data Modeling,6,6,1
+Data Warehouse,6,4,1
+Deep Learning,8,6,0
+Docker,8,8,0
+ETL,6,3,0
+Excel,9,9,1
+Fine-tuning,8,8,0
+GCP,6,5,0
+Generative AI,6,5,0
+Git,7,7,0
+Hadoop,5,4,0
+Java,6,4,0
+Kafka,5,5,0
+LLM,8,8,5
+MLOps,5,4,0
+Machine Learning,9,7,0
+MySQL,6,6,1
+NLP,8,8,6
+NoSQL,5,5,0
+NumPy,5,5,0
+Oracle,3,3,2
+Pandas,5,5,0
+PostgreSQL,6,6,1
+Power BI,9,9,1
+Prompt Engineering,5,5,1
+PyTorch,8,8,1
+Python,9,3,0
+R,6,6,0
+RAG,7,7,0
+SQL,9,5,0
+Spark,6,5,0
+Statistics,6,6,0
+Tableau,7,7,0
+TensorFlow,8,8,0
+scikit-learn,7,7,0

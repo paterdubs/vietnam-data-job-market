@@ -1,0 +1,150 @@
+skill,skill_group,is_generic
+.NET,dev_tools,False
+AI,ml,True
+AI Agents,llm,False
+AWS,cloud,False
+Airflow,pipeline,False
+Angular,dev_tools,False
+Ansible,dev_tools,False
+Azure,cloud,False
+BigQuery,cloud,False
+Bootstrap,dev_tools,False
+C,language,False
+C#,language,False
+C++,language,False
+CDC,pipeline,False
+CI/CD,dev_tools,False
+CSS,language,False
+Cassandra,database,False
+Computer Vision,ml,False
+DAX,language,False
+Dart,language,False
+Data Lake,pipeline,False
+Data Modeling,pipeline,False
+Data Warehouse,pipeline,False
+Databricks,cloud,False
+Deep Learning,ml,False
+Delta Lake,big_data,False
+Django,dev_tools,False
+Docker,dev_tools,False
+DynamoDB,database,False
+ETL,pipeline,False
+Elasticsearch,database,False
+Excel,spreadsheet,False
+FastAPI,dev_tools,False
+Figma,dev_tools,False
+Fine-tuning,llm,False
+Firebase,database,False
+Flask,dev_tools,False
+Flink,big_data,False
+Flutter,dev_tools,False
+GCP,cloud,False
+Generative AI,llm,False
+Git,dev_tools,False
+Go,language,False
+Google Analytics,bi,False
+Google Sheets,spreadsheet,False
+Grafana,dev_tools,False
+HBase,database,False
+HTML,language,False
+Hadoop,big_data,False
+Hive,big_data,False
+Hugging Face,llm,False
+IBM DB2,database,False
+Iceberg,big_data,False
+Informatica,pipeline,False
+Java,language,False
+JavaScript,language,False
+Jenkins,dev_tools,False
+Jira,dev_tools,False
+Kafka,pipeline,False
+Keras,ml,False
+Kotlin,language,False
+Kubernetes,dev_tools,False
+LLM,llm,False
+LangChain,llm,False
+LangGraph,llm,False
+Laravel,dev_tools,False
+LightGBM,ml,False
+Linux,dev_tools,False
+Looker,bi,False
+Looker Studio,bi,False
+MATLAB,language,False
+MLOps,ml,False
+MLflow,ml,False
+Machine Learning,ml,False
+MariaDB,database,False
+Metabase,bi,False
+Microservices,dev_tools,False
+MongoDB,database,False
+MySQL,database,False
+NLP,ml,False
+Neo4j,database,False
+Next.js,dev_tools,False
+Nginx,dev_tools,False
+NiFi,pipeline,False
+NoSQL,database,True
+Node.js,dev_tools,False
+NumPy,ml,False
+OCR,ml,False
+Objective-C,language,False
+OpenAI API,llm,False
+OpenCV,ml,False
+Oracle,database,False
+PHP,language,False
+Pandas,ml,False
+PostgreSQL,database,False
+Postman,dev_tools,False
+Power BI,bi,False
+Power Query,bi,False
+PowerShell,language,False
+Prometheus,dev_tools,False
+Prompt Engineering,llm,False
+PyTorch,ml,False
+Python,language,False
+Qlik,bi,False
+R,language,False
+RAG,llm,False
+REST API,dev_tools,False
+RabbitMQ,dev_tools,False
+React,dev_tools,False
+Recommender Systems,ml,False
+Redis,database,False
+Redshift,cloud,False
+Ruby,language,False
+Rust,language,False
+SAS,language,False
+SPSS,bi,False
+SQL,language,False
+SQL Server,database,False
+SQLite,database,False
+SSAS,bi,False
+SSIS,pipeline,False
+SSRS,bi,False
+Scala,language,False
+Selenium,dev_tools,False
+Shell,language,False
+Snowflake,cloud,False
+Solidity,language,False
+Spark,big_data,False
+Spring,dev_tools,False
+Statistics,ml,False
+Superset,bi,False
+Swift,language,False
+Tableau,bi,False
+Talend,pipeline,False
+TensorFlow,ml,False
+Terraform,dev_tools,False
+Time Series,ml,False
+Trino,big_data,False
+TypeScript,language,False
+Unity,dev_tools,False
+VBA,language,False
+Vector Database,database,False
+Vue.js,dev_tools,False
+XGBoost,ml,False
+YOLO,ml,False
+dbt,pipeline,False
+gRPC,dev_tools,False
+jQuery,dev_tools,False
+scikit-learn,ml,False

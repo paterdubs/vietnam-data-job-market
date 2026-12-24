@@ -1,0 +1,15 @@
+task,kind,category,errors,analysed
+skills,fn,misspelled_name,4,1
+skills,fn,wording_not_in_taxonomy,10,3
+skills,fn,context_rule_too_strict,6,1
+skills,fp,company_introduction,2,1
+skills,fp,team_name,1,0
+skills,fp,part_of_opposite_term,1,0
+skills,fp,profile_link_counted_as_tool,1,1
+roles,wrong,label_conflicts_with_guide,7,6
+roles,wrong,extractor_rule,1,0
+salary,wrong,known_reader_difference,2,2
+salary,wrong,wording_not_recognised,1,1
+provinces,wrong,district_abbreviation,1,1
+provinces,wrong,district_without_prefix,1,1
+provinces,wrong,several_addresses_in_one_string,2,2

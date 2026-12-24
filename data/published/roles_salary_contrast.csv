@@ -1,0 +1,5 @@
+breakdown,item_a,item_b,median_a,n_a,median_b,n_b,difference,ci_low,ci_high,verdict
+role,AI/ML Engineer,Data Analyst,24.494897,195,17.320508,184,7.174389,3.892695,12.679734,tăng
+role,Data Engineer,Data Analyst,24.494897,74,17.320508,184,7.174389,4.634203,9.482463,tăng
+role,AI/ML Engineer,Data Engineer,24.494897,195,24.494897,74,0.0,-3.281694,5.505103,chưa đủ bằng chứng
+source_group,C,A,24.494897,348,17.320508,145,7.174389,5.129981,11.080027,tăng

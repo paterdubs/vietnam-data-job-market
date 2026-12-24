@@ -44,7 +44,7 @@ Không phiên bản nào dùng tên công ty, `company_key` hay nhóm nguồn l�
 - **Chọn mô hình:** kiểm định chéo 5 phần theo nhóm, chỉ trên phần huấn luyện. TF-IDF, trung vị mốc và mọi bước khớp chỉ học trên phần train của từng fold. Đích học là log lương; lỗi báo theo triệu VND.
 - **Quy tắc đặt trước:** Ridge được giữ trừ khi boosting giảm MAE ít nhất 2%; cách xử lý năm và dữ liệu thêm chỉ được nhận khi giảm MAE ít nhất 1% so với mặc định.
 - **Khoảng 80%:** được hiệu chỉnh conformal bằng dự đoán ngoài mẫu của kiểm định chéo, không dùng tập kiểm tra.
-- **Số lần chấm tập kiểm tra:** mô hình chỉ được chọn một lần, trước khi chấm. Lệnh train đã chạy hai lần với cùng mã để kiểm tra tái lập, nên tập kiểm tra được chấm hai lần với mọi chỉ số giống hệt (chỉ dung lượng file mô hình lệch vài byte); không có gì được chỉnh giữa hai lần.
+- **Số lần chấm tập kiểm tra:** mô hình chỉ được chọn một lần, trước khi chấm. Lệnh train đã chạy hai lần với cùng mã để kiểm tra tái lập, nên tập kiểm tra được chấm hai lần với mọi chỉ số giống hệt (chỉ dung lượng file mô hình lệch vài byte). Một lần chạy sau đó, khi kiểm tra cả quy trình, chấm lại lần nữa và cho vài chỉ số lệch 0,0001, nên chỉ coi kết quả là lặp lại được đến ba chữ số thập phân. Không có gì được chỉnh giữa các lần.
 
 ## Mốc so sánh
 

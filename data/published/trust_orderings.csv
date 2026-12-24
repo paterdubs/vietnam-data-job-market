@@ -1,0 +1,95 @@
+part,result,scenario,rank,item,value,ci_low,ci_high,n,verdict
+trend,salary_by_experience,all,1,Không yêu cầu hoặc dưới 1 năm,9.797959,8.944272,10.488088,9263,không giảm khi kinh nghiệm tăng
+trend,salary_by_experience,all,2,1 năm,9.797959,9.486833,10.246951,136141,không giảm khi kinh nghiệm tăng
+trend,salary_by_experience,all,3,2 năm,10.246951,10.0,10.606602,79707,không giảm khi kinh nghiệm tăng
+trend,salary_by_experience,all,4,3-4 năm,12.247449,12.247449,12.247449,227160,không giảm khi kinh nghiệm tăng
+trend,salary_by_experience,all,5,5 năm trở lên,17.146428,16.733201,17.320508,47038,không giảm khi kinh nghiệm tăng
+trend,salary_by_experience,drop_A,1,Không yêu cầu hoặc dưới 1 năm,9.797959,8.944272,10.488088,9261,không giảm khi kinh nghiệm tăng
+trend,salary_by_experience,drop_A,2,1 năm,11.61895,10.954451,12.0,7190,không giảm khi kinh nghiệm tăng
+trend,salary_by_experience,drop_A,3,2 năm,12.489996,12.247449,13.416408,3537,không giảm khi kinh nghiệm tăng
+trend,salary_by_experience,drop_A,4,3-4 năm,17.320508,17.320508,17.320508,1803,không giảm khi kinh nghiệm tăng
+trend,salary_by_experience,drop_A,5,5 năm trở lên,20.0,18.973666,22.295077,444,không giảm khi kinh nghiệm tăng
+trend,salary_by_experience,drop_B,1,Không yêu cầu hoặc dưới 1 năm,12.247449,9.997474,12.247449,417,không tăng đều
+trend,salary_by_experience,drop_B,2,1 năm,9.797959,9.486833,10.246951,129439,không tăng đều
+trend,salary_by_experience,drop_B,3,2 năm,10.246951,9.797959,10.392305,76674,không tăng đều
+trend,salary_by_experience,drop_B,4,3-4 năm,12.247449,12.247449,12.247449,225766,không tăng đều
+trend,salary_by_experience,drop_B,5,5 năm trở lên,16.970563,16.733201,17.320508,46613,không tăng đều
+trend,salary_by_experience,drop_C,1,Không yêu cầu hoặc dưới 1 năm,9.797959,8.944272,10.488088,8848,không giảm khi kinh nghiệm tăng
+trend,salary_by_experience,drop_C,2,1 năm,9.797959,9.486833,10.246951,135653,không giảm khi kinh nghiệm tăng
+trend,salary_by_experience,drop_C,3,2 năm,10.246951,10.0,10.583005,79203,không giảm khi kinh nghiệm tăng
+trend,salary_by_experience,drop_C,4,3-4 năm,12.247449,12.247449,12.247449,226751,không giảm khi kinh nghiệm tăng
+trend,salary_by_experience,drop_C,5,5 năm trở lên,16.970563,16.733201,17.320508,47019,không giảm khi kinh nghiệm tăng
+trend,salary_by_experience,only_A,1,1 năm,9.797959,9.486833,10.246951,128951,không giảm khi kinh nghiệm tăng (4/5 mức đủ tin)
+trend,salary_by_experience,only_A,2,2 năm,10.246951,9.797959,10.392305,76170,không giảm khi kinh nghiệm tăng (4/5 mức đủ tin)
+trend,salary_by_experience,only_A,3,3-4 năm,12.247449,12.247449,12.247449,225357,không giảm khi kinh nghiệm tăng (4/5 mức đủ tin)
+trend,salary_by_experience,only_A,4,5 năm trở lên,16.970563,16.733201,17.320508,46594,không giảm khi kinh nghiệm tăng (4/5 mức đủ tin)
+trend,top_provinces,all,1,TP. Hồ Chí Minh,0.560449,0.559084,0.561813,508285,giữ nguyên
+trend,top_provinces,all,2,Hà Nội,0.261676,0.260469,0.262886,508285,giữ nguyên
+trend,top_provinces,all,3,Đồng Nai,0.021517,0.021122,0.021919,508285,giữ nguyên
+trend,top_provinces,all,4,Tây Ninh,0.020474,0.020088,0.020867,508285,giữ nguyên
+trend,top_provinces,all,5,Đà Nẵng,0.018672,0.018303,0.019047,508285,giữ nguyên
+trend,top_provinces,drop_A,1,TP. Hồ Chí Minh,0.529948,0.523646,0.536241,24126,khác thành phần
+trend,top_provinces,drop_A,2,Hà Nội,0.328474,0.322575,0.334427,24126,khác thành phần
+trend,top_provinces,drop_A,3,Đồng Nai,0.020365,0.018658,0.022225,24126,khác thành phần
+trend,top_provinces,drop_A,4,Đà Nẵng,0.015179,0.013712,0.016801,24126,khác thành phần
+trend,top_provinces,drop_A,5,Bắc Ninh,0.012732,0.011393,0.014226,24126,khác thành phần
+trend,top_provinces,drop_B,1,TP. Hồ Chí Minh,0.560547,0.559154,0.561939,487805,giữ nguyên
+trend,top_provinces,drop_B,2,Hà Nội,0.260665,0.259435,0.261899,487805,giữ nguyên
+trend,top_provinces,drop_B,3,Đồng Nai,0.021469,0.021066,0.02188,487805,giữ nguyên
+trend,top_provinces,drop_B,4,Tây Ninh,0.020795,0.020398,0.021199,487805,giữ nguyên
+trend,top_provinces,drop_B,5,Đà Nẵng,0.018826,0.018449,0.019212,487805,giữ nguyên
+trend,top_provinces,drop_C,1,TP. Hồ Chí Minh,0.561813,0.560443,0.563181,504639,giữ nguyên
+trend,top_provinces,drop_C,2,Hà Nội,0.259459,0.258252,0.260671,504639,giữ nguyên
+trend,top_provinces,drop_C,3,Đồng Nai,0.021618,0.02122,0.022023,504639,giữ nguyên
+trend,top_provinces,drop_C,4,Tây Ninh,0.020606,0.020218,0.021002,504639,giữ nguyên
+trend,top_provinces,drop_C,5,Đà Nẵng,0.018689,0.018319,0.019066,504639,giữ nguyên
+trend,top_provinces,only_A,1,TP. Hồ Chí Minh,0.561969,0.560571,0.563366,484159,giữ nguyên
+trend,top_provinces,only_A,2,Hà Nội,0.258347,0.257116,0.259582,484159,giữ nguyên
+trend,top_provinces,only_A,3,Đồng Nai,0.021574,0.021169,0.021987,484159,giữ nguyên
+trend,top_provinces,only_A,4,Tây Ninh,0.020935,0.020536,0.021342,484159,giữ nguyên
+trend,top_provinces,only_A,5,Đà Nẵng,0.018846,0.018466,0.019232,484159,giữ nguyên
+current,top_skills,all,1,Python,0.674144,0.641855,0.704861,847,giữ nguyên
+current,top_skills,all,2,SQL,0.520661,0.487,0.554136,847,giữ nguyên
+current,top_skills,all,3,AI,0.491145,0.457594,0.524776,847,giữ nguyên
+current,top_skills,all,4,Machine Learning,0.434475,0.401462,0.468079,847,giữ nguyên
+current,top_skills,all,5,Power BI,0.295159,0.265423,0.326746,847,giữ nguyên
+current,top_skills,drop_A,1,Python,0.711176,0.676237,0.743772,689,giữ nguyên
+current,top_skills,drop_A,2,SQL,0.53701,0.499676,0.573934,689,giữ nguyên
+current,top_skills,drop_A,3,AI,0.521045,0.48373,0.558126,689,giữ nguyên
+current,top_skills,drop_A,4,Machine Learning,0.471698,0.434684,0.509026,689,giữ nguyên
+current,top_skills,drop_A,5,Power BI,0.293179,0.26041,0.328241,689,giữ nguyên
+current,top_skills,drop_B,1,Python,0.675418,0.642978,0.706256,838,giữ nguyên
+current,top_skills,drop_B,2,SQL,0.52148,0.487637,0.555126,838,giữ nguyên
+current,top_skills,drop_B,3,AI,0.49284,0.459101,0.526645,838,giữ nguyên
+current,top_skills,drop_B,4,Machine Learning,0.439141,0.405893,0.472944,838,giữ nguyên
+current,top_skills,drop_B,5,Power BI,0.297136,0.267177,0.328946,838,giữ nguyên
+current,top_skills,drop_C,1,Python,0.51497,0.43969,0.589576,167,khác thành phần
+current,top_skills,drop_C,2,SQL,0.449102,0.375651,0.524841,167,khác thành phần
+current,top_skills,drop_C,3,AI,0.359281,0.290431,0.43446,167,khác thành phần
+current,top_skills,drop_C,4,Excel,0.299401,0.235087,0.372737,167,khác thành phần
+current,top_skills,drop_C,5,Power BI,0.293413,0.229624,0.366493,167,khác thành phần
+current,role_order,all,1,Data Analyst,0.349457,0.320714,0.379337,1013,giữ nguyên
+current,role_order,all,2,AI/ML Engineer,0.34847,0.31975,0.378335,1013,giữ nguyên
+current,role_order,all,3,Data Engineer,0.160908,0.139568,0.18481,1013,giữ nguyên
+current,role_order,all,4,Data Scientist,0.09773,0.080934,0.117564,1013,giữ nguyên
+current,role_order,drop_A,1,AI/ML Engineer,0.355556,0.324181,0.388222,855,"cùng nhóm, khác thứ tự"
+current,role_order,drop_A,2,Data Analyst,0.333333,0.302543,0.365615,855,"cùng nhóm, khác thứ tự"
+current,role_order,drop_A,3,Data Engineer,0.163743,0.140453,0.190041,855,"cùng nhóm, khác thứ tự"
+current,role_order,drop_A,4,Data Scientist,0.111111,0.091761,0.133941,855,"cùng nhóm, khác thứ tự"
+current,role_order,drop_B,1,AI/ML Engineer,0.348953,0.320082,0.378976,1003,"cùng nhóm, khác thứ tự"
+current,role_order,drop_B,2,Data Analyst,0.347956,0.319109,0.377964,1003,"cùng nhóm, khác thứ tự"
+current,role_order,drop_B,3,Data Engineer,0.162512,0.140976,0.186624,1003,"cùng nhóm, khác thứ tự"
+current,role_order,drop_B,4,Data Scientist,0.098704,0.081748,0.118722,1003,"cùng nhóm, khác thứ tự"
+current,role_order,drop_C,1,Data Analyst,0.440476,0.367569,0.516045,168,giữ nguyên ở 2/4 vị trí đủ tin
+current,role_order,drop_C,2,AI/ML Engineer,0.309524,0.244531,0.383033,168,giữ nguyên ở 2/4 vị trí đủ tin
+current,role_salary_order,all,1,AI/ML Engineer,24.494897,21.213203,30.020285,195,giữ nguyên
+current,role_salary_order,all,2,Data Engineer,24.494897,22.36068,25.500738,74,giữ nguyên
+current,role_salary_order,all,3,Data Analyst,17.320508,15.491933,19.169291,184,giữ nguyên
+current,role_salary_order,drop_A,1,AI/ML Engineer,30.0,24.494897,37.320311,148,giữ nguyên
+current,role_salary_order,drop_A,2,Data Engineer,24.494897,24.494897,35.0,51,giữ nguyên
+current,role_salary_order,drop_A,3,Data Analyst,18.439089,16.968201,21.213203,123,giữ nguyên
+current,role_salary_order,drop_B,1,AI/ML Engineer,24.494897,21.213203,31.6423,192,giữ nguyên
+current,role_salary_order,drop_B,2,Data Engineer,24.494897,22.36068,25.500738,74,giữ nguyên
+current,role_salary_order,drop_B,3,Data Analyst,17.320508,15.491933,19.364917,179,giữ nguyên
+current,role_salary_order,drop_C,1,AI/ML Engineer,17.320508,13.7702,21.213203,50,giữ nguyên ở 2/3 vị trí đủ tin
+current,role_salary_order,drop_C,2,Data Analyst,14.996998,12.961481,17.888544,66,giữ nguyên ở 2/3 vị trí đủ tin

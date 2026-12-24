@@ -37,6 +37,15 @@ def _train() -> None:
 HANDLERS["train"] = _train
 
 
+def _export() -> None:
+    from vnjobs import export
+
+    export.run()
+
+
+HANDLERS["export"] = _export
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="vnjobs", description="Vietnam data and AI job market pipeline."

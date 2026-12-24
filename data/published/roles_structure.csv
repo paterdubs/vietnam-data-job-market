@@ -1,0 +1,71 @@
+group,dimension,item,count,n,share,wilson_low,wilson_high,company_low,company_high
+Tất cả Data/AI,role,Data Analyst,354.0,1013,0.349457,0.320714,0.379337,0.316004,0.386489
+Tất cả Data/AI,role,AI/ML Engineer,353.0,1013,0.34847,0.31975,0.378335,0.310867,0.388362
+Tất cả Data/AI,role,Data Engineer,163.0,1013,0.160908,0.139568,0.18481,0.138303,0.184143
+Tất cả Data/AI,role,Data Scientist,99.0,1013,0.09773,0.080934,0.117564,0.065664,0.132369
+Tất cả Data/AI,role,Các mục dưới 30 tin,44.0,1013,0.043435,0.032513,0.057807,0.03018,0.05699
+Tất cả Data/AI,job_level,Nhân viên,841.0,1013,0.830207,0.805849,0.85207,0.793463,0.864868
+Tất cả Data/AI,job_level,Trưởng nhóm hoặc giám sát,87.0,1013,0.085884,0.070155,0.104741,0.056773,0.11771
+Tất cả Data/AI,job_level,Thực tập hoặc mới đi làm,45.0,1013,0.044423,0.033364,0.058924,0.030447,0.061101
+Tất cả Data/AI,job_level,Các mục dưới 30 tin,40.0,1013,0.039487,0.029131,0.053322,0.023628,0.060332
+Tất cả Data/AI,industry_group,Công nghệ thông tin,642.0,1013,0.633761,0.60364,0.662872,0.59535,0.668117
+Tất cả Data/AI,industry_group,Kinh doanh và chăm sóc khách hàng,140.0,1013,0.138203,0.118314,0.160826,0.112893,0.167164
+Tất cả Data/AI,industry_group,Sản xuất và kỹ thuật,87.0,1013,0.085884,0.070155,0.104741,0.064302,0.110654
+Tất cả Data/AI,industry_group,"Marketing, truyền thông và thiết kế",49.0,1013,0.048371,0.03678,0.063374,0.035118,0.062566
+Tất cả Data/AI,industry_group,Khác hoặc chưa xác định,40.0,1013,0.039487,0.029131,0.053322,0.027177,0.054331
+Tất cả Data/AI,industry_group,Các mục dưới 30 tin,55.0,1013,0.054294,0.041949,0.070007,0.03775,0.073028
+Tất cả Data/AI,experience_band,3-4 năm,297.0,1013,0.293189,0.265979,0.321961,0.25833,0.327115
+Tất cả Data/AI,experience_band,Không yêu cầu hoặc dưới 1 năm,272.0,1013,0.268509,0.24213,0.296638,0.230846,0.308066
+Tất cả Data/AI,experience_band,2 năm,180.0,1013,0.17769,0.155381,0.202434,0.14933,0.208813
+Tất cả Data/AI,experience_band,1 năm,152.0,1013,0.150049,0.129382,0.173361,0.126257,0.176589
+Tất cả Data/AI,experience_band,5 năm trở lên,94.0,1013,0.092794,0.076432,0.112232,0.069789,0.116654
+Tất cả Data/AI,experience_band,Các mục dưới 30 tin,18.0,1013,0.017769,0.011269,0.027913,0.009971,0.026685
+Tất cả Data/AI,province,Hà Nội,569.75,1013,0.562438,0.53171,0.592695,0.505916,0.619743
+Tất cả Data/AI,province,TP. Hồ Chí Minh,388.75,1013,0.383761,0.354307,0.414094,0.331618,0.440839
+Tất cả Data/AI,province,Các mục dưới 30 tin,54.5,1013,0.053801,0.041516,0.069456,0.037547,0.069201
+Data Analyst,job_level,Nhân viên,295.0,354,0.833333,0.790976,0.868534,0.789225,0.875371
+Data Analyst,job_level,Trưởng nhóm hoặc giám sát,31.0,354,0.087571,0.062378,0.121618,0.055371,0.12601
+Data Analyst,job_level,Các mục dưới 30 tin,28.0,354,0.079096,0.055289,0.11194,0.051513,0.110146
+Data Analyst,industry_group,Kinh doanh và chăm sóc khách hàng,117.0,354,0.330508,0.283556,0.3811,0.269886,0.390729
+Data Analyst,industry_group,Công nghệ thông tin,111.0,354,0.313559,0.26745,0.363671,0.262231,0.363103
+Data Analyst,industry_group,Sản xuất và kỹ thuật,45.0,354,0.127119,0.096377,0.165866,0.08331,0.174389
+Data Analyst,industry_group,"Marketing, truyền thông và thiết kế",41.0,354,0.115819,0.086532,0.153355,0.082219,0.149127
+Data Analyst,industry_group,Các mục dưới 30 tin,40.0,354,0.112994,0.084085,0.150212,0.079357,0.147727
+Data Analyst,experience_band,3-4 năm,104.0,354,0.293785,0.248753,0.343245,0.242253,0.344415
+Data Analyst,experience_band,Không yêu cầu hoặc dưới 1 năm,93.0,354,0.262712,0.219588,0.31093,0.211052,0.314125
+Data Analyst,experience_band,2 năm,68.0,354,0.19209,0.154446,0.236346,0.15093,0.234517
+Data Analyst,experience_band,1 năm,58.0,354,0.163842,0.128932,0.205969,0.127475,0.206497
+Data Analyst,experience_band,Các mục dưới 30 tin,31.0,354,0.087571,0.062378,0.121618,0.053726,0.126299
+Data Analyst,province,Hà Nội,172.5,354,0.487288,0.435636,0.539213,0.413683,0.561283
+Data Analyst,province,TP. Hồ Chí Minh,162.5,354,0.45904,0.407846,0.511112,0.387962,0.532089
+Data Analyst,province,Các mục dưới 30 tin,19.0,354,0.053672,0.034627,0.082301,0.029816,0.077591
+AI/ML Engineer,job_level,Nhân viên,297.0,353,0.84136,0.799601,0.875769,0.797544,0.88159
+AI/ML Engineer,job_level,Các mục dưới 30 tin,56.0,353,0.15864,0.124231,0.200399,0.11841,0.202456
+AI/ML Engineer,industry_group,Công nghệ thông tin,302.0,353,0.855524,0.815019,0.888374,0.813099,0.895018
+AI/ML Engineer,industry_group,Các mục dưới 30 tin,51.0,353,0.144476,0.111626,0.184981,0.104982,0.186901
+AI/ML Engineer,experience_band,Không yêu cầu hoặc dưới 1 năm,106.0,353,0.300283,0.254825,0.350041,0.24425,0.358232
+AI/ML Engineer,experience_band,3-4 năm,92.0,353,0.260623,0.217581,0.308819,0.210372,0.309645
+AI/ML Engineer,experience_band,2 năm,67.0,353,0.189802,0.152317,0.233965,0.137481,0.245816
+AI/ML Engineer,experience_band,1 năm,54.0,353,0.152975,0.119176,0.194245,0.11436,0.196652
+AI/ML Engineer,experience_band,Các mục dưới 30 tin,34.0,353,0.096317,0.069746,0.13158,0.061796,0.133339
+AI/ML Engineer,province,Hà Nội,219.333333,353,0.621341,0.569691,0.670378,0.563476,0.682931
+AI/ML Engineer,province,TP. Hồ Chí Minh,110.833333,353,0.313975,0.267783,0.364173,0.255332,0.371683
+AI/ML Engineer,province,Các mục dưới 30 tin,22.833333,353,0.064684,0.043423,0.095317,0.036701,0.09287
+Data Engineer,job_level,Nhân viên,142.0,163,0.871166,0.811071,0.914168,0.812,0.924658
+Data Engineer,job_level,Các mục dưới 30 tin,21.0,163,0.128834,0.085832,0.188929,0.075342,0.188
+Data Engineer,industry_group,Công nghệ thông tin,126.0,163,0.773006,0.702849,0.830592,0.690135,0.849315
+Data Engineer,industry_group,Các mục dưới 30 tin,37.0,163,0.226994,0.169408,0.297151,0.150685,0.309865
+Data Engineer,experience_band,3-4 năm,58.0,163,0.355828,0.286425,0.43187,0.280876,0.443054
+Data Engineer,experience_band,Không yêu cầu hoặc dưới 1 năm,40.0,163,0.245399,0.185702,0.31682,0.174145,0.323728
+Data Engineer,experience_band,Các mục dưới 30 tin,65.0,163,0.398773,0.326769,0.475438,0.318423,0.473054
+Data Engineer,province,Hà Nội,86.916667,163,0.533231,0.456761,0.608171,0.43696,0.620805
+Data Engineer,province,TP. Hồ Chí Minh,70.916667,163,0.435072,0.361325,0.511808,0.343687,0.533044
+Data Engineer,province,Các mục dưới 30 tin,5.166667,163,0.031697,0.013793,0.071167,0.00986,0.061702
+Data Scientist,job_level,Nhân viên,73.0,99,0.737374,0.642996,0.814019,0.583285,0.890919
+Data Scientist,job_level,Các mục dưới 30 tin,26.0,99,0.262626,0.185981,0.357004,0.109081,0.416715
+Data Scientist,industry_group,Công nghệ thông tin,84.0,99,0.848485,0.764959,0.905977,0.753166,0.940299
+Data Scientist,industry_group,Các mục dưới 30 tin,15.0,99,0.151515,0.094023,0.235041,0.059701,0.246834
+Data Scientist,experience_band,3-4 năm,30.0,99,0.30303,0.221263,0.399513,0.189162,0.423132
+Data Scientist,experience_band,Các mục dưới 30 tin,69.0,99,0.69697,0.600487,0.778737,0.576868,0.810838
+Data Scientist,province,Hà Nội,70.5,99,0.712121,0.616332,0.792063,0.551434,0.844047
+Data Scientist,province,Các mục dưới 30 tin,28.5,99,0.287879,0.207937,0.383668,0.155953,0.448566

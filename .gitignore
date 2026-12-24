@@ -29,3 +29,6 @@ htmlcov/
 # os
 Thumbs.db
 .DS_Store
+
+# half-written export folders
+data/.published-*/

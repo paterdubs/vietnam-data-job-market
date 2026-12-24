@@ -1,0 +1,4 @@
+measure,value_2022,value_2025,n_2022,n_2025,nominal_change_pct,nominal_low,nominal_high,real_change_pct,real_low,real_high,real_reading
+median_geometric,10.954451,11.83216,83606,138564,8.01235,3.062441,11.803403,-2.280623,-6.758834,1.149163,gần như không đổi
+median_arithmetic,11.0,12.25,83606,138564,11.363636,4.545455,13.636364,0.751304,-5.417143,2.807453,gần như không đổi
+trimmed_mean_geometric,10.691058,11.91224,83606,138564,11.422467,8.287861,14.23764,0.804528,-2.031367,3.351431,gần như không đổi

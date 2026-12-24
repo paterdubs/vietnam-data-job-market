@@ -1,0 +1,22 @@
+scenario,denominator,province,value_2022,value_2025,difference,ci_low,ci_high,n_2022,n_2025,verdict
+all,all_postings,TP. Hồ Chí Minh,0.55686,0.564441,0.007581,-0.035765,0.044083,83841,141908,chưa đủ bằng chứng
+all,all_postings,Hà Nội,0.284666,0.242459,-0.042206,-0.079318,0.007912,83841,141908,chưa đủ bằng chứng
+all,all_postings,TP. Hồ Chí Minh + Hà Nội,0.841525,0.8069,-0.034625,-0.06091,-0.006296,83841,141908,giảm
+all,all_postings,unknown,0.022793,0.043585,0.020791,0.016243,0.02514,83841,141908,tăng
+all,known_place,TP. Hồ Chí Minh,0.569848,0.590163,0.020315,-0.025365,0.058461,81930,135723,chưa đủ bằng chứng
+all,known_place,Hà Nội,0.291306,0.253509,-0.037797,-0.076407,0.013725,81930,135723,chưa đủ bằng chứng
+all,known_place,TP. Hồ Chí Minh + Hà Nội,0.861154,0.843671,-0.017482,-0.044837,0.010357,81930,135723,chưa đủ bằng chứng
+one_per_company_title,all_postings,TP. Hồ Chí Minh,0.555477,0.563231,0.007754,-0.035458,0.044635,79775,136254,chưa đủ bằng chứng
+one_per_company_title,all_postings,Hà Nội,0.284985,0.242847,-0.042138,-0.078003,0.007629,79775,136254,chưa đủ bằng chứng
+one_per_company_title,all_postings,TP. Hồ Chí Minh + Hà Nội,0.840462,0.806077,-0.034384,-0.060976,-0.006,79775,136254,giảm
+one_per_company_title,all_postings,unknown,0.023065,0.044248,0.021183,0.016689,0.025573,79775,136254,tăng
+one_per_company_title,known_place,TP. Hồ Chí Minh,0.568591,0.589306,0.020715,-0.024762,0.059426,77935,130225,chưa đủ bằng chứng
+one_per_company_title,known_place,Hà Nội,0.291713,0.25409,-0.037623,-0.074423,0.013654,77935,130225,chưa đủ bằng chứng
+one_per_company_title,known_place,TP. Hồ Chí Minh + Hà Nội,0.860305,0.843396,-0.016908,-0.044845,0.010696,77935,130225,chưa đủ bằng chứng
+drop_top_1pct,all_postings,TP. Hồ Chí Minh,0.520566,0.509263,-0.011303,-0.021312,-0.001986,65529,91229,giảm
+drop_top_1pct,all_postings,Hà Nội,0.305753,0.25751,-0.048242,-0.056413,-0.039417,65529,91229,giảm
+drop_top_1pct,all_postings,TP. Hồ Chí Minh + Hà Nội,0.826319,0.766773,-0.059546,-0.067304,-0.051999,65529,91229,giảm
+drop_top_1pct,all_postings,unknown,0.028171,0.065451,0.03728,0.034258,0.0403,65529,91229,tăng
+drop_top_1pct,known_place,TP. Hồ Chí Minh,0.535656,0.544929,0.009273,-0.001006,0.019081,63683,85258,chưa đủ bằng chứng
+drop_top_1pct,known_place,Hà Nội,0.314616,0.275545,-0.039071,-0.04752,-0.029933,63683,85258,giảm
+drop_top_1pct,known_place,TP. Hồ Chí Minh + Hà Nội,0.850271,0.820474,-0.029798,-0.037555,-0.022296,63683,85258,giảm

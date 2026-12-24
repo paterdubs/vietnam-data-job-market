@@ -1,0 +1,9 @@
+{
+  "postings_data_ai": 1013,
+  "postings_comparable_salary": 503,
+  "postings_in_sample": 420,
+  "companies_in_sample": 285,
+  "raw_interval_excludes_zero": 30,
+  "controlled_interval_excludes_zero": 2,
+  "significant_after_adjustment": 0
+}
