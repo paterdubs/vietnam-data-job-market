@@ -152,7 +152,7 @@ SHA-256: `tinix.parquet` là `4d5e11b5…f834`, `VietJobs.csv` là `85862b06…d
 | J9 | **"1 năm" chưa chắc là cần kinh nghiệm** | 27,5% tin ghi "1 năm" có câu nhận người chưa có kinh nghiệm trong phần yêu cầu | Biến `is_entry_level` kết hợp cột kinh nghiệm, tiêu đề và nội dung |
 | J10 | Sáp nhập 63 còn 34 tỉnh giữa kỳ (Nghị quyết 202/2025/QH15) | Địa chỉ lẫn tên cũ và mới | Quy về 34 tỉnh mới; giữ tên tỉnh cũ khi có |
 | J11 | Cách ghi nhiều địa điểm đổi theo năm | Dấu gạch đứng xuất hiện ở 0% tin năm 2022, 82% tin năm 2024 | Tin nhiều tỉnh chia trọng số 1/n; không so số địa điểm theo năm |
-| J12 | 8–21% tin mỗi năm không có tên tỉnh | "Quận 1", "Thủ Đức" | Dò thêm theo quận, huyện không trùng tên; còn lại là `unknown` |
+| J12 | Khoảng 8–10% tin mỗi năm giai đoạn 2022–2025 không có tên tỉnh, kể cả viết tắt và không dấu; năm 2026 dưới 1% | "Quận 1", "Thủ Đức" | Dò thêm theo quận, huyện không trùng tên; còn lại là `unknown` |
 | J13 | Tiêu đề có từ khóa nhưng không phải nghề Data | "...Không Phải Data Analyst", "Chuyên viên quản lý đất đai / GIS", "Giảng viên ngành Khoa học dữ liệu" | Luật loại trừ, đo precision trên tập nhãn |
 | J14 | Tên kỹ năng ngắn dễ bắt nhầm | `R`, `Go`, `C`, `AI`, `Excel` trong "excellent" | Luật theo ngữ cảnh và ví dụ sai cho từng kỹ năng |
 | J15 | Tin có số điện thoại người tuyển | Khoảng 1,5% tin | Không công bố nội dung; che số khi gán nhãn |
