@@ -33,6 +33,24 @@ def test_absolute_warehouse_path_is_kept(monkeypatch, tmp_path):
     assert config.warehouse_path() == tmp_path / "x.duckdb"
 
 
+@pytest.mark.parametrize(
+    ("variable", "resolve", "default"),
+    [
+        ("VNJOBS_RAW_DIR", config.raw_dir, config.RAW_DIR),
+        ("VNJOBS_INTERIM_DIR", config.interim_dir, config.INTERIM_DIR),
+    ],
+)
+def test_data_folders_can_be_moved(variable, resolve, default, monkeypatch, tmp_path):
+    monkeypatch.delenv(variable, raising=False)
+    assert resolve() == default
+
+    monkeypatch.setenv(variable, "data/work/other")
+    assert resolve() == config.PROJECT_ROOT / "data" / "work" / "other"
+
+    monkeypatch.setenv(variable, str(tmp_path))
+    assert resolve() == tmp_path
+
+
 def test_project_root_holds_the_project_file():
     assert (config.PROJECT_ROOT / "pyproject.toml").is_file()
 

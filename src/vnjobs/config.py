@@ -19,6 +19,17 @@ DBT_DIR = PROJECT_ROOT / "dbt"
 WAREHOUSE_ENV_VAR = "VNJOBS_DB"
 DEFAULT_WAREHOUSE = DATA_DIR / "warehouse.duckdb"
 
+# Other folders for the source files and the intermediate tables, so that runs can be kept apart.
+# The dbt sources read the same variables.
+RAW_ENV_VAR = "VNJOBS_RAW_DIR"
+INTERIM_ENV_VAR = "VNJOBS_INTERIM_DIR"
+
+# Dong per US dollar: Vietcombank selling rate on 2026-01-19, as reported by VnExpress
+# International, https://e.vnexpress.net/news/business/markets/
+# dollar-edges-higher-against-dong-5007283.html
+# One fixed rate; almost all dollar salaries in the data are from 2026.
+USD_TO_VND = 26_388
+
 # dbt/profiles.yml repeats these values and the default warehouse path.
 DUCKDB_MEMORY_LIMIT = "2GB"
 DUCKDB_THREADS = 4
@@ -30,12 +41,25 @@ DOWNLOAD_BACKOFF_SECONDS = 2.0  # doubles after every failed attempt
 DOWNLOAD_CHUNK_BYTES = 1024 * 1024
 
 
+def _path_from_environment(variable: str, default: Path) -> Path:
+    """The path named by ``variable``, relative paths anchored at the project root."""
+    configured = os.environ.get(variable, "").strip()
+    return PROJECT_ROOT / configured if configured else default
+
+
 def warehouse_path() -> Path:
-    """Return the DuckDB file named by ``VNJOBS_DB``, relative paths anchored at the root."""
-    configured = os.environ.get(WAREHOUSE_ENV_VAR, "").strip()
-    if not configured:
-        return DEFAULT_WAREHOUSE
-    return PROJECT_ROOT / configured
+    """Return the DuckDB file named by ``VNJOBS_DB``."""
+    return _path_from_environment(WAREHOUSE_ENV_VAR, DEFAULT_WAREHOUSE)
+
+
+def raw_dir() -> Path:
+    """Return the folder of the source files, ``VNJOBS_RAW_DIR`` if set."""
+    return _path_from_environment(RAW_ENV_VAR, RAW_DIR)
+
+
+def interim_dir() -> Path:
+    """Return the folder of the intermediate tables, ``VNJOBS_INTERIM_DIR`` if set."""
+    return _path_from_environment(INTERIM_ENV_VAR, INTERIM_DIR)
 
 
 def ensure_work_dirs() -> None:

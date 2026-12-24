@@ -3,7 +3,7 @@ import sys
 
 import pytest
 
-from vnjobs import VnjobsError, cli, config
+from vnjobs import VnjobsError, build, cli, config
 
 COMMANDS = ("ingest", "build", "check", "train", "export", "all")
 
@@ -21,6 +21,10 @@ def calls(monkeypatch):
 def isolated_data_dirs(monkeypatch, tmp_path):
     monkeypatch.setattr(config, "WORK_DIR", tmp_path / "data" / "work")
     monkeypatch.setenv("VNJOBS_DB", str(tmp_path / "warehouse" / "x.duckdb"))
+
+
+def test_build_command_runs_the_warehouse_build():
+    assert cli.HANDLERS["build"] is build.run
 
 
 def test_work_folders_exist_before_a_step_runs(monkeypatch):
