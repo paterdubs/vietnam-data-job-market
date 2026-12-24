@@ -21,7 +21,7 @@ Không có nội dung tin, tiêu đề, tên công ty, địa chỉ hay thông t
 | `market_entry_share.csv` | 1 | 15 |
 | `market_entry_change.csv` | 1 | 12 |
 | `market_entry_by_source.csv` | 1 | 5 |
-| `market_entry_one_year.csv` | 1 | 4 |
+| `market_entry_one_year.csv` | 1 | 8 |
 | `market_entry_salary.csv` | 1 | 4 |
 | `market_province_share.csv` | 1 | 355 |
 | `market_province_change.csv` | 1 | 21 |
@@ -174,7 +174,7 @@ Nguồn: `reports/results/b_b3_entry_by_source.csv`.
 
 ## market_entry_one_year.csv
 
-Mỗi dòng là một phạm vi × một nhóm nguồn: tin ghi '1 năm' có câu trong nội dung nhận người mới. Thời kỳ: 2022-2025 (nhóm nguồn A); 2025-2026 (nhóm nguồn C).
+Mỗi dòng là một phạm vi × một nhóm nguồn × một cách đếm: tin ghi đúng '1 năm' mà nhận người mới. Thời kỳ: 2022-2025 (nhóm nguồn A); 2025-2026 (nhóm nguồn C).
 Nguồn: `reports/results/c_entry_one_year_by_source.csv`.
 
 | Cột | Ý nghĩa |
@@ -182,6 +182,7 @@ Nguồn: `reports/results/c_entry_one_year_by_source.csv`.
 | `scope` | all: mọi ngành; data_ai: chỉ tin Data/AI |
 | `source_group` | nhóm nguồn suy đoán A, B, C (all: gộp; AB: A và B) |
 | `period` | năm hoặc khoảng năm |
+| `counting` | cách đếm người mới: text: chỉ câu trong nội dung; all_signals: thêm tiêu đề và loại việc |
 | `count` | số tin thỏa điều kiện (tin nhiều tỉnh tính theo trọng số) |
 | `n` | cỡ mẫu (mẫu số) của dòng |
 | `share` | tỷ lệ (0-1) |
@@ -372,7 +373,7 @@ Nguồn: `reports/results/c_entry_by_role.csv`.
 
 ## roles_entry_one_year.csv
 
-Mỗi dòng là một nhóm vị trí: tin ghi '1 năm' nhưng nhận người mới. Thời kỳ: 2025-2026, mọi nhóm nguồn.
+Mỗi dòng là một nhóm vị trí: tin ghi đúng '1 năm' nhưng nhận người mới (tính mọi tín hiệu). Thời kỳ: 2025-2026, mọi nhóm nguồn.
 Nguồn: `reports/results/c_entry_one_year.csv`.
 
 | Cột | Ý nghĩa |

@@ -14,6 +14,9 @@ ONE_YEAR = "1 năm"
 # One source at a time, because the newcomer share of such postings differs widely by source:
 # A is the source of the trend scope, C holds most current Data/AI postings.
 ONE_YEAR_SOURCES = (("A", "2022-2025"), ("C", "2025-2026"))
+# How "open to newcomers" is counted: the sentence in the text alone, or every sign of the
+# posting (title and job type too). Data/AI against the whole market can turn around with it.
+COUNTINGS = (("text", "entry_from_text"), ("all_signals", "is_entry_level"))
 COMPONENTS = (
     ("experience_field", "entry_from_experience"),
     ("title", "entry_from_title"),
@@ -71,12 +74,14 @@ def role_rows(postings: pd.DataFrame, weights: np.ndarray) -> list[dict]:
 
 
 def one_year_rows(postings: pd.DataFrame, weights: np.ndarray) -> list[dict]:
-    """Newcomer share among the postings that ask for one year of experience.
+    """Newcomer share among the postings that ask for exactly one year of experience.
 
     The market-wide figure for such postings comes mostly from one source and every industry,
-    so it must not be read as the figure for Data/AI.
+    so it must not be read as the figure for Data/AI. A band such as "1 - 2 năm" also falls in
+    the one-year band but its text is never read, so it would count as closed; it is left out.
     """
-    return role_rows(postings[postings.experience_band == ONE_YEAR], weights)
+    read = (postings.experience_band == ONE_YEAR) & postings.entry_from_text.notna()
+    return role_rows(postings[read], weights)
 
 
 def load_one_year() -> pd.DataFrame:
@@ -84,7 +89,7 @@ def load_one_year() -> pd.DataFrame:
     with common.connect() as connection:
         return connection.execute(
             """
-            select id, company_key, source_group, is_data_ai, entry_from_text
+            select id, company_key, source_group, is_data_ai, entry_from_text, is_entry_level
             from fact_postings
             where experience_band = $band and entry_from_text is not null
                 and (
@@ -98,12 +103,13 @@ def load_one_year() -> pd.DataFrame:
 
 
 def one_year_source_rows(postings: pd.DataFrame) -> list[dict]:
-    """Share with a sentence in the text accepting newcomers, every industry against Data/AI.
+    """Share open to newcomers under both ways of counting, every industry against Data/AI.
 
-    Only the text is counted, so that all rows are measured the same way. A row under 30
-    postings is left out.
+    Every row of one source and scope has the same postings behind it: those whose text was
+    read. A scope under 30 postings is left out.
     """
     rows = []
+    columns = [column for _, column in COUNTINGS]
     for source, period in ONE_YEAR_SOURCES:
         of_source = postings[postings.source_group == source]
         scopes = (("all", of_source), ("data_ai", of_source[of_source.is_data_ai.astype(bool)]))
@@ -111,9 +117,11 @@ def one_year_source_rows(postings: pd.DataFrame) -> list[dict]:
             if len(members) < common.MIN_N:
                 continue
             frame = cc.prepare(members)
-            flag = frame[["entry_from_text"]].to_numpy(dtype=float)
-            [fields] = cc.shares_of_flags(frame, flag, cc.resamples(frame))
-            rows.append({"scope": scope, "source_group": source, "period": period, **fields})
+            flags = frame[columns].to_numpy(dtype=float)
+            shares = cc.shares_of_flags(frame, flags, cc.resamples(frame))
+            for (counting, _), fields in zip(COUNTINGS, shares, strict=True):
+                key = {"scope": scope, "source_group": source, "period": period}
+                rows.append({**key, "counting": counting, **fields})
     return rows
 
 

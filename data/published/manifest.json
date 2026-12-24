@@ -144,14 +144,15 @@
     {
       "file": "market_entry_one_year.csv",
       "pages": "1",
-      "rows": 4,
-      "one_row_is": "một phạm vi × một nhóm nguồn: tin ghi '1 năm' có câu trong nội dung nhận người mới",
+      "rows": 8,
+      "one_row_is": "một phạm vi × một nhóm nguồn × một cách đếm: tin ghi đúng '1 năm' mà nhận người mới",
       "source": "reports/results/c_entry_one_year_by_source.csv",
       "period": "2022-2025 (nhóm nguồn A); 2025-2026 (nhóm nguồn C)",
       "columns": {
         "scope": "all: mọi ngành; data_ai: chỉ tin Data/AI",
         "source_group": "nhóm nguồn suy đoán A, B, C (all: gộp; AB: A và B)",
         "period": "năm hoặc khoảng năm",
+        "counting": "cách đếm người mới: text: chỉ câu trong nội dung; all_signals: thêm tiêu đề và loại việc",
         "count": "số tin thỏa điều kiện (tin nhiều tỉnh tính theo trọng số)",
         "n": "cỡ mẫu (mẫu số) của dòng",
         "share": "tỷ lệ (0-1)",
@@ -365,7 +366,7 @@
       "file": "roles_entry_one_year.csv",
       "pages": "2",
       "rows": 3,
-      "one_row_is": "một nhóm vị trí: tin ghi '1 năm' nhưng nhận người mới",
+      "one_row_is": "một nhóm vị trí: tin ghi đúng '1 năm' nhưng nhận người mới (tính mọi tín hiệu)",
       "source": "reports/results/c_entry_one_year.csv",
       "period": "2025-2026, mọi nhóm nguồn",
       "columns": {

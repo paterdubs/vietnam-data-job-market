@@ -46,9 +46,9 @@ Số tin Data Analyst đáp ứng được (trong 244 tin):
 
 Trong tin Data Analyst, 26,3% ghi "không yêu cầu" hoặc "dưới 1 năm" kinh nghiệm (khoảng 21,1–31,4%, n = 354).
 
-Tin ghi "1 năm" thì đọc phần yêu cầu, nhưng đừng trông chờ nhiều. Chỉ 13,8% tin Data Analyst loại này nhận người mới (8/58, khoảng 5,7–23,3%). Gộp mọi nghề Data/AI: 14,5% (22/152, khoảng 8,2–21,5%).
+Tin ghi đúng "1 năm" thì đọc phần yêu cầu, nhưng đừng trông chờ nhiều. Chỉ 18,6% tin Data Analyst loại này nhận người mới (8/43, khoảng 7,9–31,0%). Gộp mọi nghề Data/AI: 18,1% (21/116, khoảng 10,2–27,1%).
 
-**Điều chưa chắc:** tỷ lệ tùy nguồn và cách đếm (gồm tiêu đề, loại việc; web chỉ đếm nội dung). Tính cả tin thực tập, fresher, 28,8% tin Data Analyst nhận người mới; bỏ nhóm nguồn chiếm phần lớn thì còn 8,1% (6/74).
+**Điều chưa chắc:** tỷ lệ tùy nguồn và cách đếm (gồm tiêu đề, loại việc, như trang Nghề). Tính cả tin thực tập, fresher, 28,8% tin Data Analyst nhận người mới; bỏ nhóm nguồn chiếm phần lớn thì còn 8,1% (6/74).
 
 ## 4. Hỏi lương: coi số dưới đây là điểm tham khảo
 

@@ -101,30 +101,39 @@ def test_overview_numbers_match_reports():
     assert percent(latest["share"]) in shown
 
 
-def one_year_result(scope: str, source: str) -> pd.Series:
-    return result("c_entry_one_year_by_source", scope=scope, source_group=source)
+def one_year_result(scope: str, source: str, counting: str) -> pd.Series:
+    match = {"scope": scope, "source_group": source, "counting": counting}
+    return result("c_entry_one_year_by_source", **match)
 
 
-def test_one_year_shares_are_compared_on_the_same_basis():
+def test_the_one_year_tables_show_both_ways_of_counting_for_both_groups():
     app = open_page("overview")
 
-    every, data_ai = one_year_result("all", "A"), one_year_result("data_ai", "A")
-    assert [m.value for m in app.metric] == [percent(every["share"]), percent(data_ai["share"])]
-    shown = text_of(app)
-    assert f"{vn(data_ai['count'], 0)}/{vn(data_ai['n'], 0)} tin" in shown
-    low, high = data_ai["company_low"], data_ai["company_high"]
-    assert f"{percent(low)} đến {percent(high)}" in shown
+    tables = [t.value for t in app.table if "Đếm theo" in t.value.columns]
+    assert len(tables) == 2
+    for source, table in zip(("A", "C"), tables, strict=True):
+        for scope, column in (("all", "Mọi ngành"), ("data_ai", "Data/AI")):
+            for counting, cell in zip(("text", "all_signals"), table[column], strict=True):
+                found = one_year_result(scope, source, counting)
+                share = f"**{percent(found['share'])}**"
+                assert cell.startswith(f"{share} ({vn(found['count'], 0)}/{vn(found['n'], 0)})")
+                interval = (
+                    f"khoảng {percent(found['company_low'])} đến {percent(found['company_high'])}"
+                )
+                assert (interval in cell) == (scope == "data_ai")
 
 
-def test_the_one_year_note_quotes_the_other_source():
-    shown = text_of(open_page("overview"))
+def test_what_the_one_year_text_says_about_the_tables_is_true():
+    def share(scope: str, source: str, counting: str) -> float:
+        return one_year_result(scope, source, counting)["share"]
 
-    every, data_ai = one_year_result("all", "C"), one_year_result("data_ai", "C")
-    assert (
-        f"Data/AI {percent(data_ai['share'])} "
-        f"({vn(data_ai['count'], 0)}/{vn(data_ai['n'], 0)} tin), mọi ngành "
-        f"{percent(every['share'])} (n = {vn(every['n'], 0)})"
-    ) in shown
+    # "The order between Data/AI and every industry changes with the way of counting."
+    assert share("data_ai", "A", "text") < share("all", "A", "text")
+    assert share("data_ai", "A", "all_signals") > share("all", "A", "all_signals")
+    # "Much lower in both groups" in source C.
+    for scope in ("all", "data_ai"):
+        for counting in ("text", "all_signals"):
+            assert share(scope, "C", counting) < share(scope, "A", counting) / 2
 
 
 def test_the_note_is_right_that_one_source_holds_most_current_data_ai_postings():
@@ -145,8 +154,8 @@ def test_a_small_data_ai_sample_gets_no_share(published_copy, source):
     app = open_page("overview")
 
     assert_clean(app)
-    assert len(app.metric) == (1 if source == "A" else 2)
-    assert "chưa đủ 30 tin" in text_of(app)
+    tables = [t.value for t in app.table if "Đếm theo" in t.value.columns]
+    assert list(tables["AC".index(source)]["Data/AI"]) == ["Chưa đủ 30 tin"] * 2
 
 
 def test_roles_numbers_match_reports():

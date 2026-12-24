@@ -91,6 +91,7 @@ def vocabulary() -> Vocabulary:
         "experience_band": bands,
         "source": sources,
         "posting_scope": {"all", "data_ai"},
+        "entry_counting": {"text", "all_signals"},
         "source_row": sources | {"all, every year"},
         "role_or_source": roles | sources,
         "structure_item": roles

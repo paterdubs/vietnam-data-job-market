@@ -169,21 +169,23 @@ def test_a_posting_with_two_signs_counts_in_neither_only_column():
     assert totals["title", "only"] == 0
 
 
-def test_the_one_year_table_counts_only_postings_asking_for_one_year():
+def test_the_one_year_table_counts_only_one_year_postings_whose_text_was_read():
     frame = postings(
         ["Data Analyst"] * 40 + ["BI"] * 35,
         experience_band=["1 năm"] * 31 + ["2 năm"] * 9 + ["1 năm"] * 29 + ["2 năm"] * 6,
         is_entry_level=[True] * 5 + [False] * 26 + [True] * 9 + [False] * 35,
+        # The last Data Analyst one-year posting is a range: its text is never read.
+        entry_from_text=[False] * 30 + [None] + [False] * 44,
     )
 
     rows = entry.one_year_rows(frame, cc.resamples(frame))
     found = {r["group"]: (r["count"], r["n"]) for r in rows if r["scenario"] == "all"}
 
     # BI has 29 such postings: too few for a row of its own, but still part of the total.
-    assert found == {ALL: (5, 60), "Data Analyst": (5, 31)}
+    assert found == {ALL: (5, 59), "Data Analyst": (5, 30)}
 
 
-def test_the_source_comparison_counts_each_source_and_scope_on_its_own():
+def test_the_source_comparison_counts_each_source_scope_and_way_of_counting():
     frame = pd.DataFrame(
         {
             "id": range(120),
@@ -191,19 +193,27 @@ def test_the_source_comparison_counts_each_source_and_scope_on_its_own():
             "source_group": ["A"] * 80 + ["C"] * 40,
             "is_data_ai": [True] * 30 + [False] * 50 + [True] * 29 + [False] * 11,
             "entry_from_text": [True] * 15 + [False] * 65 + [True] * 4 + [False] * 36,
+            "is_entry_level": [True] * 20 + [False] * 60 + [True] * 6 + [False] * 34,
         }
     )
 
     rows = entry.one_year_source_rows(frame)
-    found = {(r["scope"], r["source_group"]): (r["count"], r["n"]) for r in rows}
+    found = {(r["scope"], r["source_group"], r["counting"]): (r["count"], r["n"]) for r in rows}
 
     # Data/AI of source C has 29 postings, so it gets no row of its own.
-    assert found == {("all", "A"): (15, 80), ("data_ai", "A"): (15, 30), ("all", "C"): (4, 40)}
+    assert found == {
+        ("all", "A", "text"): (15, 80),
+        ("all", "A", "all_signals"): (20, 80),
+        ("data_ai", "A", "text"): (15, 30),
+        ("data_ai", "A", "all_signals"): (20, 30),
+        ("all", "C", "text"): (4, 40),
+        ("all", "C", "all_signals"): (6, 40),
+    }
 
 
 def test_the_saved_source_comparison_agrees_with_the_whole_market_analysis():
     by_source = one("b_b3_entry_by_source.csv", source_group="A")
-    ours = one("c_entry_one_year_by_source.csv", scope="all", source_group="A")
+    ours = one("c_entry_one_year_by_source.csv", scope="all", source_group="A", counting="text")
 
     assert (ours["n"], ours["share"]) == (by_source["n_one_year"], by_source["one_year_open_share"])
     assert float(ours["count"]) == float(by_source["one_year_open"])

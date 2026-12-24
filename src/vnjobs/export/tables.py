@@ -83,9 +83,9 @@ TABLES: tuple[Table, ...] = (
           "one_year_open_share"),
     Table("market_entry_one_year.csv", "c_entry_one_year_by_source.csv", "1",
           "2022-2025 (nhóm nguồn A); 2025-2026 (nhóm nguồn C)",
-          "một phạm vi × một nhóm nguồn: tin ghi '1 năm' có câu trong nội dung nhận người mới",
-          "scope=posting_scope source_group=source period=period count n share wilson_low "
-          "wilson_high company_low company_high"),
+          "một phạm vi × một nhóm nguồn × một cách đếm: tin ghi đúng '1 năm' mà nhận người mới",
+          "scope=posting_scope source_group=source period=period counting=entry_counting count n "
+          "share wilson_low wilson_high company_low company_high"),
     Table("market_entry_salary.csv", "b_b3_entry_salary.csv", "1", TREND,
           "một năm: lương tin cho người mới so với tin khác, mọi ngành",
           "year n_entry median_entry n_other median_other difference ci_low ci_high "
@@ -135,7 +135,7 @@ TABLES: tuple[Table, ...] = (
           "role_share_of_entry role_share_of_all",
           _ALL),
     Table("roles_entry_one_year.csv", "c_entry_one_year.csv", "2", CURRENT,
-          "một nhóm vị trí: tin ghi '1 năm' nhưng nhận người mới",
+          "một nhóm vị trí: tin ghi đúng '1 năm' nhưng nhận người mới (tính mọi tín hiệu)",
           "group=role count n share wilson_low wilson_high company_low company_high",
           _ALL),
     # Page 3
@@ -296,6 +296,8 @@ COLUMN_HELP = {
     "conclusive": "đủ tin để kết luận",
     "count": "số tin thỏa điều kiện (tin nhiều tỉnh tính theo trọng số)",
     "count_all": "số tin có kỹ năng, mọi tin",
+    "counting": "cách đếm người mới: text: chỉ câu trong nội dung; all_signals: thêm tiêu đề "
+    "và loại việc",
     "count_entry": "số tin người mới có kỹ năng",
     "coverage": "tỷ lệ lương thật nằm trong khoảng 80% dự đoán (0-1)",
     "data_ai": "số tin Data/AI",

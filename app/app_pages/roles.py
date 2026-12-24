@@ -201,7 +201,7 @@ def one_year(role: str) -> list[str]:
     if found["n"] < data.MIN_N:
         return []
     return [
-        f"Trong tin ghi “1 năm”, chỉ {fmt.pct(found['share'])} nhận người chưa có kinh nghiệm "
+        f"Trong tin ghi đúng “1 năm”, chỉ {fmt.pct(found['share'])} nhận người chưa có kinh nghiệm "
         f"(n = {fmt.count(found['n'])}; tin 2025–2026, tính cả tiêu đề và loại việc)."
     ]
 

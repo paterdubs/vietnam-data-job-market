@@ -11,6 +11,8 @@ MEASURES = {
     "trimmed_mean_geometric": "Trung bình cắt (bỏ 10% mỗi đầu)",
 }
 BANDS = ("1 năm", "2 năm", "3-4 năm", "5 năm trở lên")
+ONE_YEAR_SCOPES = {"all": "Mọi ngành", "data_ai": "Data/AI"}
+ONE_YEAR_COUNTINGS = {"text": "Chỉ câu trong nội dung", "all_signals": "Thêm tiêu đề, loại việc"}
 
 
 def salary_lines() -> None:
@@ -144,57 +146,57 @@ def entry_share() -> None:
     )
 
 
-def one_year_cell(frame: pd.DataFrame, scope: str, source: str) -> pd.Series | None:
-    """One row of the one-year table; None when it has too few postings to be reported."""
-    found = frame[(frame["scope"] == scope) & (frame["source_group"] == source)]
-    found = found[found["n"] >= data.MIN_N]
-    return None if found.empty else found.iloc[0]
+def one_year_cell(frame: pd.DataFrame, scope: str, source: str, counting: str) -> str:
+    """A share with its numerator and denominator, or why there is none."""
+    found = frame[
+        (frame["scope"] == scope)
+        & (frame["source_group"] == source)
+        & (frame["counting"] == counting)
+        & (frame["n"] >= data.MIN_N)
+    ]
+    if found.empty:
+        return f"Chưa đủ {data.MIN_N} tin"
+    cell = found.iloc[0]
+    text = f"**{fmt.pct(cell['share'])}** ({fmt.count(cell['count'])}/{fmt.count(cell['n'])})"
+    if scope == "data_ai":
+        low, high = fmt.pct(cell["company_low"]), fmt.pct(cell["company_high"])
+        text += f", khoảng {fmt.span(low, high)}"
+    return text
+
+
+def one_year_table(frame: pd.DataFrame, source: str, description: str) -> None:
+    columns = {"Đếm theo": list(ONE_YEAR_COUNTINGS.values())}
+    for scope, title in ONE_YEAR_SCOPES.items():
+        columns[title] = [
+            one_year_cell(frame, scope, source, counting) for counting in ONE_YEAR_COUNTINGS
+        ]
+    st.table(pd.DataFrame(columns), hide_index=True, border="horizontal", alt=description)
 
 
 def one_year() -> None:
     frame = data.table("market_entry_one_year")
-    every = data.row(frame, scope="all", source_group="A")
-    data_ai = one_year_cell(frame, "data_ai", "A")
     st.subheader(
-        "Tin “1 năm” nhận người mới nhiều hay ít: tùy rất mạnh vào nguồn tin", anchor=False
+        "Tin “1 năm” chưa chắc đòi kinh nghiệm: đọc cả tiêu đề lẫn phần yêu cầu", anchor=False
     )
     st.markdown(
-        "Phần tin ghi “1 năm” mà nội dung có câu nhận người chưa có kinh nghiệm. Hai số dưới "
-        "đây đếm cùng một cách, cùng nguồn (nhóm A), 2022–2025."
+        "**Nguồn nhóm A, 2022–2025.** Phần tin ghi đúng “1 năm” mà vẫn nhận người chưa có kinh "
+        "nghiệm, đếm theo hai cách:"
     )
-    left, right = st.columns(2)
-    left.metric("Mọi ngành", fmt.pct(every["share"]))
-    left.caption(f"{fmt.count(every['count'])}/{fmt.count(every['n'])} tin.")
-    if data_ai is None:
-        right.markdown(f"**Data/AI:** chưa đủ {data.MIN_N} tin nên không đưa ra tỷ lệ.")
-    else:
-        right.metric("Riêng Data/AI", fmt.pct(data_ai["share"]))
-        right.caption(
-            f"{fmt.count(data_ai['count'])}/{fmt.count(data_ai['n'])} tin. Khoảng tin cậy 95% "
-            "(lấy mẫu lại theo công ty): "
-            f"{fmt.span(fmt.pct(data_ai['company_low']), fmt.pct(data_ai['company_high']))}."
-        )
-    one_year_elsewhere(frame)
-
-
-def one_year_elsewhere(frame: pd.DataFrame) -> None:
-    """The same count in the source behind most current Data/AI postings."""
-    every = data.row(frame, scope="all", source_group="C")
-    data_ai = one_year_cell(frame, "data_ai", "C")
-    if data_ai is None:
-        found = f"Data/AI chưa đủ {data.MIN_N} tin"
-    else:
-        found = (
-            f"Data/AI {fmt.pct(data_ai['share'])} "
-            f"({fmt.count(data_ai['count'])}/{fmt.count(data_ai['n'])} tin)"
-        )
+    one_year_table(frame, "A", "Tin “1 năm” nhận người mới, nguồn nhóm A, 2022–2025")
     st.markdown(
-        "**Đừng kỳ vọng mức ở trên khi đọc tin đang đăng.** Phần lớn tin Data/AI 2025–2026 đến "
-        f"từ một nguồn khác (nhóm C). Ở đó, đếm cùng cách: {found}, mọi ngành "
-        f"{fmt.pct(every['share'])} (n = {fmt.count(every['n'])}). Hãy đọc phần yêu cầu của "
-        "từng tin."
+        "Đổi cách đếm thì thứ tự giữa Data/AI và mọi ngành cũng đổi, nên bảng này không cho "
+        "biết bên nào dễ vào hơn. **Khi tìm việc, đừng kết luận chỉ từ dòng “1 năm”:** xem tiêu "
+        "đề có ghi thực tập, fresher không và đọc phần yêu cầu."
     )
-    st.caption("Gợi ý cho người mới nằm trong tệp `reports/fresher_data_2026.md` của dự án.")
+    st.markdown(
+        "**Nguồn nhóm C, 2025–2026** (nơi có phần lớn tin Data/AI hai năm này): tỷ lệ thấp hơn "
+        "nhiều ở cả hai nhóm."
+    )
+    one_year_table(frame, "C", "Tin “1 năm” nhận người mới, nguồn nhóm C, 2025–2026")
+    st.caption(
+        "“Khoảng” là khoảng tin cậy 95%, lấy mẫu lại theo công ty. Gợi ý cho người mới nằm "
+        "trong tệp `reports/fresher_data_2026.md` của dự án."
+    )
 
 
 def entry_salary() -> None:

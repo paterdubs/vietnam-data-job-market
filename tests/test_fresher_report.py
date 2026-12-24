@@ -15,7 +15,7 @@ MIN_WORDS, MAX_WORDS = 700, 900
 
 # Figures that state a definition, a period or a licence and are not measurements.
 FIXED_TEXT = [
-    'Tin ghi "1 năm"',
+    'Tin ghi đúng "1 năm"',
     "đòi dưới 1 năm",
     "khoảng tin cậy 95%",
     "ít nhất 60% kỹ năng",
