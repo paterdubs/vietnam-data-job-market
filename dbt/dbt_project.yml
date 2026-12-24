@@ -4,3 +4,27 @@ profile: vnjobs
 
 flags:
   send_anonymous_usage_stats: false
+
+model-paths: ["models"]
+test-paths: ["tests"]
+
+models:
+  vnjobs:
+    staging:
+      +materialized: table
+
+vars:
+  # Row counts the raw postings file must reproduce, per year. vnjobs.config.POSTINGS_BY_YEAR
+  # holds the same numbers and a Python test keeps the two in step. Runs on other data (the
+  # test fixture) override this with --vars.
+  control_counts:
+    2022: {raw: 111033, deduplicated: 103948, group_a: 90362, group_b: 20338, group_c: 333}
+    2023: {raw: 129674, deduplicated: 117337, group_a: 129138, group_b: 483, group_c: 53}
+    2024: {raw: 159049, deduplicated: 141722, group_a: 158930, group_b: 104, group_c: 15}
+    2025: {raw: 160386, deduplicated: 145278, group_a: 157010, group_b: 90, group_c: 3286}
+    2026: {raw: 46736, deduplicated: 46378, group_a: 6237, group_b: 18929, group_c: 21570}
+  # Cross-check of source_group against job_position (see tests/staging). Cells smaller than
+  # source_check_min_rows are not judged.
+  source_check_min_rows: 1000
+  source_shared_vocabulary_min_share: 0.99
+  source_other_vocabulary_max_share: 0.5

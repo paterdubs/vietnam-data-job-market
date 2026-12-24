@@ -1,0 +1,123 @@
+version: 2
+
+models:
+  - name: stg_posting_keys
+    description: >-
+      One row per raw posting, repeats included: source group, hashed deduplication key and
+      the few values that are counted on raw rows.
+    columns:
+      - name: id
+        description: Posting id from the source file.
+        data_tests: [unique, not_null]
+      - name: year
+        description: Year of the posting as given by the dataset.
+        data_tests: [not_null]
+      - name: source_group
+        description: >-
+          Source inferred from how salary is written (A, B or C). An inference; the dataset does
+          not name its sources.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["A", "B", "C"]
+      - name: company_hash
+        description: MD5 of the trimmed lower-case company name; a missing name hashes as empty.
+        data_tests: [not_null]
+      - name: title_hash
+        description: MD5 of the trimmed lower-case job title; a missing title hashes as empty.
+        data_tests: [not_null]
+      - name: content_md5
+        description: MD5 of the job description exactly as written; missing hashes as empty.
+        data_tests: [not_null]
+      - name: has_requirements
+        description: The requirements text contains at least one letter or digit.
+        data_tests: [not_null]
+      - name: job_position
+        description: Job level as written by the source; used to cross-check source_group.
+
+  - name: stg_postings
+    description: >-
+      One row per posting after deduplication (same year, company, title and description).
+      Attributes come from the lowest id of the group. No long text, no company name.
+    columns:
+      - name: id
+        description: Lowest posting id of the repost group.
+        data_tests:
+          - unique
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_posting_keys')
+                field: id
+      - name: year
+        description: Year of the posting as given by the dataset.
+        data_tests: [not_null]
+      - name: source_group
+        description: Inferred source (A, B or C) of the kept posting.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["A", "B", "C"]
+      - name: repost_count
+        description: Raw postings represented by this row, itself included.
+        data_tests: [not_null]
+      - name: company_key
+        description: >-
+          Hash of the company name, for grouping by company only; NULL when the name is missing.
+          Local use, not for publication.
+      - name: job_title
+        description: Job title as written.
+      - name: salary
+        description: Salary text as written.
+      - name: location
+        description: Location text as written.
+      - name: job_type
+        description: Employment type as written.
+      - name: job_industry
+        description: Industry text as written; may list several.
+      - name: experience_level
+        description: Required experience as written.
+      - name: education_level
+        description: Required education as written.
+      - name: job_position
+        description: Job level as written.
+      - name: content_md5
+        description: MD5 of the description, for keeping identical content on one side of a split.
+        data_tests: [not_null]
+      - name: has_requirements
+        description: >-
+          The posting has requirements text; the denominator condition of the skill share.
+        data_tests: [not_null]
+      - name: is_it_industry
+        description: The industry text names information technology.
+        data_tests: [not_null]
+      - name: has_data_ai_title_hint
+        description: >-
+          The title contains a word that may indicate a Data/AI job. A wide filter with many
+          false positives, not a role.
+        data_tests: [not_null]
+      - name: is_tech_candidate
+        description: >-
+          is_it_industry or has_data_ai_title_hint; selects the rows of stg_tech_text.
+        data_tests: [not_null]
+
+  - name: stg_tech_text
+    description: >-
+      One row per deduplicated posting that may be a technology job (is_tech_candidate). Long
+      text for skill extraction; stays on the local machine.
+    columns:
+      - name: id
+        description: Posting id, as in stg_postings.
+        data_tests:
+          - unique
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_postings')
+                field: id
+      - name: job_description
+        description: Description text as written; untrusted, never published.
+      - name: requirements
+        description: Requirements text as written; untrusted, never published.

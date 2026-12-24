@@ -1,0 +1,18 @@
+version: 2
+
+sources:
+  - name: raw
+    description: Downloaded source files, read in place and never copied as they are.
+    tables:
+      - name: tinix
+        description: >-
+          Job postings as published (tinix.parquet). One row per raw posting. The folder comes
+          from VNJOBS_RAW_DIR; relative values and the default data/raw start at the project root.
+        config:
+          meta:
+            external_location: >-
+              {%- set raw = env_var('VNJOBS_RAW_DIR', '') | trim or 'data/raw' -%}
+              {%- if not modules.re.match('^([A-Za-z]:|[/\\\\])', raw) -%}
+              {%- set raw = flags.PROFILES_DIR ~ '/../' ~ raw -%}
+              {%- endif -%}
+              read_parquet('{{ raw | replace("'", "''") }}/tinix.parquet')
