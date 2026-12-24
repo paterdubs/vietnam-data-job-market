@@ -1,0 +1,564 @@
+{
+ "split": "dev",
+ "date": "2026-12-24",
+ "extractor_commit": "9fe9044ef3a1227b383012588c6d1bb4cbb83512",
+ "extractor_has_local_changes": false,
+ "sample_seed": 20261224,
+ "bootstrap_seed": 20261224,
+ "bootstrap_rounds": 10000,
+ "label_files_sha256": {
+  "plan.json": "a71887be90a49e61fb836d7aa5311b8ae769156d1d6f095c733c0ce4ceb76cec",
+  "provinces.jsonl": "c533b2314857fd7f28dd821c7e5c4c97b3f28621303bf68ccaa1a23b65fa3871",
+  "roles.jsonl": "d37aa7e7f3647758470ad99403d694259580ecf16a059a18a86c3d12aae4a847",
+  "salary.jsonl": "fd9f3faf7203f94fc2efdbcf085398f84fee72eb02893210672a9dc2fea8715b",
+  "skills.jsonl": "dea42c8e6794173687e5f3b14a290d3b5819018eaf7eb9819855e995257505d0"
+ },
+ "verdicts": [
+  {
+   "task": "skills",
+   "metric": "precision",
+   "value": 0.9932659932659933,
+   "ci95": [
+    0.9857590000902547,
+    0.9984802431610942
+   ],
+   "threshold": 0.9,
+   "passed": true
+  },
+  {
+   "task": "skills",
+   "metric": "recall",
+   "value": 0.9768211920529801,
+   "ci95": [
+    0.9620684747758949,
+    0.989169797218409
+   ],
+   "threshold": 0.8,
+   "passed": true
+  },
+  {
+   "task": "roles",
+   "metric": "precision",
+   "value": 1.0,
+   "ci95": [
+    0.9530621902878059,
+    1.0
+   ],
+   "threshold": 0.9,
+   "passed": true
+  },
+  {
+   "task": "roles",
+   "metric": "recall",
+   "value": 1.0,
+   "ci95": [
+    0.9530621902878059,
+    1.0
+   ],
+   "threshold": 0.85,
+   "passed": true
+  },
+  {
+   "task": "salary",
+   "metric": "accuracy",
+   "value": 1.0,
+   "ci95": [
+    0.9630065017930143,
+    1.0
+   ],
+   "threshold": 0.98,
+   "passed": true
+  },
+  {
+   "task": "provinces",
+   "metric": "accuracy",
+   "value": 0.99,
+   "ci95": [
+    0.9455138038212946,
+    0.9982325679358593
+   ],
+   "threshold": 0.95,
+   "passed": true
+  }
+ ],
+ "tasks": {
+  "skills": {
+   "n": 100,
+   "tp": 590,
+   "fp": 4,
+   "fn": 14,
+   "precision": 0.9932659932659933,
+   "recall": 0.9768211920529801,
+   "f1": 0.9849749582637729,
+   "ci95": {
+    "precision": [
+     0.9857590000902547,
+     0.9984802431610942
+    ],
+    "recall": [
+     0.9620684747758949,
+     0.989169797218409
+    ],
+    "f1": [
+     0.9758198743695219,
+     0.9922347185676237
+    ]
+   },
+   "weighted": {
+    "precision": 0.9961525102127134,
+    "recall": 0.9750612158824687,
+    "f1": 0.9854940283278862
+   },
+   "exact_postings": 86,
+   "canonical_skills": 149,
+   "by_domain": {
+    "data_title": {
+     "n": 55,
+     "tp": 434,
+     "fp": 3,
+     "fn": 8,
+     "precision": 0.9931350114416476,
+     "recall": 0.9819004524886877,
+     "f1": 0.987485779294653,
+     "ci95": {
+      "precision": [
+       0.983957219251337,
+       1.0
+      ],
+      "recall": [
+       0.9664268585131894,
+       0.994594958840242
+      ],
+      "f1": [
+       0.9788126335724412,
+       0.9947369804637777
+      ]
+     },
+     "weighted": {
+      "precision": 0.9898158039078243,
+      "recall": 0.985649161585637,
+      "f1": 0.9877280886145784
+     },
+     "exact_postings": 46
+    },
+    "it_industry": {
+     "n": 45,
+     "tp": 156,
+     "fp": 1,
+     "fn": 6,
+     "precision": 0.9936305732484076,
+     "recall": 0.9629629629629629,
+     "f1": 0.9780564263322884,
+     "ci95": {
+      "precision": [
+       0.9776536312849162,
+       1.0
+      ],
+      "recall": [
+       0.9215686274509803,
+       0.9923076923076923
+      ],
+      "f1": [
+       0.9506172839506173,
+       0.9961389961389961
+      ]
+     },
+     "weighted": {
+      "precision": 0.9981394310202863,
+      "recall": 0.9718151810344802,
+      "f1": 0.9848014222448142
+     },
+     "exact_postings": 40
+    }
+   },
+   "macro": {
+    "min_support": 10,
+    "skills": 18,
+    "precision": 0.9888344226579522,
+    "recall": 0.9776709401709403,
+    "f1": 0.9826717458783598
+   },
+   "unmeasured": {
+    "extra_skill_labels": 65,
+    "postings_with_extra_skills": 33,
+    "share_of_all_skill_labels": 0.09715994020926756
+   }
+  },
+  "roles": {
+   "n": 150,
+   "correct": 150,
+   "accuracy": 1.0,
+   "accuracy_ci95": [
+    0.9750297556319235,
+    1.0
+   ],
+   "accuracy_weighted": 1.0,
+   "data_ai_exact": {
+    "tp": 78,
+    "predicted": 78,
+    "actual": 78,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "ci95": {
+     "precision": [
+      0.9530621902878059,
+      1.0
+     ],
+     "recall": [
+      0.9530621902878059,
+      1.0
+     ],
+     "f1": [
+      1.0,
+      1.0
+     ]
+    },
+    "weighted": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    }
+   },
+   "data_ai_binary": {
+    "tp": 78,
+    "predicted": 78,
+    "actual": 78,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "ci95": {
+     "precision": [
+      0.9530621902878059,
+      1.0
+     ],
+     "recall": [
+      0.9530621902878059,
+      1.0
+     ],
+     "f1": [
+      1.0,
+      1.0
+     ]
+    },
+    "weighted": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    }
+   },
+   "by_role": {
+    "Data Analyst": {
+     "tp": 17,
+     "predicted": 17,
+     "actual": 17,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "ci95": {
+      "precision": [
+       0.8156818649911483,
+       1.0
+      ],
+      "recall": [
+       0.8156818649911483,
+       1.0
+      ],
+      "f1": [
+       1.0,
+       1.0
+      ]
+     },
+     "weighted": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    },
+    "BI": {
+     "tp": 12,
+     "predicted": 12,
+     "actual": 12,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "ci95": {
+      "precision": [
+       0.7575059933447592,
+       1.0
+      ],
+      "recall": [
+       0.7575059933447592,
+       1.0
+      ],
+      "f1": [
+       1.0,
+       1.0
+      ]
+     },
+     "weighted": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    },
+    "Data Engineer": {
+     "tp": 13,
+     "predicted": 13,
+     "actual": 13,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "ci95": {
+      "precision": [
+       0.7719046276458016,
+       0.9999999999999999
+      ],
+      "recall": [
+       0.7719046276458016,
+       0.9999999999999999
+      ],
+      "f1": [
+       1.0,
+       1.0
+      ]
+     },
+     "weighted": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    },
+    "Data Scientist": {
+     "tp": 7,
+     "predicted": 7,
+     "actual": 7,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "ci95": {
+      "precision": [
+       0.6456695649333126,
+       1.0
+      ],
+      "recall": [
+       0.6456695649333126,
+       1.0
+      ],
+      "f1": [
+       1.0,
+       1.0
+      ]
+     },
+     "weighted": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    },
+    "AI/ML Engineer": {
+     "tp": 19,
+     "predicted": 19,
+     "actual": 19,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "ci95": {
+      "precision": [
+       0.8318207759473837,
+       1.0
+      ],
+      "recall": [
+       0.8318207759473837,
+       1.0
+      ],
+      "f1": [
+       1.0,
+       1.0
+      ]
+     },
+     "weighted": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    },
+    "Database Administrator": {
+     "tp": 10,
+     "predicted": 10,
+     "actual": 10,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "ci95": {
+      "precision": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "recall": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "f1": [
+       1.0,
+       1.0
+      ]
+     },
+     "weighted": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    },
+    "Khác": {
+     "tp": 72,
+     "predicted": 72,
+     "actual": 72,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "ci95": {
+      "precision": [
+       0.9493488274035422,
+       1.0
+      ],
+      "recall": [
+       0.9493488274035422,
+       1.0
+      ],
+      "f1": [
+       1.0,
+       1.0
+      ]
+     },
+     "weighted": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     }
+    }
+   },
+   "confusion": [
+    [
+     17,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     12,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     13,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     7,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     19,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     72
+    ]
+   ]
+  },
+  "salary": {
+   "n": 100,
+   "correct": 100,
+   "accuracy": 1.0,
+   "ci95": [
+    0.9630065017930143,
+    1.0
+   ],
+   "weighted": 1.0,
+   "status_only": {
+    "correct": 100,
+    "accuracy": 1.0,
+    "ci95": [
+     0.9630065017930143,
+     1.0
+    ],
+    "weighted": 1.0
+   },
+   "wrong_by_field": {
+    "min": 0,
+    "max": 0,
+    "currency": 0,
+    "period": 0,
+    "is_one_sided": 0,
+    "status": 0
+   }
+  },
+  "provinces": {
+   "n": 100,
+   "correct": 99,
+   "accuracy": 0.99,
+   "ci95": [
+    0.9455138038212946,
+    0.9982325679358593
+   ],
+   "weighted": 0.9954423988064987,
+   "with_old_provinces": {
+    "correct": 99,
+    "accuracy": 0.99,
+    "ci95": [
+     0.9455138038212946,
+     0.9982325679358593
+    ],
+    "weighted": 0.9954423988064987
+   }
+  }
+ },
+ "review": {
+  "roles": null,
+  "skills": null
+ },
+ "error_counts": {
+  "skills": 18,
+  "roles": 0,
+  "salary": 0,
+  "provinces": 1
+ }
+}

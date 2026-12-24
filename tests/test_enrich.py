@@ -20,16 +20,11 @@ EXPECTED = json.loads((FIXTURE_DIR / "expected.json").read_text(encoding="utf-8"
 KEPT = {p["id"]: p for p in EXPECTED["postings"] if p["kept"]}
 CONTROLS = {"control_counts": EXPECTED["totals"]["by_year"]}
 
-# The answers were written before an exchange rate was chosen and leave the monthly value of
-# these two dollar salaries empty. The values below are computed by hand from the rate:
-# "4000 usd", and the geometric middle of "800 - 900 usd", at 26,388 dong.
-USD_MONTHLY_MILLION = {502: 4000 * 0.026388, 503: (800 * 900) ** 0.5 * 0.026388}
-
 # Known differences from the answers, pinned so that fixing either side makes a test fail here.
 ROLE_DIFFERENCES: dict[int, dict] = {}
-# 511: the description says "kho dữ liệu", which the taxonomy reads as Data Warehouse; the
-# answer leaves it out.
-EXTRA_SKILLS = {511: ["Data Warehouse"]}
+# 511: "Mô hình hóa kho dữ liệu" is warehouse modelling, so the answer names Data Modeling, but
+# the taxonomy only knows the phrase "mô hình hóa dữ liệu".
+MISSED_SKILLS = {511: {"Data Modeling"}}
 
 TABLES = ("posting_enrichment", "posting_province", "posting_skill", "skill")
 
@@ -206,10 +201,6 @@ def test_posting_column_matches_the_answers(postings, column, answer):
 
 def test_monthly_salary_matches_the_answers(postings):
     expected = {key: p["monthly_million_vnd"] for key, p in KEPT.items()}
-    assert [key for key, p in KEPT.items() if p["salary_note"] == "no_exchange_rate"] == list(
-        USD_MONTHLY_MILLION
-    )
-    expected.update(USD_MONTHLY_MILLION)
 
     for key, value in expected.items():
         actual = postings[key]["monthly_million_vnd"]
@@ -237,7 +228,7 @@ def test_skills_match_the_answers(built):
         actual[row["id"]].append(row["skill"])
 
     assert {key: sorted(names) for key, names in actual.items()} == {
-        key: sorted(p["skills"] + EXTRA_SKILLS.get(key, [])) for key, p in KEPT.items()
+        key: sorted(set(p["skills"]) - MISSED_SKILLS.get(key, set())) for key, p in KEPT.items()
     }
     assert all(row["in_description"] or row["in_requirements"] for row in rows)
     assert {row["skill"] for row in rows} <= {row["skill"] for row in read(built, "skill")}

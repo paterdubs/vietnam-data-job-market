@@ -40,7 +40,7 @@ Tin bị loại vì trùng chỉ có `id`, `year`, `source_group`, `kept: false`
 | `salary.is_one_sided` | `true` khi chỉ có một đầu |
 | `salary.status` | `ok`, `not_disclosed`, `negotiable`, `implausible`, `unparsed` |
 | `monthly_million_vnd` | triệu VND/tháng, làm tròn 4 chữ số (so với sai số 0,001); `null` nếu không tính được |
-| `salary_note` | `no_exchange_rate` cho lương USD, còn lại `null` |
+| `salary_note` | luôn `null`; trường dành cho ghi chú khi không quy đổi được |
 | `provinces` | danh sách `{province, weight, old_provinces}`; tên tỉnh mới theo bảng 34 tỉnh, hoặc `unknown`; `weight` làm tròn 6 chữ số, tổng mỗi tin bằng 1 |
 | `experience.min`, `experience.max` | năm; `null` nghĩa là không giới hạn hoặc không biết |
 | `is_entry_level`, `is_tech`, `in_trend_scope`, `in_current_scope` | đúng/sai |
@@ -61,7 +61,7 @@ Thiết kế chưa định nghĩa đủ những điểm sau. Bộ phân tích v�
 5. Đầu bằng 0 trong khoảng nghĩa là thiếu: `0 - 3.000.000 VND` chỉ có `max`, `50.000.000 - 0 VND` chỉ có `min`.
 6. `implausible` (J8) chỉ xét lương VND theo tháng: `max > 200 triệu`, `max < 1 triệu`, hoặc `min > max`. Đúng 200 triệu và đúng 1 triệu vẫn là `ok`. Giữ nguyên `min`, `max`; `monthly_million_vnd` là `null`. Với lương một đầu chỉ xét đầu đang có.
 7. `monthly_million_vnd` chỉ có khi `status = ok`, VND, theo tháng, đủ hai đầu.
-8. Chưa có tỷ giá USD nên lương USD để `monthly_million_vnd = null`. Khi `config.py` có tỷ giá, cập nhật tin 502 và 503.
+8. Lương USD quy đổi bằng tỷ giá cố định `USD_TO_VND = 26.388` đồng trong `config.py`, rồi lấy trung bình nhân của `min` và `max`. Tin 502: `4000 × 26.388` = 105.552.000 đồng = 105,552 triệu. Tin 503: `sqrt(800 × 900)` = 848,5281 đô la; `× 26.388` = 22,391 triệu. Đổi tỷ giá thì tính lại hai tin này.
 
 ### Địa điểm
 
@@ -139,8 +139,8 @@ Thiết kế chưa định nghĩa đủ những điểm sau. Bộ phân tích v�
 | id | Bẫy | Vì sao đáp án là vậy |
 |---|---|---|
 | 501 | J2, J11, J14 | Địa chỉ lặp cùng một tỉnh, trọng số 1. `R` đứng riêng là kỹ năng. Data/AI thuộc nhóm A, nằm trong cả hai phạm vi |
-| 502 | J1, J2, J5, J14 | USD một số: nhóm C, không quy đổi. `AI` viết hoa trong yêu cầu là kỹ năng. `Trên 3 Năm` là (3, null) |
-| 503 | J5, J9 | Khoảng USD; thực tập và `Không` kinh nghiệm |
+| 502 | J1, J2, J5, J14 | USD một số: nhóm C, quy đổi 105,552 triệu. `AI` viết hoa trong yêu cầu là kỹ năng. `Trên 3 Năm` là (3, null) |
+| 503 | J5, J9 | Khoảng USD quy đổi 22,391 triệu; thực tập và `Không` kinh nghiệm |
 | 504 | J5 | Lương tuần: `ok` nhưng không quy ra tháng |
 | 505 | J5, J12 | Lương giờ. `Cầu Giấy, Hà Nội` |
 | 506 | J5, J9 (âm), J11 | `Trên 9 triệu` chỉ có `min`. Tiêu đề ghép là `BI`. `1 - 2 năm` thì câu nhận người mới không đổi kết quả |
@@ -148,7 +148,7 @@ Thiết kế chưa định nghĩa đủ những điểm sau. Bộ phân tích v�
 | 508 | J1, J5 | `0 - 3.000.000 VND` không khớp mẫu nhóm A nên là C, một đầu |
 | 509 | J13 | Business Analyst là `Khác` nhưng vẫn là tin công nghệ nhờ ngành |
 | 510 | J13 | Nhập liệu không phải nghề Data |
-| 511 | J1, J5 | Không có khoảng trắng quanh dấu gạch nên là nhóm C nhưng vẫn đọc được. Tiêu đề ghép là `Data Engineer` |
+| 511 | J1, J5 | Không có khoảng trắng quanh dấu gạch nên là nhóm C nhưng vẫn đọc được. Tiêu đề ghép là `Data Engineer`. `Mô hình hóa kho dữ liệu` là `Data Warehouse` và `Data Modeling` |
 | 512 | J5, J12 | Nhóm B. `Biên Hòa` suy ra Đồng Nai |
 
 ### 2026
