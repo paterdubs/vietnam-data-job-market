@@ -11,6 +11,8 @@ QUICK_SKILLS = 12
 # The first suggestion counts as settled when every sample profile kept it at least this often.
 STABLE_SHARE = 0.8
 NEARLY_ALL = 0.9
+# Below this share after all the steps, the page says that three skills are not enough.
+FEW_REACHED = 0.1
 FITS = "“Đáp ứng” một tin = bạn có ít nhất 60% kỹ năng mà tin đó nhắc tới."
 
 
@@ -47,11 +49,14 @@ def skill_picker(role: str) -> list[str]:
     )
 
 
-def stability(role: str) -> float | None:
-    """Lowest share, over the sample profiles, of resamples keeping the first suggestion."""
+def stability(role: str, column: str = "share_same_first") -> float | None:
+    """Lowest share, over the sample profiles, of resamples keeping the first suggestion.
+
+    With ``share_same_set``, of resamples keeping all three skills.
+    """
     frame = data.table("roadmap_stability")
     rows = frame[frame["role"] == role]
-    return None if rows.empty else float(rows["share_same_first"].min())
+    return None if rows.empty else float(rows[column].min())
 
 
 def is_settled(role: str) -> bool:
@@ -89,6 +94,12 @@ def answer(role: str, result: roadmap.Roadmap) -> None:
     detail = f"{FITS} Đây là mô phỏng trên tin tuyển dụng, **không phải xác suất trúng tuyển**."
     if not is_settled(role):
         detail += f" Với {role}, hãy coi đây là **một trong vài lựa chọn gần ngang nhau**."
+    reached = result.steps[-1].matches_after
+    if len(result.steps) == roadmap.STEPS and reached < FEW_REACHED * result.n_postings:
+        detail += (
+            " Ba kỹ năng **chưa đủ** cho nghề này vì tin thường đòi nhiều kỹ năng hơn. Đây là "
+            "những kỹ năng nên đi trước; số tin tăng dần khi bạn học tiếp."
+        )
     layout.path_answer(
         [(step.skill, step_note(step)) for step in result.steps],
         f"Đáp ứng {fmt.count(result.steps[-1].matches_after)}/{total} tin {role} sau "
@@ -107,6 +118,11 @@ def steps_figure(role: str, result: roadmap.Roadmap) -> None:
     st.markdown(
         "Ba kỹ năng là **một đường nối tiếp**, không phải ba lựa chọn: bước sau được chọn khi "
         "bạn đã có bước trước."
+    )
+    st.markdown(
+        "Mỗi bước chọn kỹ năng mở thêm nhiều tin nhất, nếu mở được ít nhất "
+        f"{fmt.pct(roadmap.MIN_GAIN_SHARE, 0)} số tin được xét. Ít hơn thế thì chỉ vài tin "
+        "quyết định, nên chọn kỹ năng đưa bạn đến gần ngưỡng 60% ở nhiều tin nhất."
     )
     if any(step.new_matches == 0 for step in result.steps):
         st.markdown(
@@ -149,10 +165,11 @@ def limits(role: str) -> None:
             if is_settled(role)
             else f"**Gợi ý cho {role} chưa vững.**"
         )
+        whole = stability(role, "share_same_set")
         st.markdown(
             f"{lead} Chúng tôi thử lấy mẫu lại tin nhiều lần với 5 hồ sơ mẫu (có thể khác hồ sơ "
-            f"của bạn): hồ sơ kém ổn định nhất giữ nguyên kỹ năng đầu tiên ở {fmt.pct(lowest, 0)} "
-            "số lần."
+            f"của bạn). Ở mức thấp nhất, kỹ năng đầu tiên giữ nguyên {fmt.pct(lowest, 0)} số "
+            f"lần, còn cả ba kỹ năng giữ nguyên {fmt.pct(whole, 0)} số lần."
         )
     st.markdown(
         "- Tin viết “Power BI hoặc Tableau” bị tính như cần **cả hai**. Nếu bạn đã có một công "

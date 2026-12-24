@@ -1,50 +1,50 @@
 {
   "baseline": {
     "cases": 25,
-    "equal": 7,
+    "equal": 17,
     "matches_best_triple": 1032,
     "matches_popular": 739,
-    "matches_roadmap": 1004,
-    "popular_more": 2,
-    "roadmap_more": 16,
-    "same_first": 13,
-    "same_set": 4
+    "matches_roadmap": 912,
+    "popular_more": 0,
+    "roadmap_more": 8,
+    "same_first": 18,
+    "same_set": 13
   },
   "by_role": {
     "AI/ML Engineer": {
-      "bootstrap_first_max": 0.993,
-      "bootstrap_first_min": 0.465,
-      "cases": 40,
-      "same_first": 33,
-      "same_set": 10
+      "bootstrap_first_max": 1.0,
+      "bootstrap_first_min": 0.989,
+      "cases": 55,
+      "same_first": 54,
+      "same_set": 41
     },
     "Data Analyst": {
       "bootstrap_first_max": 1.0,
-      "bootstrap_first_min": 0.843,
-      "cases": 40,
-      "same_first": 33,
-      "same_set": 30
+      "bootstrap_first_min": 0.838,
+      "cases": 55,
+      "same_first": 44,
+      "same_set": 44
     },
     "Data Engineer": {
-      "bootstrap_first_max": 0.954,
-      "bootstrap_first_min": 0.259,
-      "cases": 35,
-      "same_first": 20,
-      "same_set": 3
+      "bootstrap_first_max": 0.98,
+      "bootstrap_first_min": 0.954,
+      "cases": 50,
+      "same_first": 45,
+      "same_set": 36
     },
     "Data Scientist": {
-      "bootstrap_first_max": 0.86,
+      "bootstrap_first_max": 0.994,
       "bootstrap_first_min": 0.551,
-      "cases": 30,
-      "same_first": 18,
-      "same_set": 13
+      "cases": 45,
+      "same_first": 33,
+      "same_set": 38
     },
     "Tất cả Data/AI": {
-      "bootstrap_first_max": 0.999,
-      "bootstrap_first_min": 0.666,
-      "cases": 40,
-      "same_first": 31,
-      "same_set": 28
+      "bootstrap_first_max": 1.0,
+      "bootstrap_first_min": 0.539,
+      "cases": 55,
+      "same_first": 38,
+      "same_set": 39
     }
   },
   "counts": {
@@ -87,8 +87,8 @@
   "scenarios": {
     "count_generic": {
       "cases": 25,
-      "same_first": 16,
-      "same_set": 13
+      "same_first": 21,
+      "same_set": 24
     },
     "drop_C": {
       "cases": 15,
@@ -98,39 +98,54 @@
     "entry_only": {
       "cases": 20,
       "same_first": 15,
-      "same_set": 7
+      "same_set": 9
+    },
+    "min_gain_0": {
+      "cases": 25,
+      "same_first": 19,
+      "same_set": 10
+    },
+    "min_gain_10": {
+      "cases": 25,
+      "same_first": 23,
+      "same_set": 24
+    },
+    "min_gain_3": {
+      "cases": 25,
+      "same_first": 22,
+      "same_set": 21
     },
     "min_skills_2": {
       "cases": 25,
-      "same_first": 19,
-      "same_set": 19
+      "same_first": 22,
+      "same_set": 25
     },
     "min_skills_4": {
       "cases": 25,
       "same_first": 19,
-      "same_set": 15
+      "same_set": 23
     },
     "only_2026": {
       "cases": 25,
-      "same_first": 17,
-      "same_set": 12
+      "same_first": 20,
+      "same_set": 18
     },
     "threshold_50": {
       "cases": 25,
-      "same_first": 19,
-      "same_set": 6
+      "same_first": 21,
+      "same_set": 18
     },
     "threshold_70": {
       "cases": 25,
-      "same_first": 21,
-      "same_set": 9
+      "same_first": 23,
+      "same_set": 23
     }
   },
   "stability": {
     "cases": 25,
-    "cases_at_least_80": 16,
-    "median_same_first": 0.915,
-    "min_same_first": 0.259,
+    "cases_at_least_80": 18,
+    "median_same_first": 0.968,
+    "min_same_first": 0.539,
     "replicates": 1000
   }
 }

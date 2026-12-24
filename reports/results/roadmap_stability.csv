@@ -1,26 +1,26 @@
 role,profile,n_postings,replicates,skill_1,share_same_first,share_same_set
-Tất cả Data/AI,none,833,1000,Python,0.981,0.681
-Tất cả Data/AI,excel,833,1000,SQL,0.93,0.666
-Tất cả Data/AI,excel_sql,833,1000,Power BI,0.999,0.981
-Tất cả Data/AI,python_sql,833,1000,Excel,0.898,0.994
-Tất cả Data/AI,sql_powerbi_excel,833,1000,Tableau,0.666,0.802
-Data Analyst,none,244,1000,SQL,0.993,1.0
-Data Analyst,excel,244,1000,SQL,0.961,0.843
+Tất cả Data/AI,none,833,1000,Python,0.981,0.749
+Tất cả Data/AI,excel,833,1000,Python,0.539,0.99
+Tất cả Data/AI,excel_sql,833,1000,Python,0.698,0.718
+Tất cả Data/AI,python_sql,833,1000,Power BI,0.749,0.687
+Tất cả Data/AI,sql_powerbi_excel,833,1000,Python,1.0,0.985
+Data Analyst,none,244,1000,SQL,0.993,0.997
+Data Analyst,excel,244,1000,SQL,0.968,0.838
 Data Analyst,excel_sql,244,1000,Power BI,1.0,0.945
-Data Analyst,python_sql,244,1000,Excel,0.915,0.991
-Data Analyst,sql_powerbi_excel,244,1000,Tableau,0.843,0.821
-Data Engineer,none,148,1000,SQL,0.954,0.288
-Data Engineer,excel,148,1000,SQL,0.954,0.288
-Data Engineer,excel_sql,148,1000,AWS,0.476,0.233
-Data Engineer,python_sql,148,1000,Azure,0.259,0.039
-Data Engineer,sql_powerbi_excel,148,1000,Python,0.56,0.113
-Data Scientist,none,85,1000,Machine Learning,0.618,0.274
-Data Scientist,excel,85,1000,Machine Learning,0.618,0.437
-Data Scientist,excel_sql,85,1000,Machine Learning,0.551,0.69
-Data Scientist,python_sql,85,1000,Machine Learning,0.86,0.397
-Data Scientist,sql_powerbi_excel,85,1000,Machine Learning,0.551,0.69
-AI/ML Engineer,none,322,1000,Python,0.989,0.265
-AI/ML Engineer,excel,322,1000,Python,0.992,0.19
-AI/ML Engineer,excel_sql,322,1000,Python,0.992,0.162
-AI/ML Engineer,python_sql,322,1000,Machine Learning,0.465,0.384
-AI/ML Engineer,sql_powerbi_excel,322,1000,Python,0.993,0.317
+Data Analyst,python_sql,244,1000,Excel,0.912,0.991
+Data Analyst,sql_powerbi_excel,244,1000,Tableau,0.838,0.818
+Data Engineer,none,148,1000,SQL,0.954,0.962
+Data Engineer,excel,148,1000,SQL,0.954,0.96
+Data Engineer,excel_sql,148,1000,Python,0.98,0.461
+Data Engineer,python_sql,148,1000,ETL,0.963,0.371
+Data Engineer,sql_powerbi_excel,148,1000,Python,0.98,0.531
+Data Scientist,none,85,1000,Machine Learning,0.618,0.673
+Data Scientist,excel,85,1000,Machine Learning,0.618,0.677
+Data Scientist,excel_sql,85,1000,Machine Learning,0.551,0.876
+Data Scientist,python_sql,85,1000,Machine Learning,0.994,0.489
+Data Scientist,sql_powerbi_excel,85,1000,Machine Learning,0.551,0.869
+AI/ML Engineer,none,322,1000,Python,0.989,0.558
+AI/ML Engineer,excel,322,1000,Python,0.992,0.556
+AI/ML Engineer,excel_sql,322,1000,Python,0.992,0.533
+AI/ML Engineer,python_sql,322,1000,Machine Learning,1.0,0.668
+AI/ML Engineer,sql_powerbi_excel,322,1000,Python,0.993,0.531

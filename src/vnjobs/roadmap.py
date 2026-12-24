@@ -6,14 +6,16 @@ step is the best single skill given the ones held and those of the earlier steps
 matters and the counts add up along the path. It is a count over advertisements, not a chance of
 being hired.
 
-Skills are ranked by, in order:
+A step is chosen by one of two rankings, depending on how much the best skill would open:
 
-1. postings that start to fit (``new_matches``);
-2. progress: every posting still not fitting that mentions the skill adds one over the number of
-   skills it is short of, so a posting one skill short counts more than one three short. This is
-   what decides when no single skill makes any posting fit, as for a user with no skills;
-3. postings mentioning the skill;
-4. the name, in alphabetical order.
+* at least ``min_gain_share`` of the postings considered: most postings that start to fit
+  (``new_matches``), then progress, mentions and name;
+* less than that: progress, then mentions and name. A handful of postings would otherwise decide
+  the step, so ``new_matches`` is left out of the ranking.
+
+Progress: every posting still not fitting that mentions the skill adds one over the number of
+skills it is short of, so a posting one skill short counts more than one three short. Names are
+compared alphabetically. A ``min_gain_share`` of 0 always ranks by ``new_matches`` first.
 
 Inputs are plain tables, so that they can come from an exported file:
 
@@ -45,6 +47,8 @@ THRESHOLD = 0.6
 MIN_SKILLS = 3
 MIN_POSTINGS = 30
 STEPS = 3
+# Share of the postings considered that the best skill must open for the openings to decide.
+MIN_GAIN_SHARE = 0.05
 
 # Status of a roadmap.
 OK = "ok"
@@ -160,15 +164,26 @@ def contributions(
 
 
 def best_skill(
-    gain: np.ndarray, progress: np.ndarray, mentions: np.ndarray, candidates: np.ndarray
-) -> int | None:
-    """Column of the best candidate from per-skill totals, or None if none helps."""
+    gain: np.ndarray,
+    progress: np.ndarray,
+    mentions: np.ndarray,
+    candidates: np.ndarray,
+    min_gain: float,
+) -> tuple[int, str] | None:
+    """Best candidate column from per-skill totals and why, or None if none helps.
+
+    ``min_gain`` is the number of postings the best candidate must open for openings to decide.
+    """
     useful = np.flatnonzero(candidates & ((gain > 0) | (progress > 0)))
     if not len(useful):
         return None
+    largest = gain[useful].max()
+    basis = NEW_MATCHES if largest > 0 and largest >= min_gain - _EPSILON else PROGRESS
     # lexsort takes the most significant key last. Rounding makes equal sums of fractions tie.
-    order = np.lexsort((useful, -mentions[useful], -np.round(progress[useful], 9), -gain[useful]))
-    return int(useful[order[0]])
+    keys = [useful, -mentions[useful], -np.round(progress[useful], 9)]
+    if basis == NEW_MATCHES:
+        keys.append(-gain[useful])
+    return int(useful[np.lexsort(keys)[0]]), basis
 
 
 def greedy_path(
@@ -177,18 +192,23 @@ def greedy_path(
     required: np.ndarray,
     weights: np.ndarray | None = None,
     steps: int = STEPS,
+    min_gain_share: float = MIN_GAIN_SHARE,
 ) -> list[Step]:
     """Up to ``steps`` skills, each the best one after those before it."""
+    if not 0 <= min_gain_share <= 1:
+        raise ValueError(f"min_gain_share must be in [0, 1], got {min_gain_share}")
     weights = np.ones(len(problem.matrix)) if weights is None else weights
+    min_gain = min_gain_share * weights.sum()
     have = have.copy()
     path: list[Step] = []
     for _ in range(steps):
         gain, progress, mentions = (
             weights @ part for part in contributions(problem.matrix, have, required)
         )
-        chosen = best_skill(gain, progress, mentions, problem.suggestible & ~have)
-        if chosen is None:
+        best = best_skill(gain, progress, mentions, problem.suggestible & ~have, min_gain)
+        if best is None:
             break
+        chosen, basis = best
         have[chosen] = True
         path.append(
             Step(
@@ -196,7 +216,7 @@ def greedy_path(
                 new_matches=int(gain[chosen]),
                 matches_after=matches(problem.matrix, have, required, weights),
                 mentions=int(mentions[chosen]),
-                basis=NEW_MATCHES if gain[chosen] > 0 else PROGRESS,
+                basis=basis,
             )
         )
     return path
@@ -220,6 +240,7 @@ def recommend(
     threshold: float = THRESHOLD,
     min_skills: int = MIN_SKILLS,
     count_generic: bool = False,
+    min_gain_share: float = MIN_GAIN_SHARE,
 ) -> Roadmap:
     """How many postings fit now, and the next skills to learn."""
     problem = build_problem(postings, catalog, role, entry_only, min_skills, count_generic)
@@ -228,7 +249,7 @@ def recommend(
     n = len(problem.matrix)
     if n < MIN_POSTINGS:
         return Roadmap(TOO_FEW_POSTINGS, n, None, ())
-    path = greedy_path(problem, have, required)
+    path = greedy_path(problem, have, required, min_gain_share=min_gain_share)
     status = OK if path else NOTHING_TO_ADD
     return Roadmap(status, n, matches(problem.matrix, have, required), tuple(path))
 

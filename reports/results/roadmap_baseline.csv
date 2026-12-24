@@ -1,26 +1,26 @@
 role,profile,n_postings,n_matched,roadmap,popular,same_first,same_set,matches_roadmap,matches_popular,matches_best_triple
-Tất cả Data/AI,none,833,0,Python > SQL > Excel,Python > SQL > Machine Learning,True,False,31,14,54
-Tất cả Data/AI,excel,833,0,SQL > Power BI > Tableau,Python > SQL > Machine Learning,False,False,79,40,79
-Tất cả Data/AI,excel_sql,833,16,Power BI > Tableau > Python,Python > Machine Learning > Power BI,False,False,113,83,113
-Tất cả Data/AI,python_sql,833,4,Excel > Power BI > Tableau,Machine Learning > Power BI > Deep Learning,False,False,113,41,113
-Tất cả Data/AI,sql_powerbi_excel,833,54,Tableau > Python > Data Warehouse,Python > Machine Learning > Deep Learning,False,False,136,90,136
+Tất cả Data/AI,none,833,0,Python > SQL > Power BI,Python > SQL > Machine Learning,True,False,25,14,54
+Tất cả Data/AI,excel,833,0,Python > SQL > Power BI,Python > SQL > Machine Learning,True,False,76,40,79
+Tất cả Data/AI,excel_sql,833,16,Python > Power BI > Machine Learning,Python > Machine Learning > Power BI,True,True,83,83,113
+Tất cả Data/AI,python_sql,833,4,Power BI > Excel > Machine Learning,Machine Learning > Power BI > Deep Learning,False,False,83,41,113
+Tất cả Data/AI,sql_powerbi_excel,833,54,Python > Machine Learning > Tableau,Python > Machine Learning > Deep Learning,True,False,123,90,136
 Data Analyst,none,244,0,SQL > Excel > Power BI,SQL > Power BI > Python,True,False,53,21,53
 Data Analyst,excel,244,0,SQL > Power BI > Tableau,SQL > Power BI > Python,True,False,74,68,74
 Data Analyst,excel_sql,244,16,Power BI > Tableau > Python,Power BI > Python > Tableau,True,True,100,100,100
 Data Analyst,python_sql,244,3,Excel > Power BI > Tableau,Power BI > Excel > Tableau,False,True,100,100,100
 Data Analyst,sql_powerbi_excel,244,53,Tableau > Python > Data Warehouse,Python > Tableau > Statistics,False,False,121,113,121
-Data Engineer,none,148,0,SQL > AWS > Data Modeling,SQL > Python > ETL,True,False,3,0,3
-Data Engineer,excel,148,0,SQL > AWS > Data Modeling,SQL > Python > ETL,True,False,3,0,3
-Data Engineer,excel_sql,148,0,AWS > Data Modeling > Oracle,Python > ETL > Data Warehouse,False,False,5,3,5
-Data Engineer,python_sql,148,0,Azure > Power BI > AWS,ETL > Data Warehouse > Spark,False,False,6,5,7
-Data Engineer,sql_powerbi_excel,148,0,Python > Spark > ETL,Python > ETL > Data Warehouse,True,False,7,6,7
-Data Scientist,none,85,0,Machine Learning > Statistics > Deep Learning,Python > Machine Learning > SQL,False,False,2,3,3
-Data Scientist,excel,85,0,Machine Learning > Python > Deep Learning,Python > Machine Learning > SQL,False,False,5,4,5
+Data Engineer,none,148,0,SQL > Python > ETL,SQL > Python > ETL,True,True,0,0,3
+Data Engineer,excel,148,0,SQL > Python > ETL,SQL > Python > ETL,True,True,0,0,3
+Data Engineer,excel_sql,148,0,Python > ETL > Data Warehouse,Python > ETL > Data Warehouse,True,True,3,3,5
+Data Engineer,python_sql,148,0,ETL > Data Warehouse > Spark,ETL > Data Warehouse > Spark,True,True,5,5,7
+Data Engineer,sql_powerbi_excel,148,0,Python > ETL > Data Warehouse,Python > ETL > Data Warehouse,True,True,6,6,7
+Data Scientist,none,85,0,Machine Learning > Python > SQL,Python > Machine Learning > SQL,False,True,3,3,3
+Data Scientist,excel,85,0,Machine Learning > Python > SQL,Python > Machine Learning > SQL,False,True,4,4,5
 Data Scientist,excel_sql,85,0,Machine Learning > Python > Statistics,Python > Machine Learning > Statistics,False,True,7,7,7
-Data Scientist,python_sql,85,0,Machine Learning > Statistics > LLM,Machine Learning > Statistics > R,True,False,9,8,9
+Data Scientist,python_sql,85,0,Machine Learning > Statistics > R,Machine Learning > Statistics > R,True,True,8,8,9
 Data Scientist,sql_powerbi_excel,85,0,Machine Learning > Python > Statistics,Python > Machine Learning > Statistics,False,True,7,7,7
 AI/ML Engineer,none,322,0,Python > Machine Learning > Deep Learning,Python > Machine Learning > PyTorch,True,False,5,5,5
 AI/ML Engineer,excel,322,0,Python > Machine Learning > Deep Learning,Python > Machine Learning > PyTorch,True,False,5,5,5
-AI/ML Engineer,excel_sql,322,0,Python > JavaScript > Machine Learning,Python > Machine Learning > PyTorch,True,False,4,5,6
+AI/ML Engineer,excel_sql,322,0,Python > Machine Learning > Deep Learning,Python > Machine Learning > PyTorch,True,False,5,5,6
 AI/ML Engineer,python_sql,322,1,Machine Learning > Deep Learning > PyTorch,Machine Learning > PyTorch > TensorFlow,True,False,11,6,11
-AI/ML Engineer,sql_powerbi_excel,322,0,Python > JavaScript > Machine Learning,Python > Machine Learning > PyTorch,True,False,5,5,6
+AI/ML Engineer,sql_powerbi_excel,322,0,Python > Machine Learning > Deep Learning,Python > Machine Learning > PyTorch,True,False,5,5,6

@@ -27,7 +27,7 @@ Nghề khác học khác:
 - Kỹ sư AI/ML (làm mô hình học máy): Python 84,8% (khoảng 79,7–89,7%), Machine Learning 70,6% (khoảng 63,1–78,2%), n = 296.
 - Data Engineer (xây đường ống dữ liệu): SQL 86,9% (khoảng 80,0–92,9%), Python 80,0% (khoảng 71,9–87,2%), ETL (chuyển và làm sạch dữ liệu) 69,2% (khoảng 60,3–78,3%), n = 130.
 
-Gợi ý thứ tự học cho hai nghề này kém ổn định. BI (làm báo cáo số liệu) và quản trị cơ sở dữ liệu quá ít tin.
+Ở hai nghề này, ba kỹ năng đầu đáp ứng rất ít tin. BI (làm báo cáo số liệu) và quản trị cơ sở dữ liệu quá ít tin.
 
 ## 2. Đã có Excel và SQL: học Power BI, rồi Tableau, rồi Python
 

@@ -1,0 +1,51 @@
+role,steps,rule,profiles,n_postings,matches,above_popular,equal_popular,below_popular
+Tất cả Data/AI,3,popular,46,833,1860,0,46,0
+Tất cả Data/AI,3,0%,46,833,3484,42,0,4
+Tất cả Data/AI,3,3%,46,833,3388,44,2,0
+Tất cả Data/AI,3,5%,46,833,3141,37,9,0
+Tất cả Data/AI,3,10%,46,833,2490,22,24,0
+Tất cả Data/AI,6,popular,46,833,3548,0,46,0
+Tất cả Data/AI,6,0%,46,833,7196,46,0,0
+Tất cả Data/AI,6,3%,46,833,7112,46,0,0
+Tất cả Data/AI,6,5%,46,833,7112,46,0,0
+Tất cả Data/AI,6,10%,46,833,7112,46,0,0
+Data Analyst,3,popular,46,244,2873,0,46,0
+Data Analyst,3,0%,46,244,3450,31,15,0
+Data Analyst,3,3%,46,244,3450,31,15,0
+Data Analyst,3,5%,46,244,3450,31,15,0
+Data Analyst,3,10%,46,244,3363,16,30,0
+Data Analyst,6,popular,46,244,6308,0,46,0
+Data Analyst,6,0%,46,244,6394,16,30,0
+Data Analyst,6,3%,46,244,6394,16,30,0
+Data Analyst,6,5%,46,244,6394,16,30,0
+Data Analyst,6,10%,46,244,6384,11,35,0
+Data Engineer,3,popular,46,148,148,0,46,0
+Data Engineer,3,0%,46,148,226,37,8,1
+Data Engineer,3,3%,46,148,154,2,44,0
+Data Engineer,3,5%,46,148,148,0,46,0
+Data Engineer,3,10%,46,148,148,0,46,0
+Data Engineer,6,popular,46,148,707,0,46,0
+Data Engineer,6,0%,46,148,751,26,8,12
+Data Engineer,6,3%,46,148,865,40,6,0
+Data Engineer,6,5%,46,148,832,27,19,0
+Data Engineer,6,10%,46,148,779,19,27,0
+Data Scientist,3,popular,46,85,231,0,46,0
+Data Scientist,3,0%,46,85,201,8,15,23
+Data Scientist,3,3%,46,85,234,3,43,0
+Data Scientist,3,5%,46,85,231,0,46,0
+Data Scientist,3,10%,46,85,231,0,46,0
+Data Scientist,6,popular,46,85,685,0,46,0
+Data Scientist,6,0%,46,85,619,15,0,31
+Data Scientist,6,3%,46,85,698,23,13,10
+Data Scientist,6,5%,46,85,828,14,32,0
+Data Scientist,6,10%,46,85,823,12,34,0
+AI/ML Engineer,3,popular,46,322,282,0,46,0
+AI/ML Engineer,3,0%,46,322,384,35,9,2
+AI/ML Engineer,3,3%,46,322,358,18,22,6
+AI/ML Engineer,3,5%,46,322,355,17,23,6
+AI/ML Engineer,3,10%,46,322,355,17,23,6
+AI/ML Engineer,6,popular,46,322,2342,0,46,0
+AI/ML Engineer,6,0%,46,322,2102,19,5,22
+AI/ML Engineer,6,3%,46,322,2501,39,2,5
+AI/ML Engineer,6,5%,46,322,2497,38,3,5
+AI/ML Engineer,6,10%,46,322,2400,14,32,0

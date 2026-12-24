@@ -102,6 +102,10 @@ def roadmap_claims() -> list[str]:
     first = row("roadmap_sensitivity.csv", **{**step, "profile": "none"})
 
     assert first["new_matches_1"] == "0", "the report calls SQL alone a stepping stone"
+    for role in ("Data Engineer", "AI/ML Engineer"):
+        other = row("roadmap_sensitivity.csv", role=role, profile="none", scenario="base")
+        few = int(other["matches_after_3"]) < 0.1 * int(other["n_postings"])
+        assert few, f"the report says three skills reach very few {role} postings"
     popular = start["popular"].replace(" > ", ", ")
     return [
         f"ở đây là {start['n_postings']} tin.",

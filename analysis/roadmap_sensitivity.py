@@ -35,7 +35,26 @@ SCENARIOS = {
     "min_skills_4": (None, {"min_skills": 4}),
     "count_generic": (None, {"count_generic": True}),
     "entry_only": (None, {"entry_only": True}),
+    "min_gain_0": (None, {"min_gain_share": 0.0}),
+    "min_gain_3": (None, {"min_gain_share": 0.03}),
+    "min_gain_10": (None, {"min_gain_share": 0.10}),
 }
+
+# A wider set for adding up outcomes: nothing, each of these skills, and every pair of them.
+_COMMON = (
+    "Python",
+    "SQL",
+    "Excel",
+    "Power BI",
+    "Tableau",
+    "Machine Learning",
+    "AWS",
+    "Java",
+    "C++",
+)
+WIDE_PROFILES = ((), *((skill,) for skill in _COMMON), *combinations(_COMMON, 2))
+HORIZONS = (3, 6)
+LEVELS = (0.0, 0.03, roadmap.MIN_GAIN_SHARE, 0.10)
 
 
 def load() -> tuple[pd.DataFrame, pd.DataFrame]:
@@ -174,6 +193,57 @@ def baseline(postings, catalog, roles) -> list[dict]:
     return rows
 
 
+def most_mentioned(problem, have, steps: int) -> np.ndarray:
+    """The baseline: what is held plus the ``steps`` most mentioned skills not yet held."""
+    ranked = np.lexsort((np.arange(len(problem.names)), -problem.matrix.sum(axis=0)))
+    chosen = [i for i in ranked if problem.suggestible[i] and not have[i]][:steps]
+    with_chosen = have.copy()
+    with_chosen[chosen] = True
+    return with_chosen
+
+
+def horizons(postings, catalog, roles) -> list[dict]:
+    """Postings fitting after 3 and 6 steps, added up over the wide set of profiles."""
+    rows = []
+    for role in roles:
+        problem = roadmap.build_problem(postings, catalog, role)
+        required = roadmap.required_counts(problem.matrix.sum(axis=1), roadmap.THRESHOLD)
+        for steps in HORIZONS:
+            totals: dict[str, list[int]] = {}
+            for held in WIDE_PROFILES:
+                have = roadmap.held_mask(problem, catalog, held)
+                popular = most_mentioned(problem, have, steps)
+                totals.setdefault("popular", []).append(
+                    roadmap.matches(problem.matrix, popular, required)
+                )
+                for level in LEVELS:
+                    path = roadmap.greedy_path(
+                        problem, have, required, steps=steps, min_gain_share=level
+                    )
+                    reached = (
+                        path[-1].matches_after
+                        if path
+                        else roadmap.matches(problem.matrix, have, required)
+                    )
+                    totals.setdefault(f"{level:.0%}", []).append(reached)
+            for rule, reached in totals.items():
+                against = np.subtract(reached, totals["popular"])
+                rows.append(
+                    {
+                        "role": role or ALL_ROLES,
+                        "steps": steps,
+                        "rule": rule,
+                        "profiles": len(reached),
+                        "n_postings": len(problem.matrix),
+                        "matches": sum(reached),
+                        "above_popular": int((against > 0).sum()),
+                        "equal_popular": int((against == 0).sum()),
+                        "below_popular": int((against < 0).sum()),
+                    }
+                )
+    return rows
+
+
 def summary(postings, catalog, sensitivity_rows, stability_rows, baseline_rows) -> dict:
     counts = {}
     for role in (None, *roadmap.ROLES):
@@ -256,6 +326,7 @@ def main() -> None:
     common.write_csv(results / "roadmap_sensitivity.csv", sensitivity_rows)
     common.write_csv(results / "roadmap_stability.csv", stability_rows)
     common.write_csv(results / "roadmap_baseline.csv", baseline_rows)
+    common.write_csv(results / "roadmap_horizons.csv", horizons(postings, catalog, roles))
     common.write_json(
         results / "roadmap_summary.json",
         summary(postings, catalog, sensitivity_rows, stability_rows, baseline_rows),

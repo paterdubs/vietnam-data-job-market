@@ -125,16 +125,29 @@ def test_role_with_few_postings_gets_no_suggestion(role):
 
 @pytest.mark.parametrize(
     ("role", "settled"),
-    [("Data Analyst", True), ("Data Engineer", False), ("AI/ML Engineer", False)],
+    [
+        ("Data Analyst", True),
+        ("Data Engineer", True),
+        ("Data Scientist", False),
+        ("AI/ML Engineer", True),
+    ],
 )
 def test_certainty_is_stated_per_role(role, settled):
     shown = text_of(open_roadmap(**{"vi-tri": role}))
 
     stability = pd.read_csv(config.RESULTS_DIR / "roadmap_stability.csv", encoding="utf-8")
-    lowest = stability.loc[stability["role"] == role, "share_same_first"].min()
-    assert f"ở {vn(lowest * 100, 0)}% số lần" in shown
+    lowest = stability[stability["role"] == role].min(numeric_only=True)
+    assert f"kỹ năng đầu tiên giữ nguyên {vn(lowest['share_same_first'] * 100, 0)}% số" in shown
+    assert f"cả ba kỹ năng giữ nguyên {vn(lowest['share_same_set'] * 100, 0)}% số" in shown
     assert ("gần ngang nhau" in shown) is not settled
     assert "Power BI hoặc Tableau" in shown
+
+
+@pytest.mark.parametrize(("role", "warned"), [("Data Analyst", False), ("Data Engineer", True)])
+def test_page_says_when_three_skills_are_not_enough(role, warned):
+    shown = text_of(open_roadmap(**{"vi-tri": role, "co": ["SQL", "Excel"]}))
+
+    assert ("Ba kỹ năng **chưa đủ**" in shown) is warned
 
 
 def test_every_skill_held_leaves_nothing_to_add():

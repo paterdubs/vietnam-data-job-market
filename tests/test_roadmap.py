@@ -56,6 +56,62 @@ def test_new_matches_outrank_progress():
     assert (first.skill, first.new_matches, first.basis) == ("SQL", 4, "new_matches")
 
 
+def rare_opening(openings: int) -> pd.DataFrame:
+    """40 postings; with Excel held, R or Tableau open ``openings`` of them, the rest none."""
+    return table(
+        (openings, ["Excel", "R", "Tableau"]), (40 - openings, ["Power BI", "Python", "SQL"])
+    )
+
+
+def test_openings_decide_from_five_percent_on():
+    # 2 of 40 is exactly 5%. R and Tableau tie on everything but the name.
+    first = roadmap.recommend(rare_opening(2), CATALOG, ["Excel"]).steps[0]
+
+    assert (first.skill, first.new_matches, first.basis) == ("R", 2, "new_matches")
+
+
+def test_a_single_posting_does_not_decide_a_step():
+    # 1 of 40 is 2.5%. Progress: R 1, Power BI 39/2 = 19.5 (tied with Python and SQL; name).
+    first = roadmap.recommend(rare_opening(1), CATALOG, ["Excel"]).steps[0]
+
+    assert (first.skill, first.new_matches, first.basis) == ("Power BI", 0, "progress")
+
+
+def test_a_level_of_zero_lets_one_posting_decide():
+    first = roadmap.recommend(rare_opening(1), CATALOG, ["Excel"], min_gain_share=0).steps[0]
+
+    assert (first.skill, first.new_matches, first.basis) == ("R", 1, "new_matches")
+
+
+def test_below_the_level_openings_are_ignored_but_still_counted():
+    # 40 postings, Excel held: Power BI and SQL each open the last one (2.5%). Progress: Power BI
+    # 39/2 + 1 = 20.5, SQL 1. Power BI is chosen for its progress and still opens that posting.
+    postings = table((39, ["Power BI", "Python", "Tableau"]), (1, ["Excel", "Power BI", "SQL"]))
+    first = roadmap.recommend(postings, CATALOG, ["Excel"]).steps[0]
+
+    assert (first.skill, first.new_matches, first.matches_after, first.basis) == (
+        "Power BI",
+        1,
+        1,
+        "progress",
+    )
+
+
+def test_the_level_is_a_share_of_the_resampled_weight():
+    # Two distinct postings drawn 2 and 38 times: 5% of 40. Drawn 1 and 39 times: 2.5%.
+    problem = roadmap.build_problem(
+        table((1, ["Excel", "R", "Tableau"]), (1, ["Power BI", "Python", "SQL"])), CATALOG
+    )
+    required = roadmap.required_counts(problem.matrix.sum(axis=1), 0.6)
+    have = roadmap.held_mask(problem, CATALOG, ["Excel"])
+
+    at = roadmap.greedy_path(problem, have, required, weights=np.array([2.0, 38.0]))[0]
+    below = roadmap.greedy_path(problem, have, required, weights=np.array([1.0, 39.0]))[0]
+
+    assert (at.skill, at.basis) == ("R", "new_matches")
+    assert (below.skill, below.basis) == ("Power BI", "progress")
+
+
 def test_exactly_sixty_percent_fits():
     five = ["Excel", "Power BI", "Python", "SQL", "Tableau"]
     postings = table((30, five))
@@ -112,7 +168,8 @@ def test_user_with_nearly_everything():
 
     one_left = roadmap.recommend(postings, CATALOG, ["Excel", "SQL", "R", "Python"])
     assert one_left.n_matched == 30
-    assert steps(one_left) == [("Power BI", 1, 31, 1, "new_matches")]
+    # One posting of 31 is under 5%: the step is chosen by progress and still opens it.
+    assert steps(one_left) == [("Power BI", 1, 31, 1, "progress")]
 
     everything = [s for s in CATALOG.skill]
     done = roadmap.recommend(postings, CATALOG, everything)
@@ -140,6 +197,7 @@ def test_role_and_entry_filters():
         ({"role": "Tester"}, "unknown role"),
         ({"threshold": 0}, "threshold"),
         ({"min_skills": 0}, "min_skills"),
+        ({"min_gain_share": 1.5}, "min_gain_share"),
     ],
 )
 def test_bad_arguments_are_rejected(arguments, message):
@@ -223,35 +281,61 @@ def test_notes_quote_the_saved_results():
     scenario, compared = summary["scenarios"], summary["baseline"]
     analyst = by_role["Data Analyst"]
     considered = counts["Data Analyst"]["considered"]
+    horizons = {
+        (r["role"], r["steps"], r["rule"]): int(r["matches"])
+        for r in csv.DictReader(_read("roadmap_horizons.csv").splitlines())
+    }
+    old_total = sum(
+        int(r["matches_after_3"].split(".")[0]) for r in rows if r["scenario"] == "min_gain_0"
+    )
 
     def same(name, key="same_first"):
         return f"{scenario[name][key]}/{scenario[name]['cases']}"
 
-    expected = [
+    def lowest(role):
+        return _percent(by_role[role]["bootstrap_first_min"])
+
+    table = [
+        "| "
+        + " | ".join(
+            [role]
+            + [
+                _thousands(horizons[role, steps, rule])
+                for steps in ("3", "6")
+                for rule in ("5%", "0%", "popular")
+            ]
+        )
+        + " |"
+        for role in by_role
+    ]
+    expected = table + [
         f"từ {considered} thành {cell('Data Analyst', 'none', 'count_generic')['n_postings']}",
         f"giữ nguyên ở {same('count_generic')} trường hợp",
         f"BI có {counts['BI']['considered']} tin",
         f"Database Administrator có {counts['Database Administrator']['considered']} tin",
+        f"Data Engineer được {horizons['Data Engineer', '6', '3%']} "
+        f"(5%: {horizons['Data Engineer', '6', '5%']})",
+        f"Data Scientist chỉ {horizons['Data Scientist', '6', '3%']} "
+        f"(5%: {horizons['Data Scientist', '6', '5%']})",
         f"{considered} tin xét được trên {counts['Data Analyst']['postings']}",
-        f"từ {_percent(analyst['bootstrap_first_min'])} đến "
-        f"{_percent(analyst['bootstrap_first_max'])}",
-        f"{analyst['same_first']}/{analyst['cases']} trường hợp",
-        f"giữ nguyên {_percent(by_role['Data Engineer']['bootstrap_first_min'])}",
-        f"thấp nhất {_percent(by_role['Data Scientist']['bootstrap_first_min'])}",
-        f"thấp nhất {_percent(by_role['AI/ML Engineer']['bootstrap_first_min'])}",
+        f"từ {lowest('Data Analyst')} đến {_percent(analyst['bootstrap_first_max'])}",
+        f"{analyst['same_first']}/{analyst['cases']} trường hợp độ nhạy",
+        f"Data Engineer (thấp nhất {lowest('Data Engineer')})",
+        f"AI/ML Engineer (thấp nhất {lowest('AI/ML Engineer')})",
+        f"chỉ giữ nguyên {lowest('Data Scientist')}",
         f"50% giữ nguyên bộ ba ở {same('threshold_50', 'same_set')} trường hợp",
         f"70% ở {same('threshold_70', 'same_set')}",
+        f"0% chỉ giữ {same('min_gain_0', 'same_set')}; sang 3% giữ "
+        f"{same('min_gain_3', 'same_set')}, sang 10% giữ {same('min_gain_10', 'same_set')}",
         f"xét được còn {cell('Data Analyst', 'none', 'drop_C')['n_postings']}",
         f"ở {same('drop_C')} trường hợp còn đủ tin",
-        f"Chỉ lấy 2026: {same('only_2026')}",
-        f"ở {same('min_skills_2')} và {same('min_skills_4')}",
-        f"đầu tiên {compared['same_first']} lần và cùng bộ ba {compared['same_set']} lần",
+        f"chỉ lấy 2026: {same('only_2026')}",
+        f"{same('min_skills_2')} và {same('min_skills_4')}",
+        f"đầu tiên {compared['same_first']} lần, cùng bộ ba {compared['same_set']} lần",
         f"ở {compared['roadmap_more']} trường hợp, bằng ở {compared['equal']}, "
         f"kém ở {compared['popular_more']}",
-        f"({base('Data Analyst', 'none')['matches_roadmap']} so với "
-        f"{base('Data Analyst', 'none')['matches_popular']} tin)",
-        f"bằng nhau ({base('Data Analyst', 'excel_sql')['matches_roadmap']} tin)",
-        f"đạt {_thousands(compared['matches_roadmap'])} lượt tin phù hợp, thử mọi bộ ba đạt "
+        f"đạt {_thousands(compared['matches_roadmap'])} lượt tin phù hợp; luật cũ đạt "
+        f"{_thousands(old_total)}; thử mọi bộ ba đạt "
         f"{_thousands(compared['matches_best_triple'])}",
         f"({base('Tất cả Data/AI', 'none')['matches_roadmap']} so với "
         f"{base('Tất cả Data/AI', 'none')['matches_best_triple']} tin)",
@@ -275,3 +359,15 @@ def test_notes_statements_about_the_first_skill():
     others = {r["scenario"] for r in analyst if r["profile"] == "excel_sql"
               and r["skill_1"] != "Power BI"}  # fmt: skip
     assert others == {"drop_C"}
+
+
+def test_notes_statements_about_the_levels():
+    rows = list(csv.DictReader(_read("roadmap_horizons.csv").splitlines()))
+    total = {(r["role"], r["steps"], r["rule"]): int(r["matches"]) for r in rows}
+    cells = {(role, steps) for role, steps, _ in total}
+
+    assert all(total[role, "3", "3%"] >= total[role, "3", "5%"] for role, _ in cells)
+    assert all(total[*cell, "10%"] <= total[*cell, "5%"] for cell in cells)
+    for role in ("Data Engineer", "Data Scientist"):
+        (row,) = [r for r in rows if (r["role"], r["steps"], r["rule"]) == (role, "3", "5%")]
+        assert row["equal_popular"] == row["profiles"]
