@@ -1,0 +1,975 @@
+# Canonical hard skills and how a posting may spell them.
+#
+# aliases   matched regardless of case. A space in an alias also matches a hyphen or nothing,
+#           so "power bi" covers "PowerBI" and "Power-BI".
+# exact     matched with this exact capitalisation.
+# when      conditional spellings. Each block may hold:
+#             aliases / exact   spellings the block covers
+#             also              further skills named by the same words
+#             reject_before     regex on the text just before the match (anchor it with $)
+#             reject_after      regex on the text just after the match (anchor it with ^)
+#             reject_near       regex anywhere close to the match
+#             listed            accept when listed next to a skill of one of these groups
+#             before/after/near accept when the regex matches there
+#           A block with listed/before/after/near needs at least one of them to hold.
+# versioned a version number may be glued to the name ("Java8").
+# field     also the name of a field of study; not counted when a degree clause names it.
+# generic   too broad to be a learning recommendation on its own.
+# yes / no  examples; every one of them is a test case.
+
+ignore:
+  - github copilot
+
+skills:
+  # ---- programming languages ----
+  Python:
+    group: language
+    aliases: [python]
+    when:
+      - aliases: [pyspark]
+        also: [Spark]
+    versioned: true
+    "yes": ["Thành thạo Python3", "Viết job bằng PySpark"]
+    "no": ["Nuôi trăn (pythons) trong khu sinh thái"]
+  SQL:
+    group: language
+    aliases: [sql, pl/sql, plsql, pl sql, t-sql, tsql]
+    "yes": ["Viết truy vấn SQL phức tạp", "Có kinh nghiệm PL/SQL", "SQL/Python/R"]
+    "no": ["Quản trị MySQL", "Vận hành SQL Server", "Thiết kế NoSQL"]
+  R:
+    group: language
+    aliases: [rstudio, r studio, r shiny]
+    when:
+      - exact: [R]
+        reject_before: '(?:\w[-.&]|hạng |loại |nhóm |khối |mức )$'
+        reject_after: '^(?: ?& ?D\b|-\w|\.\w)'
+        listed: [language, bi, ml, big_data, database, spreadsheet]
+        before: '(?:ngôn ngữ|lập trình|programming(?: language)?s?(?: in| like)?|coding in|code bằng|viết bằng) (?:là )?$'
+        after: '^ (?:programming|language)\b'
+    "yes": ["Sử dụng R hoặc Python", "Ngôn ngữ R", "Phân tích trên RStudio", "Python, R, SAS"]
+    "no": ["Phối hợp với phòng R&D", "Bộ phận R & D, SQL", "Mục R. Quyền lợi", "Thuộc nhóm R"]
+  Java:
+    group: language
+    aliases: [java, java core, j2ee, java ee]
+    versioned: true
+    "yes": ["Lập trình Java8", "Java/Spring"]
+    "no": ["Thành thạo JavaScript", "Biết Java Script"]
+  JavaScript:
+    group: language
+    aliases: [javascript, java script, es6]
+    when:
+      - exact: [JS]
+        reject_before: '\w\.$'
+        listed: [language, dev_tools]
+      - exact: [Js]
+        reject_before: '\w\.$'
+        listed: [language]
+    "yes": ["Vững JavaScript ES6", "HTML, CSS, JS", "Java/Js/C#"]
+    "no": ["Chỉ dùng Java", "Anh JS phụ trách tuyển dụng"]
+  TypeScript:
+    group: language
+    aliases: [typescript, type script]
+    "yes": ["Dùng TypeScript cho front-end"]
+    "no": ["Gõ nhanh, đánh máy (type) văn bản và viết script bán hàng"]
+  C:
+    group: language
+    aliases: [ansi c, embedded c]
+    when:
+      - exact: [C]
+        reject_before: '(?:(?:hạng|loại|trình độ|bằng|chứng chỉ|level|grade|vitamin|khối|tòa|nhóm|mức|bậc|cấp|mục|block)[ :]{0,2}(?:[A-E]\d? ?[,/] ?|[A-E]\d? (?:hoặc|or|và) )*|\b[AB]\d? ?[,/] ?|\b[AB] (?:hoặc|or|và) |[°\d] ?|\w[-.&])$'
+        reject_after: '^(?: ?& ?\w|/[OQ]\b|-\w|\.\w| ?level\b| ?suite\b)'
+        listed: [language]
+        before: '(?:ngôn ngữ|lập trình|programming(?: language)?s?(?: in| like)?|coding in|code bằng|viết bằng) (?:là )?$'
+        after: '^ (?:programming|language)\b'
+    "yes": ["Lập trình C/C++", "Ngôn ngữ C", "C, C++ trên vi điều khiển"]
+    "no": ["Bằng lái hạng C", "Thành thạo C#", "Chính sách C&B", "Trình độ tiếng Anh B, C", "Bổ sung vitamin C, E"]
+  C++:
+    group: language
+    aliases: [c++, cpp]
+    versioned: true
+    "yes": ["C++11 trở lên", "C/C++"]
+    "no": ["Lập trình C# trên .NET", "Điểm C+ trở lên"]
+  C#:
+    group: language
+    aliases: ["c#", "c #", c sharp]
+    "yes": ["Phát triển bằng C#", "Web với C #", "C#/.NET"]
+    "no": ["Thành thạo C/C++"]
+  Go:
+    group: language
+    aliases: [golang]
+    when:
+      - exact: [Go]
+        reject_before: '\w[-.]$'
+        reject_after: '^(?:[- ]?(?:live|to\b|global|green|public)|-\w| (?:the|and see)\b)'
+        listed: [language, database, dev_tools]
+        before: '(?:ngôn ngữ|lập trình|programming(?: language)?s?(?: in| like)?|coding in|code bằng|viết bằng) (?:là )?$'
+        after: '^ (?:programming|language|skills)\b'
+        near: '\bGORM\b|goroutine'
+    "yes": ["Backend bằng Golang", "Java, Go, Python", "Ngôn ngữ Go"]
+    "no": ["Kế hoạch Go-live hệ thống", "Go to market cùng đội Sales", "Java, Go-live", "Let's Go!"]
+  Scala:
+    group: language
+    aliases: [scala]
+    "yes": ["Spark với Scala"]
+    "no": ["Thiết kế hệ thống scalable"]
+  PHP:
+    group: language
+    when:
+      - aliases: [php]
+        reject_before: '\d ?$'
+    versioned: true
+    "yes": ["Lập trình PHP7"]
+    "no": ["Thu nhập 30000 PHP mỗi tháng tại Manila"]
+  Ruby:
+    group: language
+    aliases: [ruby on rails]
+    when:
+      - exact: [Ruby, RUBY]
+        reject_before: '(?:đá|ngọc) $'
+    "yes": ["Ruby on Rails", "Biết Ruby"]
+    "no": ["Sản phẩm đá Ruby tự nhiên"]
+  Rust:
+    group: language
+    when:
+      - exact: [Rust]
+        listed: [language, dev_tools]
+        before: '(?:ngôn ngữ|lập trình|programming(?: language)?s?(?: in| like)?|coding in|code bằng|viết bằng) (?:là )?$'
+        after: '^ (?:programming|language)\b'
+    "yes": ["Go, Rust hoặc C++", "Ngôn ngữ Rust"]
+    "no": ["Xử lý chống gỉ (Rust) cho kết cấu thép"]
+  Kotlin:
+    group: language
+    aliases: [kotlin]
+    "yes": ["Android với Kotlin"]
+    "no": ["Đối tác Kotlinski từ Ba Lan"]
+  Swift:
+    group: language
+    aliases: [swiftui]
+    when:
+      - exact: [Swift]
+        reject_after: '^ (?:code|payment|transfer|message|response)'
+        listed: [language]
+        before: '(?:ngôn ngữ|lập trình|programming(?: language)?s?(?: in| like)?|viết bằng) (?:là )?$'
+        near: '\biOS\b|Objective.?C|Xcode'
+    "yes": ["Lập trình iOS bằng Swift", "Objective-C/Swift", "SwiftUI"]
+    "no": ["Xử lý điện SWIFT quốc tế", "Phản hồi nhanh (Swift response) cho khách"]
+  Dart:
+    group: language
+    when:
+      - exact: [Dart]
+        listed: [language, dev_tools]
+        near: '\bFlutter\b'
+        before: '(?:ngôn ngữ|lập trình|viết bằng) (?:là )?$'
+    "yes": ["Flutter và Dart", "Ngôn ngữ Dart"]
+    "no": ["Tổ chức giải phóng phi tiêu Dart cuối tuần"]
+  VBA:
+    group: language
+    aliases: [vba]
+    "yes": ["Excel VBA"]
+    "no": ["Liên đoàn bóng rổ VBAL"]
+  Shell:
+    group: language
+    aliases: [shell script, shell scripts, shell scripting, bash]
+    when:
+      - exact: [Shell]
+        listed: [language]
+    "yes": ["Viết shell script", "Bash, Python", "Python, Shell"]
+    "no": ["Đối tác của tập đoàn Shell", "Bán dầu nhớt Shell, Excel báo cáo"]
+  PowerShell:
+    group: language
+    aliases: [powershell, power shell]
+    "yes": ["Tự động hóa bằng PowerShell"]
+    "no": ["Vỏ máy (power supply shell)"]
+  MATLAB:
+    group: language
+    aliases: [matlab]
+    "yes": ["Mô phỏng trên MATLAB"]
+    "no": ["Làm việc tại Mat Lab"]
+  SAS:
+    group: language
+    aliases: [sas viya, base sas, sas programming]
+    when:
+      - exact: [SAS]
+        reject_near: 'SATA|SSD|NVMe|ổ cứng|SCSI'
+        reject_before: '(?:công ty|tập đoàn|hãng) $'
+        listed: [language, bi, ml, spreadsheet, database]
+        before: '(?:thành thạo|sử dụng|biết|công cụ|phần mềm|kinh nghiệm(?: với| về)?|using|in|with) $'
+    "yes": ["SPSS, SAS hoặc R", "Thành thạo SAS"]
+    "no": ["Sản phẩm SaaS", "Ổ cứng SAS, SATA", "Chúng tôi là SAS Group"]
+  HTML:
+    group: language
+    aliases: [html]
+    versioned: true
+    "yes": ["HTML5/CSS3"]
+    "no": ["Gửi CV qua đường dẫn trang.htm"]
+  CSS:
+    group: language
+    aliases: [css]
+    versioned: true
+    "yes": ["HTML, CSS"]
+    "no": ["Đội CSKH (CSSK) chăm sóc khách"]
+  DAX:
+    group: language
+    exact: [DAX]
+    "yes": ["Viết measure bằng DAX"]
+    "no": ["Anh Dax sẽ phỏng vấn"]
+  Objective-C:
+    group: language
+    aliases: [objective-c, objectivec, obj-c]
+    exact: [Objective C]
+    "yes": ["Bảo trì mã Objective-C"]
+    "no": ["Mục tiêu (objective): chăm sóc khách hàng"]
+  Solidity:
+    group: language
+    exact: [Solidity]
+    "yes": ["Smart contract bằng Solidity"]
+    "no": ["Đánh giá độ cứng vững (solidity) của kết cấu"]
+
+  # ---- business intelligence ----
+  Power BI:
+    group: bi
+    aliases: [power bi]
+    "yes": ["Dashboard PowerBI", "Power-BI"]
+    "no": ["Dùng công cụ BI", "The power of big data"]
+  Tableau:
+    group: bi
+    aliases: [tableau]
+    "yes": ["Trực quan hóa trên Tableau"]
+    "no": ["Trình bày bảng (table) dữ liệu"]
+  Looker:
+    group: bi
+    exact: [Looker, LookML]
+    "yes": ["Looker hoặc Tableau"]
+    "no": ["Báo cáo trên Looker Studio", "Good-looking UI"]
+  Looker Studio:
+    group: bi
+    aliases: [looker studio, google data studio, data studio]
+    "yes": ["Google Data Studio", "Looker Studio"]
+    "no": ["Mô hình trên Looker", "Azure Data Factory"]
+  Qlik:
+    group: bi
+    aliases: [qlik, qlikview, qlik view, qliksense, qlik sense]
+    "yes": ["QlikView/Qlik Sense"]
+    "no": ["Quick view báo cáo, 1 click"]
+  Metabase:
+    group: bi
+    aliases: [metabase]
+    "yes": ["Dựng báo cáo trên Metabase"]
+    "no": ["Quản lý metadata và database"]
+  Superset:
+    group: bi
+    aliases: [apache superset]
+    exact: [Superset]
+    "yes": ["Metabase, Superset"]
+    "no": ["TypeScript is a superset of JavaScript"]
+  SSRS:
+    group: bi
+    aliases: [ssrs]
+    "yes": ["SSIS/SSRS"]
+    "no": ["SSIS và SSAS"]
+  SSAS:
+    group: bi
+    aliases: [ssas]
+    "yes": ["Cube trên SSAS"]
+    "no": ["Sản phẩm SaaS"]
+  Power Query:
+    group: bi
+    aliases: [power query]
+    "yes": ["Power Query, Power Pivot"]
+    "no": ["Powerful query optimization"]
+  Google Analytics:
+    group: bi
+    aliases: [google analytics]
+    exact: [GA4]
+    "yes": ["Theo dõi bằng Google Analytics", "GA4"]
+    "no": ["Data analytics trên Google Cloud"]
+  SPSS:
+    group: bi
+    aliases: [spss]
+    "yes": ["Xử lý khảo sát bằng SPSS"]
+    "no": ["Phần mềm SPS của nhà máy"]
+
+  # ---- spreadsheets ----
+  Excel:
+    group: spreadsheet
+    when:
+      - aliases: [excel, ms excel, microsoft excel]
+        reject_before: '(?:\bto|\bwill|\byou|\bwho|\bcan) $'
+        reject_after: '^ (?:in|at)\b(?! (?:excel|google))'
+    "yes": ["Word, Excel, PowerPoint", "Thành thạo EXCEL nâng cao"]
+    "no": ["Excellent communication", "You will excel in a fast-paced team", "Tin học văn phòng"]
+  Google Sheets:
+    group: spreadsheet
+    aliases: [google sheet, google sheets, google spreadsheet, google spreadsheets, google trang tính]
+    when:
+      - exact: [Sheets]
+        listed: [spreadsheet]
+        near: '\bGoogle\b'
+    "yes": ["Google Sheets", "Google Docs, Sheets"]
+    "no": ["Time sheets hằng tuần", "Balance Sheets"]
+
+  # ---- databases ----
+  SQL Server:
+    group: database
+    aliases: [sql server, mssql, ms sql, ms sql server, microsoft sql, microsoft sql server, mssql server]
+    "yes": ["Quản trị MSSQL", "Microsoft SQL Server"]
+    "no": ["Viết SQL trên server Linux"]
+  MySQL:
+    group: database
+    aliases: [mysql, my sql]
+    "yes": ["MySQL 8"]
+    "no": ["Thành thạo SQL"]
+  PostgreSQL:
+    group: database
+    aliases: [postgresql, postgres, postgre sql, postgre, postgis]
+    "yes": ["Postgres", "PostgreSQL"]
+    "no": ["Viết bài post (posts) và SQL"]
+  Oracle:
+    group: database
+    when:
+      - aliases: [oracle, oracle db]
+        reject_before: '(?:(?:\bERP\b|\bhãng\b)[^.\n]{0,40}|\bSAP(?! HANA)(?: B1)? ?[/,](?: ?\w+ ?[/,])? ?)$'
+        reject_after: '^ (?:ERP|EBS|FCCM|Fusion|NetSuite|Financials|Data Integrator)\b'
+    "yes": ["Oracle Database", "OracleDB", "Nguồn dữ liệu SAP HANA, Oracle"]
+    "no": ["Chuyên gia dự báo (oracles)", "Đã dùng SAP / Bravo / Oracle", "Phần mềm ERP (SAP, Oracle)", "Triển khai Oracle ERP", "ETL bằng Oracle Data Integrator"]
+  MongoDB:
+    group: database
+    aliases: [mongodb, mongo db, mongo]
+    "yes": ["MongoDB"]
+    "no": ["Thị trường Mông Cổ (Mongolia)"]
+  Redis:
+    group: database
+    aliases: [redis]
+    "yes": ["Cache bằng Redis"]
+    "no": ["Redistribution of tasks"]
+  Elasticsearch:
+    group: database
+    aliases: [elasticsearch, elastic search]
+    "yes": ["Elastic Search"]
+    "no": ["Flexible and elastic working"]
+  Cassandra:
+    group: database
+    aliases: [cassandra]
+    "yes": ["Cassandra cluster"]
+    "no": ["Liên hệ chị Cassandr để biết thêm"]
+  SQLite:
+    group: database
+    aliases: [sqlite, sql lite]
+    versioned: true
+    "yes": ["Lưu cục bộ bằng SQLite"]
+    "no": ["MySQL và SQL"]
+  MariaDB:
+    group: database
+    aliases: [mariadb, maria db]
+    "yes": ["MariaDB"]
+    "no": ["Chị Maria phụ trách tuyển dụng"]
+  DynamoDB:
+    group: database
+    aliases: [dynamodb, dynamo db]
+    "yes": ["AWS DynamoDB"]
+    "no": ["Dynamic database design"]
+  NoSQL:
+    group: database
+    generic: true
+    aliases: [nosql, no-sql]
+    "yes": ["CSDL NoSQL", "SQL/NoSQL"]
+    "no": ["Thành thạo SQL"]
+  Neo4j:
+    group: database
+    aliases: [neo4j]
+    "yes": ["Graph database Neo4j"]
+    "no": ["Ngân hàng Neo, 4 ca"]
+  Vector Database:
+    group: database
+    aliases: [vector database, vector databases, vector db, vector dbs, vectordb, vector store, vector stores, cơ sở dữ liệu vector, csdl vector]
+    "yes": ["Lưu embedding vào vector database"]
+    "no": ["Vẽ vector trên phần mềm thiết kế"]
+  HBase:
+    group: database
+    aliases: [hbase]
+    "yes": ["Hadoop, HBase"]
+    "no": ["H-base camp của công ty"]
+  IBM DB2:
+    group: database
+    aliases: [db2, ibm db2]
+    "yes": ["IBM DB2 trên mainframe"]
+    "no": ["Phòng DB 2 tầng"]
+  Firebase:
+    group: database
+    aliases: [firebase, fire base]
+    "yes": ["Đẩy thông báo qua Firebase"]
+    "no": ["Phòng cháy (fire) tại căn cứ"]
+
+  # ---- cloud ----
+  AWS:
+    group: cloud
+    aliases: [aws, amazon web services, amazon s3, amazon ec2, amazon rds, amazon aurora, amazon neptune, sagemaker]
+    when:
+      - exact: [S3, EC2, Lambda, Athena, EMR]
+        near: '\bAWS\b|Amazon|\bEC2\b|\bS3\b|Redshift|Glue'
+    "yes": ["Triển khai trên AWS", "AWS Lambda", "S3, EC2"]
+    "no": ["Laws and regulations", "Hàm lambda trong Python", "Căn hộ tầng S3"]
+  Azure:
+    group: cloud
+    aliases: [azure, azure sql, azure sql database]
+    "yes": ["Azure Data Factory", "Microsoft Azure"]
+    "no": ["Màu xanh azur"]
+  GCP:
+    group: cloud
+    aliases: [gcp, google cloud, google cloud platform, cloud sql, vertex ai, dataproc, bigtable, google bigtable]
+    "yes": ["Google Cloud Platform", "Cloud SQL"]
+    "no": ["Đạt chuẩn GMP, GSP", "Google Drive trên cloud"]
+  BigQuery:
+    group: cloud
+    aliases: [bigquery, big query, google bigquery]
+    "yes": ["Truy vấn trên BigQuery"]
+    "no": ["Big data queries"]
+  Redshift:
+    group: cloud
+    aliases: [redshift, amazon redshift, red shift]
+    "yes": ["Amazon Redshift"]
+    "no": ["Làm ca (shift) đỏ"]
+  Snowflake:
+    group: cloud
+    when:
+      - exact: [Snowflake]
+        reject_before: '\bstar(?: schema)? ?(?:[/&,]|and|or|hoặc|và) ?$'
+        reject_after: '^ (?:schema|model)'
+    "yes": ["Kho dữ liệu trên Snowflake"]
+    "no": ["Star schema, Snowflake schema", "Trang trí snowflake", "Thiết kế schema Star/Snowflake"]
+  Databricks:
+    group: cloud
+    aliases: [databricks, data bricks]
+    "yes": ["Azure Databricks"]
+    "no": ["Data blocks"]
+
+  # ---- pipelines ----
+  ETL:
+    group: pipeline
+    aliases: [etl, elt, etls]
+    "yes": ["Xây luồng ETL/ELT"]
+    "no": ["Kiểm thử ETC theo chuẩn"]
+  Airflow:
+    group: pipeline
+    aliases: [apache airflow]
+    exact: [Airflow, AirFlow]
+    "yes": ["Lập lịch bằng Airflow"]
+    "no": ["Tính toán airflow cho hệ thống điều hòa"]
+  dbt:
+    group: pipeline
+    when:
+      - aliases: [dbt]
+        reject_near: 'liệu pháp|therapy|tâm lý|hành vi biện chứng'
+    "yes": ["Mô hình hóa bằng dbt"]
+    "no": ["Liệu pháp hành vi biện chứng (DBT)"]
+  SSIS:
+    group: pipeline
+    aliases: [ssis]
+    "yes": ["Gói SSIS"]
+    "no": ["SSRS và SSAS"]
+  Informatica:
+    group: pipeline
+    aliases: [informatica]
+    "yes": ["Informatica PowerCenter"]
+    "no": ["Cử nhân Informatics"]
+  Talend:
+    group: pipeline
+    aliases: [talend]
+    "yes": ["Talend Open Studio"]
+    "no": ["Talent acquisition"]
+  NiFi:
+    group: pipeline
+    aliases: [nifi, apache nifi]
+    "yes": ["Apache NiFi"]
+    "no": ["Lắp đặt Wifi"]
+  Kafka:
+    group: pipeline
+    aliases: [kafka]
+    "yes": ["Streaming qua Kafka"]
+    "no": ["Đọc sách của Franz Kafk"]
+  CDC:
+    group: pipeline
+    aliases: [change data capture]
+    when:
+      - exact: [CDC]
+        reject_near: 'tồn kho|inbound|outbound|tiêm chủng|dịch bệnh'
+        near: '\bETL\b|\bELT\b|Kafka|Debezium|GoldenGate|data|dữ liệu|pipeline|streaming|replication'
+    "yes": ["Đồng bộ dữ liệu bằng CDC", "Change Data Capture"]
+    "no": ["Phối hợp với trung tâm CDC tiêm chủng", "Kiểm tồn kho hàng nhập từ CDC, dữ liệu xuất"]
+  Data Warehouse:
+    group: pipeline
+    aliases: [data warehouse, data warehouses, data warehousing, dwh, datamart, data mart, data marts, kho dữ liệu, kho du lieu]
+    "yes": ["Thiết kế DWH", "Xây kho dữ liệu", "Data Mart"]
+    "no": ["Quản lý warehouse hàng hóa", "Cập nhật dữ liệu kho hàng"]
+  Data Lake:
+    group: pipeline
+    aliases: [data lake, data lakes, data lakehouse, lakehouse]
+    "yes": ["Data Lakehouse"]
+    "no": ["Delta Lake table", "Dữ liệu khách hàng ven hồ"]
+  Data Modeling:
+    group: pipeline
+    aliases: [data modeling, data modelling, data model, data models, dimensional modeling, dimensional modelling, mô hình hóa dữ liệu, mô hình hoá dữ liệu, mo hinh hoa du lieu]
+    "yes": ["Data modelling", "Mô hình hóa dữ liệu"]
+    "no": ["Người mẫu (model) chụp ảnh", "Financial modeling"]
+
+  # ---- big data ----
+  Spark:
+    group: big_data
+    aliases: [apache spark, spark sql, spark streaming]
+    when:
+      - exact: [Spark, SPARK]
+        reject_after: '^ (?:creativity|joy|ideas?|innovation|your|new|a |an |the )'
+        reject_before: '(?:\bto|\bthat|\bwill|Adobe) $'
+    "yes": ["Hadoop, Spark", "Apache Spark"]
+    "no": ["Ideas that spark creativity", "Thiết kế bằng Adobe Spark"]
+  Hadoop:
+    group: big_data
+    aliases: [hadoop, hdfs]
+    "yes": ["Hệ sinh thái Hadoop"]
+    "no": ["Hợp đồng Hađoàn"]
+  Hive:
+    group: big_data
+    aliases: [apache hive, hiveql]
+    when:
+      - exact: [Hive, HIVE]
+        reject_near: 'SQLite|Shared? ?Preference|local storage|Flutter'
+    "yes": ["Hive, Impala"]
+    "no": ["Quỹ hỗ trợ người nhiễm HIV", "Nuôi ong (beehive)", "Lưu cục bộ bằng Hive hoặc SQLite"]
+  Flink:
+    group: big_data
+    aliases: [flink, apache flink]
+    "yes": ["Apache Flink"]
+    "no": ["Gắn link (flinks) bài viết"]
+  Trino:
+    group: big_data
+    aliases: [trino]
+    "yes": ["Truy vấn liên nguồn bằng Trino"]
+    "no": ["Ba trị số Trinity"]
+  Iceberg:
+    group: big_data
+    exact: [Iceberg]
+    aliases: [apache iceberg]
+    "yes": ["Bảng Iceberg"]
+    "no": ["Just the tip of the iceberg"]
+  Delta Lake:
+    group: big_data
+    aliases: [delta lake, deltalake]
+    "yes": ["Delta Lake trên Databricks"]
+    "no": ["Đồng bằng (delta) sông"]
+
+  # ---- machine learning ----
+  Machine Learning:
+    group: ml
+    field: true
+    aliases: [machine learning]
+    when:
+      - aliases: [học máy, hoc may]
+        reject_before: '\b(?:khoa|đại) $'
+        reject_after: '^ (?:tính|tinh|viên)\b'
+      - aliases: [máy học]
+        reject_before: '(?:nhà|thợ|vận hành|phòng) $'
+        reject_after: '^ (?:tính|viên|sinh)\b'
+      - exact: [ML]
+        reject_before: '\d ?$'
+    "yes": ["Mô hình Machine Learning", "AI/ML", "Thuật toán học máy", "Kỹ thuật máy học"]
+    "no": ["Chai 500 ML", "Tốt nghiệp ngành Học máy", "Học may công nghiệp", "Nhà máy học hỏi quy trình mới", "Cử nhân Khoa học máy tính", "Am hiểu khoa học máy tính"]
+  Deep Learning:
+    group: ml
+    field: true
+    aliases: [deep learning]
+    when:
+      - aliases: [học sâu]
+        reject_before: '\b(?:khoa|đại|được) $'
+        reject_after: '^ hơn\b'
+      - exact: [DL]
+        listed: [ml]
+    "yes": ["Deep-learning", "ML/DL"]
+    "no": ["Lưu vào ổ DL", "Tìm hiểu nghiệp vụ, học hỏi sâu", "Nền tảng khoa học sâu rộng", "Cơ hội học sâu hơn về nghiệp vụ"]
+  AI:
+    group: ml
+    field: true
+    generic: true
+    aliases: [artificial intelligence, trí tuệ nhân tạo, tri tue nhan tao]
+    when:
+      - exact: [AI, A.I]
+        reject_before: '(?:\b(?:PS|PTS|Photoshop|INDD|CDR|Corel|Adobe)\b ?[,/&+]? ?|file )$'
+        reject_after: '^ ?[,/&+] ?(?:PS|PTS|PSD|Photoshop|INDD|CDR|Corel)\b'
+    "yes": ["Ứng dụng AI vào sản phẩm", "Trí tuệ nhân tạo"]
+    "no": ["Ai cũng có thể ứng tuyển", "BẤT KỲ AI CŨNG ĐƯỢC", "Không phân biệt là ai", "Thiết kế bằng PS, AI, InDesign", "Xuất file AI", "Tốt nghiệp chuyên ngành Trí tuệ nhân tạo"]
+  NLP:
+    group: ml
+    field: true
+    aliases: [natural language processing, xử lý ngôn ngữ tự nhiên, xu ly ngon ngu tu nhien]
+    when:
+      - exact: [NLP]
+        reject_near: 'linguistic|coaching|tư duy|thôi miên|diễn giả'
+    "yes": ["Bài toán NLP"]
+    "no": ["Khóa đào tạo lập trình ngôn ngữ tư duy NLP"]
+  Computer Vision:
+    group: ml
+    field: true
+    aliases: [computer vision, thị giác máy tính, thị giác máy, image processing, object detection, nhận diện khuôn mặt, nhận diện vật thể, nhận dạng hình ảnh]
+    when:
+      - aliases: [xử lý ảnh, xử lý hình ảnh]
+        reject_after: '^ hưởng'
+        reject_near: 'Photoshop|Illustrator|Lightroom|Canva|Corel|chỉnh sửa|dựng phim|Premiere'
+        near: '\bAI\b|computer vision|thị giác|deep learning|machine learning|học máy|học sâu|OpenCV|mô hình|thuật toán|nhận diện|nhận dạng|\bOCR\b'
+    "yes": ["Bài toán Computer Vision", "Xử lý ảnh bằng mô hình"]
+    "no": ["Nộp CV kèm vision cá nhân", "Chỉnh sửa hình ảnh bằng Photoshop", "Dùng Photoshop để xử lý hình ảnh", "Xử lý hình ảnh, video sự kiện để đăng bài", "Đánh giá và xử lý ảnh hưởng của mô hình"]
+  Statistics:
+    group: ml
+    field: true
+    aliases: [statistical, xác suất thống kê, xác suất và thống kê, phân tích thống kê, thống kê toán, toán thống kê, mô hình thống kê, phương pháp thống kê, kiến thức thống kê, kiến thức về thống kê, xac suat thong ke, a/b testing, a/b test, ab testing]
+    when:
+      - aliases: [statistics]
+        reject_after: '^ of\b'
+      - aliases: [thống kê học]
+        reject_after: '^ (?:viên|sinh)\b'
+    "yes": ["Nắm xác suất thống kê", "Thiết kế A/B testing", "Statistical analysis"]
+    "no": ["Thống kê số liệu bán hàng hằng ngày", "Tốt nghiệp ngành Thống kê", "Statistics of daily sales", "Thống kê học viên mỗi lớp"]
+  TensorFlow:
+    group: ml
+    aliases: [tensorflow, tensor flow]
+    versioned: true
+    "yes": ["TensorFlow 2"]
+    "no": ["Tensor calculus"]
+  PyTorch:
+    group: ml
+    aliases: [pytorch, py torch]
+    "yes": ["Huấn luyện bằng PyTorch"]
+    "no": ["Đèn pin (torch) và Python"]
+  Keras:
+    group: ml
+    aliases: [keras]
+    "yes": ["Keras/TensorFlow"]
+    "no": ["Sản phẩm Keratin"]
+  scikit-learn:
+    group: ml
+    aliases: [scikit-learn, scikitlearn, sklearn, scikit]
+    "yes": ["Scikit-learn", "sklearn"]
+    "no": ["Sci-kit for students to learn"]
+  Pandas:
+    group: ml
+    aliases: [pandas]
+    "yes": ["Pandas, NumPy"]
+    "no": ["Gấu trúc (panda) là linh vật"]
+  NumPy:
+    group: ml
+    aliases: [numpy]
+    "yes": ["NumPy"]
+    "no": ["Numpad trên bàn phím"]
+  OpenCV:
+    group: ml
+    aliases: [opencv, open cv]
+    exact: []
+    "yes": ["Xử lý khung hình bằng OpenCV"]
+    "no": ["We are open to CVs from students"]
+  XGBoost:
+    group: ml
+    aliases: [xgboost, xg boost]
+    "yes": ["XGBoost"]
+    "no": ["Boost doanh số"]
+  LightGBM:
+    group: ml
+    aliases: [lightgbm, light gbm, lgbm]
+    "yes": ["LightGBM", "XGBoost, LGBM"]
+    "no": ["Light and GMB listing"]
+  YOLO:
+    group: ml
+    exact: [YOLO, Yolo]
+    versioned: true
+    "yes": ["Phát hiện vật thể với YOLOv8"]
+    "no": ["Sống theo phương châm yolo"]
+  MLOps:
+    group: ml
+    aliases: [mlops, ml ops, ml-ops, llmops, llm ops]
+    "yes": ["Quy trình MLOps", "LLMOps"]
+    "no": ["DevOps"]
+  MLflow:
+    group: ml
+    aliases: [mlflow, ml flow]
+    "yes": ["Theo dõi thí nghiệm bằng MLflow"]
+    "no": ["Workflow HTML"]
+  OCR:
+    group: ml
+    aliases: [optical character recognition, nhận dạng ký tự quang học]
+    exact: [OCR]
+    "yes": ["Bóc tách hóa đơn bằng OCR"]
+    "no": ["Ocr là mã phòng họp"]
+  Recommender Systems:
+    group: ml
+    aliases: [recommender system, recommender systems, recommendation system, recommendation systems, recommendation engine, recommendation engines, hệ thống gợi ý, hệ thống khuyến nghị, hệ gợi ý, hệ khuyến nghị]
+    "yes": ["Xây recommendation system"]
+    "no": ["Thư giới thiệu (recommendation letter)", "Đề xuất cải tiến hệ thống"]
+  Time Series:
+    group: ml
+    aliases: [time series, chuỗi thời gian]
+    "yes": ["Dự báo time-series", "Phân tích chuỗi thời gian"]
+    "no": ["Full-time, series A startup"]
+
+  # ---- large language models ----
+  LLM:
+    group: llm
+    aliases: [llm, llms, large language model, large language models, mô hình ngôn ngữ lớn]
+    "yes": ["Tích hợp LLMs", "Mô hình ngôn ngữ lớn"]
+    "no": ["Thành thạo ChatGPT"]
+  Generative AI:
+    group: llm
+    aliases: [generative ai, ai tạo sinh]
+    when:
+      - aliases: [gen ai, genai]
+    "yes": ["Giải pháp GenAI", "Generative AI"]
+    "no": ["Gen Z và AI"]
+  RAG:
+    group: llm
+    aliases: [retrieval augmented generation, retrieval-augmented generation]
+    when:
+      - exact: [RAG]
+        reject_after: '^ (?:status|report|rating)'
+    "yes": ["Pipeline RAG"]
+    "no": ["Cập nhật RAG status cho dự án", "Giặt rag cloth"]
+  Prompt Engineering:
+    group: llm
+    aliases: [prompt engineering, prompt engineer, prompting, prompt design, viết prompt, thiết kế prompt, tối ưu prompt]
+    "yes": ["Kỹ năng prompt engineering", "Biết viết prompt"]
+    "no": ["Phản hồi prompt, đúng hạn"]
+  LangChain:
+    group: llm
+    aliases: [langchain, lang chain]
+    "yes": ["LangChain"]
+    "no": ["Blockchain đa ngôn ngữ (lang)"]
+  LangGraph:
+    group: llm
+    aliases: [langgraph, lang graph]
+    "yes": ["Điều phối bằng LangGraph"]
+    "no": ["LangChain"]
+  Fine-tuning:
+    group: llm
+    aliases: [fine-tuning, fine-tune, fine-tuned, finetuning, finetune, finetuned, tinh chỉnh mô hình]
+    "yes": ["Fine-tune mô hình", "Finetuning"]
+    "no": ["Fine arts and tuning pianos", "Tinh chỉnh máy móc"]
+  AI Agents:
+    group: llm
+    aliases: [agentic]
+    when:
+      - aliases: [ai agent, ai agents, multi-agent, multi agent, multiagent]
+        also: [AI]
+    "yes": ["Phát triển AI Agent", "Multi-agent system"]
+    "no": ["Đại lý (agent) bảo hiểm", "Booking agents"]
+  Hugging Face:
+    group: llm
+    aliases: [hugging face, huggingface]
+    "yes": ["Mô hình từ Hugging Face"]
+    "no": ["Face to face meetings"]
+  OpenAI API:
+    group: llm
+    aliases: [openai api, open ai api, openai apis]
+    when:
+      - aliases: [azure openai, azure openai service]
+        also: [Azure]
+    "yes": ["Gọi OpenAI API", "Azure OpenAI Service"]
+    "no": ["Dùng Open API (Swagger)", "Đối tác của OpenAI"]
+
+  # ---- development tools ----
+  Git:
+    group: dev_tools
+    aliases: [git, github, gitlab, git flow, gitflow]
+    "yes": ["Quản lý mã bằng Git", "GitHub/GitLab"]
+    "no": ["Dùng GitHub Copilot", "Legitimate digit"]
+  Docker:
+    group: dev_tools
+    aliases: [docker, dockerize, dockerized, docker compose]
+    "yes": ["Đóng gói bằng Docker"]
+    "no": ["Công nhân bốc xếp tại cảng (dockworker, dockyard)"]
+  Kubernetes:
+    group: dev_tools
+    aliases: [kubernetes, k8s]
+    "yes": ["Vận hành K8s"]
+    "no": ["Cuộc đua K8 km"]
+  Linux:
+    group: dev_tools
+    aliases: [linux, unix, ubuntu, centos, red hat enterprise linux, rhel]
+    "yes": ["Máy chủ Ubuntu", "Linux/Unix"]
+    "no": ["Gắn link và UX"]
+  CI/CD:
+    group: dev_tools
+    aliases: [ci/cd, ci cd, ci & cd, continuous integration, continuous delivery, continuous deployment, gitlab ci, gitlab-ci, github actions, github action, azure pipelines, azure devops pipeline, azure devops pipelines]
+    "yes": ["Pipeline CI/CD", "CICD", "GitLab CI"]
+    "no": ["Hồ sơ CI/CO", "Đọc số CI, CD trên bản vẽ"]
+  Jenkins:
+    group: dev_tools
+    aliases: [jenkins]
+    "yes": ["Job Jenkins"]
+    "no": ["Liên hệ anh Jenkin"]
+  Terraform:
+    group: dev_tools
+    aliases: [terraform]
+    "yes": ["Hạ tầng bằng Terraform"]
+    "no": ["Terrace for staff"]
+  Ansible:
+    group: dev_tools
+    aliases: [ansible]
+    "yes": ["Cấu hình bằng Ansible"]
+    "no": ["Answerable to the manager"]
+  REST API:
+    group: dev_tools
+    aliases: [rest api, rest apis, restapi, restful, restful api, restful apis, restfulapi, api rest, api restful, rest-based, rest services, rest web services]
+    when:
+      - exact: [REST]
+        listed: [dev_tools]
+        after: '^(?: ?[/,] ?(?:GraphQL|SOAP|gRPC))'
+        before: '(?:GraphQL|SOAP|gRPC) ?[/,] ?$'
+    "yes": ["Thiết kế RESTful API", "REST/GraphQL", "API REST"]
+    "no": ["Kết nối API của đối tác", "Take a rest at noon", "REST AREA cho nhân viên"]
+  Microservices:
+    group: dev_tools
+    aliases: [microservices, microservice, micro services, micro service]
+    when:
+      - aliases: [vi dịch vụ]
+        reject_before: '\bphạm $'
+    "yes": ["Kiến trúc micro-services"]
+    "no": ["Microsoft services", "Trong phạm vi dịch vụ được giao"]
+  Node.js:
+    group: dev_tools
+    aliases: [node.js, nodejs, node js]
+    "yes": ["Backend NodeJS"]
+    "no": ["Mỗi node trong cụm"]
+  React:
+    group: dev_tools
+    aliases: [reactjs, react.js, react js, react native]
+    when:
+      - exact: [React, REACT]
+        reject_after: '^ (?:to|quickly|fast|promptly|accordingly)\b'
+    "yes": ["React Native", "Vue hoặc React"]
+    "no": ["Able to react quickly", "React to customer feedback"]
+  Angular:
+    group: dev_tools
+    aliases: [angular, angularjs, angular.js, angular js]
+    versioned: true
+    "yes": ["Angular12", "AngularJS"]
+    "no": ["Triangular shape"]
+  Vue.js:
+    group: dev_tools
+    aliases: [vue.js, vuejs, vue js, nuxt.js, nuxtjs]
+    when:
+      - exact: [Vue, VueJS]
+    "yes": ["VueJS", "React/Vue"]
+    "no": ["Xem phối cảnh revue"]
+  .NET:
+    group: dev_tools
+    aliases: [.net, .net core, .net framework, dotnet, dot net, asp.net, asp.net core, asp.net mvc, vb.net, ado.net]
+    versioned: true
+    "yes": ["ASP.NET MVC", "C# .NET Core"]
+    "no": ["Xem tại www.vidu.net", "Internet và network"]
+  Spring:
+    group: dev_tools
+    aliases: [spring boot, springboot, spring mvc, spring framework, spring cloud, spring security, spring batch, spring data]
+    when:
+      - exact: [Spring]
+        reject_after: '^(?: ?/?(?:summer|festival|season|collection|\d{4}))'
+        reject_before: '(?:\bin|\bthis|\bevery) $'
+    "yes": ["Java Spring Boot", "Spring, Hibernate"]
+    "no": ["Du xuân Spring Festival", "Spring 2025 collection"]
+  Django:
+    group: dev_tools
+    aliases: [django]
+    "yes": ["Django REST framework"]
+    "no": ["Biên tập nhạc jazz (Djangology)"]
+  FastAPI:
+    group: dev_tools
+    aliases: [fastapi]
+    exact: [Fast API]
+    "yes": ["Phục vụ mô hình bằng FastAPI"]
+    "no": ["Develop fast APIs for partners"]
+  Flask:
+    group: dev_tools
+    exact: [Flask, FLASK]
+    "yes": ["Flask hoặc Django"]
+    "no": ["Rửa bình flask trong phòng thí nghiệm"]
+  Laravel:
+    group: dev_tools
+    aliases: [laravel]
+    "yes": ["PHP Laravel"]
+    "no": ["Travel allowance"]
+  Jira:
+    group: dev_tools
+    aliases: [jira]
+    "yes": ["Theo dõi task trên Jira"]
+    "no": ["Quả jiraffe"]
+  Figma:
+    group: dev_tools
+    aliases: [figma]
+    "yes": ["Đọc bản vẽ Figma"]
+    "no": ["Sản phẩm Ligma"]
+  Postman:
+    group: dev_tools
+    exact: [Postman, POSTMAN]
+    "yes": ["Test API bằng Postman"]
+    "no": ["Đưa thư (postman) nội bộ"]
+  Selenium:
+    group: dev_tools
+    when:
+      - aliases: [selenium]
+        reject_near: 'vitamin|kẽm|khoáng|dưỡng chất'
+    "yes": ["Tự động hóa kiểm thử Selenium"]
+    "no": ["Bổ sung kẽm và selenium"]
+  RabbitMQ:
+    group: dev_tools
+    aliases: [rabbitmq, rabbit mq]
+    "yes": ["Hàng đợi RabbitMQ"]
+    "no": ["Chăn nuôi thỏ (rabbit)"]
+  Nginx:
+    group: dev_tools
+    aliases: [nginx]
+    "yes": ["Reverse proxy Nginx"]
+    "no": ["Engine X máy bơm"]
+  Grafana:
+    group: dev_tools
+    aliases: [grafana]
+    "yes": ["Giám sát bằng Grafana"]
+    "no": ["Grafting and graphs"]
+  Prometheus:
+    group: dev_tools
+    aliases: [prometheus]
+    "yes": ["Prometheus và cảnh báo"]
+    "no": ["Dự án Promotion"]
+  gRPC:
+    group: dev_tools
+    aliases: [grpc]
+    "yes": ["Giao tiếp qua gRPC"]
+    "no": ["Quy định GDPR"]
+  Flutter:
+    group: dev_tools
+    aliases: [flutter]
+    "yes": ["Ứng dụng Flutter"]
+    "no": ["Butterfly garden"]
+  Next.js:
+    group: dev_tools
+    aliases: [next.js, nextjs]
+    exact: [Next JS, NextJS]
+    "yes": ["SSR bằng Next.js"]
+    "no": ["Next, JS vòng phỏng vấn"]
+  jQuery:
+    group: dev_tools
+    aliases: [jquery]
+    versioned: true
+    "yes": ["jQuery, Ajax"]
+    "no": ["Trả lời query của khách"]
+  Bootstrap:
+    group: dev_tools
+    when:
+      - exact: [Bootstrap, BootStrap]
+      - aliases: [bootstrap]
+        listed: [language, dev_tools]
+    versioned: true
+    "yes": ["Bootstrap5", "CSS, bootstrap"]
+    "no": ["We bootstrap our own business"]
+  Unity:
+    group: dev_tools
+    aliases: [unity3d, unity 3d, unity engine]
+    when:
+      - exact: [Unity]
+        listed: [language]
+        near: '\bgames?\b|C#|2D|3D|Unreal|Cocos'
+    "yes": ["Lập trình game Unity", "Unity, C#"]
+    "no": ["Unity is our strength", "Tinh thần đoàn kết (Unity)"]
