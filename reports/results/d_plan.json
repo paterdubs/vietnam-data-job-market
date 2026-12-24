@@ -1,0 +1,15 @@
+{
+  "features": "TF-IDF word 1-2 grams of job_title, description, requirements_text with every token holding a digit and every currency word removed; one-hot experience and category",
+  "filter": "both ends > 0, low <= high <= 200; sensitivity: no upper cut",
+  "metrics": "RMSE, MAE, R2 in million VND; 95% intervals by bootstrap of content groups",
+  "models": "train median; Ridge alpha 1.0 and 5-NN (cosine, distance weighted), both on log salary",
+  "repeats": "10 seeded splits from seed 20261224, test share 0.2",
+  "splits": {
+    "content_group": "rows sharing a normalised description or requirements on one side",
+    "dedup_random": "first row of every (title, description, requirements) kept, then random",
+    "exact_group": "rows with the same (title, description, requirements) on one side",
+    "random": "rows at random, copies kept"
+  },
+  "target": "midpoint of salary_min and salary_max, million VND per month",
+  "vocabulary": "train rows only, min_df 3, max 20000 terms, sublinear tf"
+}

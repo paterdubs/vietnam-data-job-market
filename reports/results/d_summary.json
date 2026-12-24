@@ -1,0 +1,298 @@
+{
+  "copy_gap": {
+    "knn": {
+      "difference": -0.468639,
+      "high": -0.271648,
+      "low": -0.667182,
+      "mae_with_copy": 3.540596,
+      "mae_without_copy": 4.009235,
+      "n_with_copy": 23369,
+      "n_without_copy": 45211
+    },
+    "median": {
+      "difference": 0.064345,
+      "high": 0.368092,
+      "low": -0.209614,
+      "mae_with_copy": 5.562476,
+      "mae_without_copy": 5.498131,
+      "n_with_copy": 23369,
+      "n_without_copy": 45211
+    },
+    "ridge": {
+      "difference": -0.742988,
+      "high": -0.527535,
+      "low": -0.936413,
+      "mae_with_copy": 2.972355,
+      "mae_without_copy": 3.715343,
+      "n_with_copy": 23369,
+      "n_without_copy": 45211
+    }
+  },
+  "data": {
+    "content_groups": 21706,
+    "distinct_rows": 26546,
+    "duplicate_rows": 7743,
+    "largest_content_group": 46,
+    "raw_duplicate_rows": 10677,
+    "raw_rows": 48092,
+    "removed": {
+      "above_cap": 26,
+      "low_above_high": 0,
+      "not_stated": 13730,
+      "one_sided": 47
+    },
+    "removed_no_cap": {
+      "low_above_high": 0,
+      "not_stated": 13730,
+      "one_sided": 47
+    },
+    "rows": 34289,
+    "rows_no_cap": 34315,
+    "rows_quoting_money": 556,
+    "rows_with_a_copy": 13632,
+    "rows_with_a_copy_and_other_salary": 365,
+    "salary_median": 13.0,
+    "salary_p95": 30.0
+  },
+  "paired": {
+    "knn/content_group/all": {
+      "mae": {
+        "difference": -0.546516,
+        "high": -0.490739,
+        "low": -0.605704
+      },
+      "n": 27254,
+      "rmse": {
+        "difference": -0.48403,
+        "high": -0.251571,
+        "low": -0.775856
+      }
+    },
+    "knn/content_group/with_copy": {
+      "mae": {
+        "difference": -0.973752,
+        "high": -0.853649,
+        "low": -1.115212
+      },
+      "n": 10821,
+      "rmse": {
+        "difference": -1.090587,
+        "high": -0.622637,
+        "low": -1.675653
+      }
+    },
+    "knn/content_group/without_copy": {
+      "mae": {
+        "difference": -0.265184,
+        "high": -0.226938,
+        "low": -0.304828
+      },
+      "n": 16433,
+      "rmse": {
+        "difference": -0.056442,
+        "high": 0.140744,
+        "low": -0.205166
+      }
+    },
+    "knn/exact_group/all": {
+      "mae": {
+        "difference": -0.304869,
+        "high": -0.241073,
+        "low": -0.404471
+      },
+      "n": 27199,
+      "rmse": {
+        "difference": -0.311968,
+        "high": -0.12125,
+        "low": -0.6173
+      }
+    },
+    "knn/exact_group/with_copy": {
+      "mae": {
+        "difference": -0.732841,
+        "high": -0.576277,
+        "low": -0.970538
+      },
+      "n": 10797,
+      "rmse": {
+        "difference": -0.777197,
+        "high": -0.344423,
+        "low": -1.444198
+      }
+    },
+    "knn/exact_group/without_copy": {
+      "mae": {
+        "difference": -0.023147,
+        "high": 0.00054,
+        "low": -0.047142
+      },
+      "n": 16402,
+      "rmse": {
+        "difference": 0.011966,
+        "high": 0.069452,
+        "low": -0.04873
+      }
+    },
+    "median/content_group/all": {
+      "mae": {
+        "difference": 0.001691,
+        "high": 0.005101,
+        "low": -0.00194
+      },
+      "n": 27254,
+      "rmse": {
+        "difference": 0.002402,
+        "high": 0.006009,
+        "low": -0.00099
+      }
+    },
+    "median/content_group/with_copy": {
+      "mae": {
+        "difference": 0.000742,
+        "high": 0.006989,
+        "low": -0.00552
+      },
+      "n": 10821,
+      "rmse": {
+        "difference": 0.001987,
+        "high": 0.007971,
+        "low": -0.003325
+      }
+    },
+    "median/content_group/without_copy": {
+      "mae": {
+        "difference": 0.002315,
+        "high": 0.006131,
+        "low": -0.001667
+      },
+      "n": 16433,
+      "rmse": {
+        "difference": 0.002702,
+        "high": 0.00669,
+        "low": -0.001215
+      }
+    },
+    "median/exact_group/all": {
+      "mae": {
+        "difference": -0.000189,
+        "high": 0.002965,
+        "low": -0.003365
+      },
+      "n": 27199,
+      "rmse": {
+        "difference": 0.000177,
+        "high": 0.003415,
+        "low": -0.003085
+      }
+    },
+    "median/exact_group/with_copy": {
+      "mae": {
+        "difference": 0.001309,
+        "high": 0.006658,
+        "low": -0.004546
+      },
+      "n": 10797,
+      "rmse": {
+        "difference": -0.000258,
+        "high": 0.005963,
+        "low": -0.006162
+      }
+    },
+    "median/exact_group/without_copy": {
+      "mae": {
+        "difference": -0.001175,
+        "high": 0.002491,
+        "low": -0.004561
+      },
+      "n": 16402,
+      "rmse": {
+        "difference": 0.000486,
+        "high": 0.004258,
+        "low": -0.003068
+      }
+    },
+    "ridge/content_group/all": {
+      "mae": {
+        "difference": -0.669813,
+        "high": -0.637039,
+        "low": -0.70588
+      },
+      "n": 27254,
+      "rmse": {
+        "difference": -0.86911,
+        "high": -0.726871,
+        "low": -1.04216
+      }
+    },
+    "ridge/content_group/with_copy": {
+      "mae": {
+        "difference": -1.167581,
+        "high": -1.102285,
+        "low": -1.238219
+      },
+      "n": 10821,
+      "rmse": {
+        "difference": -1.535864,
+        "high": -1.221463,
+        "low": -1.874902
+      }
+    },
+    "ridge/content_group/without_copy": {
+      "mae": {
+        "difference": -0.342037,
+        "high": -0.318971,
+        "low": -0.365847
+      },
+      "n": 16433,
+      "rmse": {
+        "difference": -0.397438,
+        "high": -0.329163,
+        "low": -0.47215
+      }
+    },
+    "ridge/exact_group/all": {
+      "mae": {
+        "difference": -0.382136,
+        "high": -0.351214,
+        "low": -0.426606
+      },
+      "n": 27199,
+      "rmse": {
+        "difference": -0.556947,
+        "high": -0.44142,
+        "low": -0.711355
+      }
+    },
+    "ridge/exact_group/with_copy": {
+      "mae": {
+        "difference": -0.938271,
+        "high": -0.86323,
+        "low": -1.042582
+      },
+      "n": 10797,
+      "rmse": {
+        "difference": -1.316534,
+        "high": -1.058096,
+        "low": -1.63074
+      }
+    },
+    "ridge/exact_group/without_copy": {
+      "mae": {
+        "difference": -0.016048,
+        "high": -0.000888,
+        "low": -0.030179
+      },
+      "n": 16402,
+      "rmse": {
+        "difference": -0.01667,
+        "high": 0.015296,
+        "low": -0.047832
+      }
+    }
+  },
+  "paper": {
+    "arxiv": "2603.05262",
+    "best_r2": 0.23,
+    "best_rmse": 10.24
+  }
+}
