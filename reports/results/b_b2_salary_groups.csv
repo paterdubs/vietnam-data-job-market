@@ -1,0 +1,197 @@
+scenario,dimension,group,experience_band,year,n,p25,median,p75,ci_low,ci_high
+all,experience,1 năm,,2022,25891,7.416198,8.485281,12.247449,8.3666,8.944272
+all,experience,2 năm,,2022,14128,8.3666,9.165151,12.247449,8.944272,9.486833
+all,experience,3-4 năm,,2022,36448,8.944272,12.0,13.416408,11.83216,12.247449
+all,experience,5 năm trở lên,,2022,7139,12.247449,16.431677,21.213203,15.874508,17.146428
+all,industry,Công nghệ thông tin,,2022,1390,8.3666,12.247449,17.320508,12.247449,12.247449
+all,industry,Giáo dục và biên phiên dịch,,2022,2635,8.3666,10.816654,12.247449,9.797959,10.954451
+all,industry,"Hành chính, nhân sự và pháp lý",,2022,6837,8.3666,9.797959,12.247449,9.797959,10.0
+all,industry,Kho vận và thu mua,,2022,4381,8.3666,9.797959,12.247449,9.486833,10.0
+all,industry,Khác hoặc chưa xác định,,2022,8700,7.071068,8.3666,12.247449,8.3666,8.3666
+all,industry,"Khách sạn, nhà hàng và du lịch",,2022,12122,7.348469,8.774964,12.247449,8.3666,9.165151
+all,industry,Kinh doanh và chăm sóc khách hàng,,2022,13603,8.944272,12.247449,15.491933,11.83216,12.247449
+all,industry,"Marketing, truyền thông và thiết kế",,2022,6114,9.165151,11.83216,13.416408,11.61895,12.247449
+all,industry,Sản xuất và kỹ thuật,,2022,8362,8.3666,10.954451,12.649111,10.954451,11.313708
+all,industry,"Tài chính, kế toán và ngân hàng",,2022,9865,8.3666,10.246951,12.247449,9.797959,10.392305
+all,industry,Xây dựng và bất động sản,,2022,7846,10.583005,12.247449,16.431677,12.247449,12.247449
+all,industry,"Y tế, dược, thực phẩm và nông nghiệp",,2022,1751,8.3666,10.0,12.247449,8.944272,10.954451
+all,experience,1 năm,,2023,28249,7.745967,9.797959,12.247449,9.486833,10.0
+all,experience,2 năm,,2023,18936,8.3666,9.797959,12.247449,9.797959,10.246951
+all,experience,3-4 năm,,2023,56858,9.486833,11.61895,14.142136,11.61895,11.83216
+all,experience,5 năm trở lên,,2023,11546,12.529775,16.733201,21.213203,16.431677,17.320508
+all,industry,Công nghệ thông tin,,2023,1109,10.0,12.649111,19.364917,12.247449,13.641907
+all,industry,Giáo dục và biên phiên dịch,,2023,7547,9.165151,11.401754,14.142136,10.954451,11.83216
+all,industry,"Hành chính, nhân sự và pháp lý",,2023,6500,8.3666,10.954451,14.142136,10.816654,10.954451
+all,industry,Kho vận và thu mua,,2023,5891,8.944272,10.392305,12.845233,10.246951,10.954451
+all,industry,Khác hoặc chưa xác định,,2023,12399,7.745967,9.797959,12.649111,9.797959,10.246951
+all,industry,"Khách sạn, nhà hàng và du lịch",,2023,4746,6.928203,8.485281,11.61895,8.3666,8.944272
+all,industry,Kinh doanh và chăm sóc khách hàng,,2023,27011,9.165151,11.83216,14.696938,11.61895,11.83216
+all,industry,"Marketing, truyền thông và thiết kế",,2023,4518,9.380832,10.954451,13.416408,10.954451,11.401754
+all,industry,Sản xuất và kỹ thuật,,2023,17278,9.380832,11.61895,14.142136,11.401754,11.83216
+all,industry,"Tài chính, kế toán và ngân hàng",,2023,15878,8.944272,10.954451,13.416408,10.392305,10.954451
+all,industry,Xây dựng và bất động sản,,2023,8656,10.954451,13.416408,17.320508,13.416408,13.416408
+all,industry,"Y tế, dược, thực phẩm và nông nghiệp",,2023,4056,8.944272,11.747032,15.491933,10.954451,12.247449
+all,experience,1 năm,,2024,35114,7.937254,10.246951,12.961481,9.797959,10.954451
+all,experience,2 năm,,2024,21270,8.3666,10.246951,12.845233,10.0,10.954451
+all,experience,3-4 năm,,2024,68470,9.797959,12.247449,14.142136,11.958261,12.247449
+all,experience,5 năm trở lên,,2024,14460,13.416408,16.431677,21.213203,16.431677,16.970563
+all,industry,Công nghệ thông tin,,2024,1030,10.416251,13.416408,19.364917,12.649111,14.142136
+all,industry,Giáo dục và biên phiên dịch,,2024,9767,9.797959,12.247449,15.297059,12.247449,12.247449
+all,industry,"Hành chính, nhân sự và pháp lý",,2024,6564,8.944272,11.224972,15.491933,10.954451,12.247449
+all,industry,Kho vận và thu mua,,2024,5619,9.165151,10.954451,14.142136,10.954451,11.401754
+all,industry,Khác hoặc chưa xác định,,2024,20760,7.937254,10.198039,12.649111,9.797959,10.954451
+all,industry,"Khách sạn, nhà hàng và du lịch",,2024,2377,7.071068,8.944272,11.61895,8.660254,9.013878
+all,industry,Kinh doanh và chăm sóc khách hàng,,2024,28322,9.486833,11.61895,14.696938,11.18034,11.83216
+all,industry,"Marketing, truyền thông và thiết kế",,2024,3443,8.944272,10.954451,13.416408,10.954451,10.954451
+all,industry,Sản xuất và kỹ thuật,,2024,24621,9.949874,12.247449,14.866069,12.247449,12.247449
+all,industry,"Tài chính, kế toán và ngân hàng",,2024,17943,9.165151,10.954451,14.282857,10.954451,12.247449
+all,industry,Xây dựng và bất động sản,,2024,10625,10.954451,13.856406,17.320508,13.416408,13.96424
+all,industry,"Y tế, dược, thực phẩm và nông nghiệp",,2024,8244,9.380832,11.83216,15.297059,11.61895,12.247449
+all,experience,1 năm,,2025,39697,7.937254,10.062306,12.649111,9.796038,10.816654
+all,experience,2 năm,,2025,21836,8.485281,10.954451,13.490738,10.246951,10.954451
+all,experience,3-4 năm,,2025,63581,10.246951,12.247449,14.96663,12.247449,12.247449
+all,experience,5 năm trở lên,,2025,13449,13.416408,17.320508,21.213203,17.320508,17.320508
+all,industry,Công nghệ thông tin,,2025,919,10.392305,14.142136,20.493902,13.228757,15.297059
+all,industry_experience,Công nghệ thông tin,1 năm,2025,120,3.162278,8.3666,10.532841,6.928203,9.165151
+all,industry_experience,Công nghệ thông tin,2 năm,2025,84,8.3666,10.246951,12.698142,9.380832,11.61895
+all,industry_experience,Công nghệ thông tin,3-4 năm,2025,507,10.954451,14.142136,17.719237,13.416408,14.422205
+all,industry_experience,Công nghệ thông tin,5 năm trở lên,2025,208,17.320508,22.36068,31.622777,20.493902,26.832816
+all,industry,Giáo dục và biên phiên dịch,,2025,10009,10.392305,13.228757,15.491933,12.247449,13.856406
+all,industry_experience,Giáo dục và biên phiên dịch,1 năm,2025,2381,8.944272,11.83216,14.142136,10.246951,13.96424
+all,industry_experience,Giáo dục và biên phiên dịch,2 năm,2025,2101,9.797959,13.490738,15.0,10.954451,13.490738
+all,industry_experience,Giáo dục và biên phiên dịch,3-4 năm,2025,4897,10.954451,12.961481,15.968719,12.247449,13.490738
+all,industry_experience,Giáo dục và biên phiên dịch,5 năm trở lên,2025,630,13.416408,17.320508,23.2379,17.320508,19.364917
+all,industry,"Hành chính, nhân sự và pháp lý",,2025,6146,8.944272,11.83216,15.491933,10.954451,12.247449
+all,industry_experience,"Hành chính, nhân sự và pháp lý",1 năm,2025,1359,7.071068,10.954451,21.213203,7.745967,21.213203
+all,industry_experience,"Hành chính, nhân sự và pháp lý",2 năm,2025,687,8.023309,9.165151,10.954451,8.944272,9.797959
+all,industry_experience,"Hành chính, nhân sự và pháp lý",3-4 năm,2025,3117,9.797959,11.401754,13.416408,10.954451,11.61895
+all,industry_experience,"Hành chính, nhân sự và pháp lý",5 năm trở lên,2025,983,12.649111,16.124515,21.213203,15.427249,17.320508
+all,industry,Kho vận và thu mua,,2025,5309,9.797959,11.401754,14.142136,11.224972,11.61895
+all,industry_experience,Kho vận và thu mua,1 năm,2025,800,8.3666,9.797959,12.247449,9.380832,10.246951
+all,industry_experience,Kho vận và thu mua,2 năm,2025,732,8.944272,9.949874,12.247449,9.797959,10.246951
+all,industry_experience,Kho vận và thu mua,3-4 năm,2025,3135,9.949874,11.61895,13.856406,11.401754,11.83216
+all,industry_experience,Kho vận và thu mua,5 năm trở lên,2025,642,12.247449,14.96663,21.213203,14.142136,15.491933
+all,industry,Khác hoặc chưa xác định,,2025,24534,7.937254,9.949874,12.247449,9.797959,10.954451
+all,industry_experience,Khác hoặc chưa xác định,1 năm,2025,12483,7.245688,9.380832,10.954451,8.3666,9.797959
+all,industry_experience,Khác hoặc chưa xác định,2 năm,2025,4163,7.937254,9.797959,12.247449,9.165151,10.954451
+all,industry_experience,Khác hoặc chưa xác định,3-4 năm,2025,6896,9.797959,11.83216,14.142136,11.401754,12.247449
+all,industry_experience,Khác hoặc chưa xác định,5 năm trở lên,2025,991,12.247449,16.124515,22.36068,14.96663,17.320508
+all,industry,"Khách sạn, nhà hàng và du lịch",,2025,2448,7.071068,8.944272,11.401754,8.774964,8.9861
+all,industry_experience,"Khách sạn, nhà hàng và du lịch",1 năm,2025,755,6.324555,7.745967,9.427333,7.483315,7.937254
+all,industry_experience,"Khách sạn, nhà hàng và du lịch",2 năm,2025,568,6.928203,7.937254,9.486833,7.745967,8.3666
+all,industry_experience,"Khách sạn, nhà hàng và du lịch",3-4 năm,2025,983,8.3666,10.0,12.247449,9.797959,10.392305
+all,industry_experience,"Khách sạn, nhà hàng và du lịch",5 năm trở lên,2025,142,12.247449,15.427249,21.063784,13.96424,16.970563
+all,industry,Kinh doanh và chăm sóc khách hàng,,2025,27513,9.486833,11.61895,15.491933,10.954451,12.247449
+all,industry_experience,Kinh doanh và chăm sóc khách hàng,1 năm,2025,10463,8.3666,10.954451,13.416408,9.797959,11.401754
+all,industry_experience,Kinh doanh và chăm sóc khách hàng,2 năm,2025,6221,8.944272,11.61895,17.146428,10.954451,13.416408
+all,industry_experience,Kinh doanh và chăm sóc khách hàng,3-4 năm,2025,9903,10.246951,12.247449,16.124515,12.247449,12.649111
+all,industry_experience,Kinh doanh và chăm sóc khách hàng,5 năm trở lên,2025,926,14.317694,19.364917,24.494897,17.320508,19.364917
+all,industry,"Marketing, truyền thông và thiết kế",,2025,2619,9.165151,11.401754,14.142136,10.954451,11.61895
+all,industry_experience,"Marketing, truyền thông và thiết kế",1 năm,2025,395,2.738613,7.745967,10.246951,6.928203,8.3666
+all,industry_experience,"Marketing, truyền thông và thiết kế",2 năm,2025,428,8.3666,9.797959,11.401754,9.486833,9.797959
+all,industry_experience,"Marketing, truyền thông và thiết kế",3-4 năm,2025,1558,10.246951,12.247449,14.142136,12.247449,12.247449
+all,industry_experience,"Marketing, truyền thông và thiết kế",5 năm trở lên,2025,238,13.96424,17.320508,22.36068,16.431677,19.364917
+all,industry,Sản xuất và kỹ thuật,,2025,23931,10.392305,12.247449,15.491933,12.247449,12.247449
+all,industry_experience,Sản xuất và kỹ thuật,1 năm,2025,4324,8.944272,10.954451,12.649111,10.392305,10.954451
+all,industry_experience,Sản xuất và kỹ thuật,2 năm,2025,3032,8.944272,10.954451,12.247449,10.246951,10.954451
+all,industry_experience,Sản xuất và kỹ thuật,3-4 năm,2025,13537,10.954451,12.247449,15.427249,12.247449,12.411682
+all,industry_experience,Sản xuất và kỹ thuật,5 năm trở lên,2025,3038,14.142136,17.320508,21.213203,17.320508,17.320508
+all,industry,"Tài chính, kế toán và ngân hàng",,2025,16055,9.486833,11.61895,14.832397,10.954451,12.247449
+all,industry_experience,"Tài chính, kế toán và ngân hàng",1 năm,2025,2774,8.3666,10.392305,19.364917,8.944272,17.320508
+all,industry_experience,"Tài chính, kế toán và ngân hàng",2 năm,2025,1427,8.3666,9.486833,11.83216,8.944272,9.797959
+all,industry_experience,"Tài chính, kế toán và ngân hàng",3-4 năm,2025,9101,9.797959,10.954451,13.416408,10.954451,11.401754
+all,industry_experience,"Tài chính, kế toán và ngân hàng",5 năm trở lên,2025,2753,12.961481,15.874508,19.364917,15.491933,16.124515
+all,industry,Xây dựng và bất động sản,,2025,10437,12.165525,14.282857,17.320508,14.142136,14.696938
+all,industry_experience,Xây dựng và bất động sản,1 năm,2025,1886,9.486833,12.649111,21.330729,12.247449,14.496516
+all,industry_experience,Xây dựng và bất động sản,2 năm,2025,796,9.797959,12.247449,15.491933,11.83216,12.247449
+all,industry_experience,Xây dựng và bất động sản,3-4 năm,2025,5588,12.247449,14.142136,16.970563,13.856406,14.142136
+all,industry_experience,Xây dựng và bất động sản,5 năm trở lên,2025,2167,14.696938,17.320508,21.213203,17.320508,17.320508
+all,industry,"Y tế, dược, thực phẩm và nông nghiệp",,2025,8644,9.486833,12.247449,15.491933,11.61895,12.649111
+all,industry_experience,"Y tế, dược, thực phẩm và nông nghiệp",1 năm,2025,1957,8.3666,10.954451,13.416408,9.486833,13.228757
+all,industry_experience,"Y tế, dược, thực phẩm và nông nghiệp",2 năm,2025,1597,8.944272,10.954451,14.142136,9.797959,11.61895
+all,industry_experience,"Y tế, dược, thực phẩm và nông nghiệp",3-4 năm,2025,4359,10.198039,12.247449,14.96663,12.247449,12.409674
+all,industry_experience,"Y tế, dược, thực phẩm và nông nghiệp",5 năm trở lên,2025,731,14.422205,18.973666,24.494897,17.320508,19.364917
+one_per_company_title,experience,1 năm,,2022,24246,7.483315,8.485281,12.247449,8.3666,8.944272
+one_per_company_title,experience,2 năm,,2022,13448,8.3666,9.165151,12.247449,8.944272,9.486833
+one_per_company_title,experience,3-4 năm,,2022,34954,8.944272,12.0,13.416408,11.83216,12.247449
+one_per_company_title,experience,5 năm trở lên,,2022,6900,12.247449,16.431677,21.213203,15.968719,17.320508
+one_per_company_title,experience,1 năm,,2023,26317,7.745967,9.797959,12.247449,9.486833,9.797959
+one_per_company_title,experience,2 năm,,2023,17900,8.3666,9.874209,12.247449,9.797959,10.246951
+one_per_company_title,experience,3-4 năm,,2023,54292,9.486833,11.61895,14.142136,11.61895,11.83216
+one_per_company_title,experience,5 năm trở lên,,2023,11141,12.649111,16.733201,21.213203,16.431677,17.320508
+one_per_company_title,experience,1 năm,,2024,33116,7.937254,10.198039,12.727922,9.797959,10.954451
+one_per_company_title,experience,2 năm,,2024,20199,8.3666,10.246951,12.845233,9.949874,10.954451
+one_per_company_title,experience,3-4 năm,,2024,65366,9.797959,12.247449,14.282857,11.958261,12.247449
+one_per_company_title,experience,5 năm trở lên,,2024,13913,13.416408,16.431677,21.213203,16.431677,17.291616
+one_per_company_title,experience,1 năm,,2025,37969,7.937254,9.949874,12.649111,9.539392,10.816654
+one_per_company_title,experience,2 năm,,2025,20908,8.485281,10.954451,13.490738,10.198039,10.954451
+one_per_company_title,experience,3-4 năm,,2025,61148,10.246951,12.247449,14.96663,12.247449,12.247449
+one_per_company_title,experience,5 năm trở lên,,2025,13001,13.416408,17.320508,21.213203,17.320508,17.320508
+one_per_company_title,industry,Công nghệ thông tin,,2025,889,10.392305,14.142136,20.0,13.416408,14.866069
+one_per_company_title,industry,Giáo dục và biên phiên dịch,,2025,9662,10.392305,13.228757,15.491933,12.247449,13.856406
+one_per_company_title,industry,"Hành chính, nhân sự và pháp lý",,2025,5938,9.165151,11.83216,15.811388,10.954451,12.247449
+one_per_company_title,industry,Kho vận và thu mua,,2025,5126,9.797959,11.401754,13.96424,11.224972,11.61895
+one_per_company_title,industry,Khác hoặc chưa xác định,,2025,23560,7.937254,9.949874,12.247449,9.797959,10.954451
+one_per_company_title,industry,"Khách sạn, nhà hàng và du lịch",,2025,2379,7.071068,8.944272,11.401754,8.731755,8.9861
+one_per_company_title,industry,Kinh doanh và chăm sóc khách hàng,,2025,26335,9.486833,11.61895,15.491933,10.954451,12.247449
+one_per_company_title,industry,"Marketing, truyền thông và thiết kế",,2025,2552,9.165151,11.401754,14.142136,10.954451,11.61895
+one_per_company_title,industry,Sản xuất và kỹ thuật,,2025,22976,10.392305,12.247449,15.491933,12.247449,12.247449
+one_per_company_title,industry,"Tài chính, kế toán và ngân hàng",,2025,15399,9.486833,11.61895,14.696938,10.954451,12.247449
+one_per_company_title,industry,Xây dựng và bất động sản,,2025,9987,12.247449,14.282857,17.320508,14.142136,14.696938
+one_per_company_title,industry,"Y tế, dược, thực phẩm và nông nghiệp",,2025,8224,9.486833,12.247449,15.491933,11.61895,12.649111
+drop_top_1pct,experience,1 năm,,2022,19534,7.348469,8.485281,12.247449,8.3666,8.660254
+drop_top_1pct,experience,2 năm,,2022,10878,8.3666,9.165151,12.247449,8.944272,9.165151
+drop_top_1pct,experience,3-4 năm,,2022,29072,8.944272,11.83216,13.416408,11.61895,11.83216
+drop_top_1pct,experience,5 năm trở lên,,2022,5867,12.247449,15.811388,21.213203,15.491933,16.124515
+drop_top_1pct,experience,1 năm,,2023,20254,7.745967,9.486833,12.247449,9.486833,9.797959
+drop_top_1pct,experience,2 năm,,2023,13806,8.3666,9.797959,12.247449,9.797959,10.0
+drop_top_1pct,experience,3-4 năm,,2023,43260,9.539392,11.61895,14.142136,11.61895,11.83216
+drop_top_1pct,experience,5 năm trở lên,,2023,8949,12.247449,15.968719,21.213203,15.811388,16.431677
+drop_top_1pct,experience,1 năm,,2024,23334,7.483315,9.797959,12.247449,9.486833,9.797959
+drop_top_1pct,experience,2 năm,,2024,15163,8.3666,10.198039,12.247449,10.0,10.246951
+drop_top_1pct,experience,3-4 năm,,2024,53174,9.797959,12.0,14.142136,11.83216,12.247449
+drop_top_1pct,experience,5 năm trở lên,,2024,11126,12.845233,16.124515,20.0,15.874508,16.431677
+drop_top_1pct,experience,1 năm,,2025,20533,7.745967,9.797959,12.649111,9.797959,9.949874
+drop_top_1pct,experience,2 năm,,2025,12910,8.3666,10.246951,12.247449,10.198039,10.246951
+drop_top_1pct,experience,3-4 năm,,2025,46340,10.246951,12.247449,14.696938,12.247449,12.247449
+drop_top_1pct,experience,5 năm trở lên,,2025,9792,13.416408,17.320508,21.213203,16.733201,17.320508
+drop_top_1pct,industry,Công nghệ thông tin,,2025,696,10.392305,14.106692,19.364917,13.228757,14.142136
+drop_top_1pct,industry,Giáo dục và biên phiên dịch,,2025,5789,9.797959,12.247449,15.297059,12.247449,12.247449
+drop_top_1pct,industry,"Hành chính, nhân sự và pháp lý",,2025,3797,8.944272,10.954451,13.416408,10.954451,10.954451
+drop_top_1pct,industry,Kho vận và thu mua,,2025,3963,9.539392,11.401754,14.071247,11.10909,11.61895
+drop_top_1pct,industry,Khác hoặc chưa xác định,,2025,13133,8.062258,10.0,12.409674,9.874209,10.246951
+drop_top_1pct,industry,"Khách sạn, nhà hàng và du lịch",,2025,1948,6.928203,8.944272,10.954451,8.660254,8.944272
+drop_top_1pct,industry,Kinh doanh và chăm sóc khách hàng,,2025,16107,9.486833,11.83216,15.491933,11.83216,12.247449
+drop_top_1pct,industry,"Marketing, truyền thông và thiết kế",,2025,2239,9.165151,10.954451,13.96424,10.954451,11.401754
+drop_top_1pct,industry,Sản xuất và kỹ thuật,,2025,17662,10.392305,12.247449,15.491933,12.247449,12.247449
+drop_top_1pct,industry,"Tài chính, kế toán và ngân hàng",,2025,11487,9.165151,10.954451,13.96424,10.954451,11.29159
+drop_top_1pct,industry,Xây dựng và bất động sản,,2025,8385,11.83216,14.142136,17.320508,14.142136,14.143895
+drop_top_1pct,industry,"Y tế, dược, thực phẩm và nông nghiệp",,2025,4370,8.944272,11.61895,14.96663,10.954451,11.83216
+with_reposts,experience,1 năm,,2022,28013,7.483315,8.485281,12.247449,8.3666,8.944272
+with_reposts,experience,2 năm,,2022,15248,8.3666,9.165151,12.247449,8.944272,9.539392
+with_reposts,experience,3-4 năm,,2022,39214,8.944272,12.247449,13.416408,11.83216,12.247449
+with_reposts,experience,5 năm trở lên,,2022,7639,12.247449,16.431677,21.213203,15.811388,16.970563
+with_reposts,experience,1 năm,,2023,31747,7.745967,9.797959,12.247449,9.539392,10.246951
+with_reposts,experience,2 năm,,2023,20732,8.3666,9.949874,12.247449,9.797959,10.246951
+with_reposts,experience,3-4 năm,,2023,62802,9.486833,11.83216,14.142136,11.61895,11.83216
+with_reposts,experience,5 năm trở lên,,2023,12569,12.247449,16.431677,21.213203,16.124515,17.320508
+with_reposts,experience,1 năm,,2024,39557,7.937254,10.246951,13.228757,9.797959,10.954451
+with_reposts,experience,2 năm,,2024,23869,8.3666,10.392305,13.416408,10.198039,10.954451
+with_reposts,experience,3-4 năm,,2024,76925,9.797959,12.247449,14.282857,12.0,12.247449
+with_reposts,experience,5 năm trở lên,,2024,16059,13.228757,16.431677,21.213203,16.431677,16.882683
+with_reposts,experience,1 năm,,2025,44020,7.937254,10.246951,12.845233,9.797959,10.954451
+with_reposts,experience,2 năm,,2025,24251,8.660254,10.954451,13.96424,10.246951,10.954451
+with_reposts,experience,3-4 năm,,2025,70234,10.392305,12.247449,15.0,12.247449,12.247449
+with_reposts,experience,5 năm trở lên,,2025,14734,13.416408,17.320508,21.213203,17.320508,17.320508
+with_reposts,industry,Công nghệ thông tin,,2025,981,10.392305,13.96424,20.0,12.649111,14.967047
+with_reposts,industry,Giáo dục và biên phiên dịch,,2025,11177,10.392305,12.961481,15.491933,12.247449,13.96424
+with_reposts,industry,"Hành chính, nhân sự và pháp lý",,2025,6531,9.165151,11.83216,15.811388,10.954451,12.247449
+with_reposts,industry,Kho vận và thu mua,,2025,5841,9.797959,11.401754,14.071247,11.224972,11.61895
+with_reposts,industry,Khác hoặc chưa xác định,,2025,27189,7.937254,9.949874,12.247449,9.797959,10.954451
+with_reposts,industry,"Khách sạn, nhà hàng và du lịch",,2025,2566,7.071068,8.944272,11.401754,8.660254,8.9861
+with_reposts,industry,Kinh doanh và chăm sóc khách hàng,,2025,30356,9.797959,11.83216,15.491933,10.954451,12.247449
+with_reposts,industry,"Marketing, truyền thông và thiết kế",,2025,2762,9.165151,11.401754,14.142136,10.954451,11.61895
+with_reposts,industry,Sản xuất và kỹ thuật,,2025,26868,10.392305,12.247449,15.491933,12.247449,12.247449
+with_reposts,industry,"Tài chính, kế toán và ngân hàng",,2025,17570,9.486833,11.61895,14.96663,10.954451,12.247449
+with_reposts,industry,Xây dựng và bất động sản,,2025,11435,12.247449,14.282857,17.320508,14.142136,14.696938
+with_reposts,industry,"Y tế, dược, thực phẩm và nông nghiệp",,2025,9964,9.797959,12.247449,15.811388,11.61895,13.228757

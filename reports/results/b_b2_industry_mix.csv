@@ -1,0 +1,49 @@
+industry_group,year,count,n,share
+Công nghệ thông tin,2022,1391,83841,0.016591
+Công nghệ thông tin,2023,1121,116807,0.009597
+Công nghệ thông tin,2024,1061,141603,0.007493
+Công nghệ thông tin,2025,954,141908,0.006723
+Giáo dục và biên phiên dịch,2022,2642,83841,0.031512
+Giáo dục và biên phiên dịch,2023,7597,116807,0.065039
+Giáo dục và biên phiên dịch,2024,9940,141603,0.070196
+Giáo dục và biên phiên dịch,2025,10335,141908,0.072829
+"Hành chính, nhân sự và pháp lý",2022,6856,83841,0.081774
+"Hành chính, nhân sự và pháp lý",2023,6672,116807,0.05712
+"Hành chính, nhân sự và pháp lý",2024,6784,141603,0.047909
+"Hành chính, nhân sự và pháp lý",2025,6409,141908,0.045163
+Kho vận và thu mua,2022,4388,83841,0.052337
+Kho vận và thu mua,2023,5970,116807,0.05111
+Kho vận và thu mua,2024,5683,141603,0.040133
+Kho vận và thu mua,2025,5426,141908,0.038236
+Khác hoặc chưa xác định,2022,8716,83841,0.103959
+Khác hoặc chưa xác định,2023,12467,116807,0.106732
+Khác hoặc chưa xác định,2024,20991,141603,0.148238
+Khác hoặc chưa xác định,2025,24886,141908,0.175367
+"Khách sạn, nhà hàng và du lịch",2022,12149,83841,0.144905
+"Khách sạn, nhà hàng và du lịch",2023,4809,116807,0.04117
+"Khách sạn, nhà hàng và du lịch",2024,2450,141603,0.017302
+"Khách sạn, nhà hàng và du lịch",2025,2501,141908,0.017624
+Kinh doanh và chăm sóc khách hàng,2022,13664,83841,0.162975
+Kinh doanh và chăm sóc khách hàng,2023,27212,116807,0.232965
+Kinh doanh và chăm sóc khách hàng,2024,28619,141603,0.202107
+Kinh doanh và chăm sóc khách hàng,2025,27903,141908,0.196627
+"Marketing, truyền thông và thiết kế",2022,6123,83841,0.073031
+"Marketing, truyền thông và thiết kế",2023,4549,116807,0.038945
+"Marketing, truyền thông và thiết kế",2024,3503,141603,0.024738
+"Marketing, truyền thông và thiết kế",2025,2686,141908,0.018928
+Sản xuất và kỹ thuật,2022,8398,83841,0.100166
+Sản xuất và kỹ thuật,2023,17523,116807,0.150017
+Sản xuất và kỹ thuật,2024,25021,141603,0.176698
+Sản xuất và kỹ thuật,2025,24531,141908,0.172866
+"Tài chính, kế toán và ngân hàng",2022,9889,83841,0.117949
+"Tài chính, kế toán và ngân hàng",2023,15999,116807,0.13697
+"Tài chính, kế toán và ngân hàng",2024,18206,141603,0.128571
+"Tài chính, kế toán và ngân hàng",2025,16433,141908,0.1158
+Xây dựng và bất động sản,2022,7868,83841,0.093844
+Xây dựng và bất động sản,2023,8789,116807,0.075244
+Xây dựng và bất động sản,2024,10924,141603,0.077145
+Xây dựng và bất động sản,2025,10886,141908,0.076712
+"Y tế, dược, thực phẩm và nông nghiệp",2022,1757,83841,0.020956
+"Y tế, dược, thực phẩm và nông nghiệp",2023,4099,116807,0.035092
+"Y tế, dược, thực phẩm và nông nghiệp",2024,8421,141603,0.059469
+"Y tế, dược, thực phẩm và nông nghiệp",2025,8958,141908,0.063125

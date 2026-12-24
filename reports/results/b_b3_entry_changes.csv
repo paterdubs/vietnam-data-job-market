@@ -1,0 +1,13 @@
+scenario,measure,value_2022,value_2025,difference,ci_low,ci_high,n_2022,n_2025,verdict
+all,experience_field,0.0,7e-06,7e-06,0.0,2.3e-05,83841,141908,chưa đủ bằng chứng
+all,field_title_job_type,0.035376,0.040089,0.004713,0.000524,0.00911,83841,141908,tăng
+all,full,0.142377,0.156503,0.014126,-0.01072,0.046994,83841,141908,chưa đủ bằng chứng
+one_per_company_title,experience_field,0.0,7e-06,7e-06,0.0,2.4e-05,79775,136254,chưa đủ bằng chứng
+one_per_company_title,field_title_job_type,0.035086,0.040241,0.005155,0.001157,0.009361,79775,136254,tăng
+one_per_company_title,full,0.141285,0.155599,0.014314,-0.010547,0.047538,79775,136254,chưa đủ bằng chứng
+drop_top_1pct,experience_field,0.0,1.1e-05,1.1e-05,0.0,3.3e-05,65529,91229,chưa đủ bằng chứng
+drop_top_1pct,field_title_job_type,0.037602,0.041171,0.003569,0.000929,0.006364,65529,91229,tăng
+drop_top_1pct,full,0.148118,0.135483,-0.012634,-0.017618,-0.007576,65529,91229,giảm
+with_reposts,experience_field,0.0,6e-06,6e-06,0.0,2e-05,90359,157011,chưa đủ bằng chứng
+with_reposts,field_title_job_type,0.035359,0.039067,0.003708,-0.000701,0.008406,90359,157011,chưa đủ bằng chứng
+with_reposts,full,0.143616,0.158053,0.014437,-0.011107,0.045826,90359,157011,chưa đủ bằng chứng
