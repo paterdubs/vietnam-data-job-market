@@ -1,0 +1,46 @@
+{
+  "companion_skill": {
+    "all_at_once_rejection_rate": 0.1,
+    "companion": "TensorFlow",
+    "one_at_a_time_rejection_rate": 0.398,
+    "runs": 500,
+    "skill": "PyTorch"
+  },
+  "coverage": {
+    "bootstrap_coverage": 0.937,
+    "cluster_se_coverage": 0.929,
+    "runs": 1000
+  },
+  "null": {
+    "false_discovery_high": 0.153605,
+    "false_discovery_low": 0.096159,
+    "false_discovery_rate": 0.122,
+    "runs": 500,
+    "unadjusted_rejection_rate": 0.06615
+  },
+  "null_bootstrap_p": {
+    "false_discovery_high": 0.080847,
+    "false_discovery_low": 0.030532,
+    "false_discovery_rate": 0.05,
+    "runs": 300,
+    "unadjusted_rejection_rate": 0.053833
+  },
+  "role_confounding": {
+    "controlled_rejection_rate": 0.062,
+    "role": "AI/ML Engineer",
+    "runs": 500,
+    "share_of_others_with_skill": 0.011628,
+    "share_of_role_with_skill": 0.598765,
+    "skill": "PyTorch",
+    "uncontrolled_rejection_rate": 0.978
+  },
+  "settings": {
+    "company_sd": 0.25,
+    "n": 420,
+    "noise_sd": 0.35,
+    "planted_effect_log": 0.15,
+    "replicates": 2000,
+    "seed": 20261224,
+    "skills": 40
+  }
+}

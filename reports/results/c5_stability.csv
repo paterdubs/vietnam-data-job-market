@@ -1,0 +1,43 @@
+skill,reading,scenarios,same_sign,same_sign_excluding_zero,flipped_in,includes_zero_in
+AI,chưa đủ bằng chứng,8,7,0,drop_A,no_skill_count; with_postings_without_requirements; drop_B; drop_C; only_2026; plausible_ranges; one_per_company_title
+AI Agents,chưa đủ bằng chứng,8,8,0,,no_skill_count; with_postings_without_requirements; drop_A; drop_B; only_2026; only_ai_ml_engineer; plausible_ranges; one_per_company_title
+AWS,chưa đủ bằng chứng,6,5,0,with_postings_without_requirements,no_skill_count; drop_A; drop_B; plausible_ranges; one_per_company_title
+Azure,chưa đủ bằng chứng,6,5,0,with_postings_without_requirements,no_skill_count; drop_A; drop_B; plausible_ranges; one_per_company_title
+BigQuery,chưa đủ bằng chứng,4,4,0,,no_skill_count; with_postings_without_requirements; drop_B; plausible_ranges
+C++,chưa đủ bằng chứng,6,6,0,,no_skill_count; with_postings_without_requirements; drop_B; only_ai_ml_engineer; plausible_ranges; one_per_company_title
+Computer Vision,chưa đủ bằng chứng,7,6,0,drop_A,no_skill_count; with_postings_without_requirements; drop_B; only_ai_ml_engineer; plausible_ranges; one_per_company_title
+Data Modeling,chưa đủ bằng chứng,6,6,1,,no_skill_count; drop_A; drop_B; plausible_ranges; one_per_company_title
+Data Warehouse,chưa đủ bằng chứng,6,4,1,drop_B; one_per_company_title,no_skill_count; with_postings_without_requirements; plausible_ranges
+Deep Learning,chưa đủ bằng chứng,8,6,0,no_skill_count; with_postings_without_requirements,drop_A; drop_B; only_2026; only_ai_ml_engineer; plausible_ranges; one_per_company_title
+Docker,chưa đủ bằng chứng,8,8,0,,no_skill_count; with_postings_without_requirements; drop_A; drop_B; only_2026; only_ai_ml_engineer; plausible_ranges; one_per_company_title
+ETL,chưa đủ bằng chứng,6,3,0,no_skill_count; with_postings_without_requirements; drop_A,drop_B; plausible_ranges; one_per_company_title
+Excel,chưa đủ bằng chứng,9,9,1,,no_skill_count; with_postings_without_requirements; drop_A; drop_B; only_2026; only_data_analyst; plausible_ranges; one_per_company_title
+Fine-tuning,chưa đủ bằng chứng,8,8,0,,no_skill_count; with_postings_without_requirements; drop_A; drop_B; only_2026; only_ai_ml_engineer; plausible_ranges; one_per_company_title
+GCP,chưa đủ bằng chứng,6,5,0,with_postings_without_requirements,no_skill_count; drop_A; drop_B; plausible_ranges; one_per_company_title
+Generative AI,chưa đủ bằng chứng,6,5,0,with_postings_without_requirements,no_skill_count; drop_B; only_ai_ml_engineer; plausible_ranges; one_per_company_title
+Git,chưa đủ bằng chứng,7,7,0,,no_skill_count; with_postings_without_requirements; drop_A; drop_B; only_ai_ml_engineer; plausible_ranges; one_per_company_title
+Hadoop,chưa đủ bằng chứng,5,4,0,with_postings_without_requirements,no_skill_count; drop_B; plausible_ranges; one_per_company_title
+Java,chưa đủ bằng chứng,6,4,0,with_postings_without_requirements; drop_A,no_skill_count; drop_B; plausible_ranges; one_per_company_title
+Kafka,chưa đủ bằng chứng,5,5,0,,no_skill_count; with_postings_without_requirements; drop_B; plausible_ranges; one_per_company_title
+LLM,chưa đủ bằng chứng,8,8,5,,drop_A; only_2026; only_ai_ml_engineer
+MLOps,chưa đủ bằng chứng,5,4,0,with_postings_without_requirements,no_skill_count; drop_B; plausible_ranges; one_per_company_title
+Machine Learning,chưa đủ bằng chứng,9,7,0,only_2026; only_ai_ml_engineer,no_skill_count; with_postings_without_requirements; drop_A; drop_B; drop_C; plausible_ranges; one_per_company_title
+MySQL,chưa đủ bằng chứng,6,6,1,,no_skill_count; drop_A; drop_B; plausible_ranges; one_per_company_title
+NLP,chưa đủ bằng chứng,8,8,6,,only_2026; only_ai_ml_engineer
+NoSQL,chưa đủ bằng chứng,5,5,0,,no_skill_count; with_postings_without_requirements; drop_B; plausible_ranges; one_per_company_title
+NumPy,chưa đủ bằng chứng,5,5,0,,no_skill_count; with_postings_without_requirements; drop_B; plausible_ranges; one_per_company_title
+Oracle,chưa đủ bằng chứng,3,3,2,,with_postings_without_requirements
+Pandas,chưa đủ bằng chứng,5,5,0,,no_skill_count; with_postings_without_requirements; drop_B; plausible_ranges; one_per_company_title
+PostgreSQL,chưa đủ bằng chứng,6,6,1,,no_skill_count; drop_A; drop_B; plausible_ranges; one_per_company_title
+Power BI,chưa đủ bằng chứng,9,9,1,,no_skill_count; with_postings_without_requirements; drop_A; drop_B; drop_C; only_data_analyst; plausible_ranges; one_per_company_title
+Prompt Engineering,chưa đủ bằng chứng,5,5,1,,with_postings_without_requirements; drop_B; plausible_ranges; one_per_company_title
+PyTorch,chưa đủ bằng chứng,8,8,1,,no_skill_count; drop_A; drop_B; only_2026; only_ai_ml_engineer; plausible_ranges; one_per_company_title
+Python,chưa đủ bằng chứng,9,3,0,no_skill_count; with_postings_without_requirements; drop_C; only_2026; only_data_analyst; one_per_company_title,drop_A; drop_B; plausible_ranges
+R,chưa đủ bằng chứng,6,6,0,,no_skill_count; with_postings_without_requirements; drop_A; drop_B; plausible_ranges; one_per_company_title
+RAG,chưa đủ bằng chứng,7,7,0,,no_skill_count; with_postings_without_requirements; drop_A; drop_B; only_ai_ml_engineer; plausible_ranges; one_per_company_title
+SQL,chưa đủ bằng chứng,9,5,0,no_skill_count; with_postings_without_requirements; drop_C; only_data_analyst,drop_A; drop_B; only_2026; plausible_ranges; one_per_company_title
+Spark,chưa đủ bằng chứng,6,5,0,drop_A,no_skill_count; with_postings_without_requirements; drop_B; plausible_ranges; one_per_company_title
+Statistics,chưa đủ bằng chứng,6,6,0,,no_skill_count; with_postings_without_requirements; drop_A; drop_B; plausible_ranges; one_per_company_title
+Tableau,chưa đủ bằng chứng,7,7,0,,no_skill_count; with_postings_without_requirements; drop_A; drop_B; only_data_analyst; plausible_ranges; one_per_company_title
+TensorFlow,chưa đủ bằng chứng,8,8,0,,no_skill_count; with_postings_without_requirements; drop_A; drop_B; only_2026; only_ai_ml_engineer; plausible_ranges; one_per_company_title
+scikit-learn,chưa đủ bằng chứng,7,7,0,,no_skill_count; with_postings_without_requirements; drop_A; drop_B; only_ai_ml_engineer; plausible_ranges; one_per_company_title

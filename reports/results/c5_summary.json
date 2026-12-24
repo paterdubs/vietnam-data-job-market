@@ -1,0 +1,38 @@
+{
+  "companies_in_sample": 285,
+  "controlled_interval_excludes_zero": 2,
+  "generic_examined": 2,
+  "joint_max_vif": 9.859794,
+  "joint_significant_after_adjustment": 0,
+  "joint_vif_over_5": 4,
+  "list_length": {
+    "ci_high": 0.201194,
+    "ci_low": 0.019512,
+    "difference": 0.107217,
+    "skills_at_first_quartile": 4.0,
+    "skills_at_third_quartile": 12.0
+  },
+  "nominal_p_under_alpha": 4,
+  "p_methods_disagree_before_adjustment": 2,
+  "postings_comparable_salary": 503,
+  "postings_data_ai": 1013,
+  "postings_in_sample": 420,
+  "raw_interval_excludes_zero": 30,
+  "sample_by_role": {
+    "AI/ML Engineer": 162,
+    "BI": 12,
+    "Data Analyst": 155,
+    "Data Engineer": 58,
+    "Data Scientist": 24,
+    "Database Administrator": 9
+  },
+  "sample_by_source": {
+    "A": 145,
+    "B": 9,
+    "C": 266
+  },
+  "significant_after_adjustment": 0,
+  "significant_after_adjustment_cluster_p": 0,
+  "skills_examined": 40,
+  "smallest_adjusted_p": 0.415917
+}

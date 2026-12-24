@@ -1,0 +1,20 @@
+{
+  "changed_after_simulation": "p value: the clustered t test was planned first; it did not hold the false discovery rate on simulated salaries with no effect",
+  "controls": [
+    "role (reference Data Analyst)",
+    "experience band, six levels (reference 2 năm)",
+    "place: Hà Nội (reference), TP.HCM, elsewhere or unknown; 1/n over places",
+    "year 2026",
+    "source group (reference C)",
+    "log(1 + number of other specific skills)"
+  ],
+  "eligible_skill": "30+ postings with and 30+ without it; generic skills reported apart",
+  "interval": "95% percentile, companies resampled",
+  "main_estimate": "one skill at a time",
+  "multiple_testing": "Benjamini-Hochberg over all specific skills examined, 0.05",
+  "outcome": "log monthly salary",
+  "p_value": "bootstrap, companies resampled; clustered-standard-error t test beside it",
+  "replicates": 5000,
+  "sample": "Data/AI, current scope, comparable salary and requirements text",
+  "seed": 20261224
+}
