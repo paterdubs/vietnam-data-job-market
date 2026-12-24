@@ -11,6 +11,9 @@ from analysis import common
 from vnjobs import config
 
 ONE_YEAR = "1 năm"
+# One source at a time, because the newcomer share of such postings differs widely by source:
+# A is the source of the trend scope, C holds most current Data/AI postings.
+ONE_YEAR_SOURCES = (("A", "2022-2025"), ("C", "2025-2026"))
 COMPONENTS = (
     ("experience_field", "entry_from_experience"),
     ("title", "entry_from_title"),
@@ -74,6 +77,44 @@ def one_year_rows(postings: pd.DataFrame, weights: np.ndarray) -> list[dict]:
     so it must not be read as the figure for Data/AI.
     """
     return role_rows(postings[postings.experience_band == ONE_YEAR], weights)
+
+
+def load_one_year() -> pd.DataFrame:
+    """Every industry: the one-year postings of ``ONE_YEAR_SOURCES`` whose text was read."""
+    with common.connect() as connection:
+        return connection.execute(
+            """
+            select id, company_key, source_group, is_data_ai, entry_from_text
+            from fact_postings
+            where experience_band = $band and entry_from_text is not null
+                and (
+                    (source_group = 'A' and in_trend_scope)
+                    or (source_group = 'C' and in_current_scope)
+                )
+            order by id
+            """,
+            {"band": ONE_YEAR},
+        ).df()
+
+
+def one_year_source_rows(postings: pd.DataFrame) -> list[dict]:
+    """Share with a sentence in the text accepting newcomers, every industry against Data/AI.
+
+    Only the text is counted, so that all rows are measured the same way. A row under 30
+    postings is left out.
+    """
+    rows = []
+    for source, period in ONE_YEAR_SOURCES:
+        of_source = postings[postings.source_group == source]
+        scopes = (("all", of_source), ("data_ai", of_source[of_source.is_data_ai.astype(bool)]))
+        for scope, members in scopes:
+            if len(members) < common.MIN_N:
+                continue
+            frame = cc.prepare(members)
+            flag = frame[["entry_from_text"]].to_numpy(dtype=float)
+            [fields] = cc.shares_of_flags(frame, flag, cc.resamples(frame))
+            rows.append({"scope": scope, "source_group": source, "period": period, **fields})
+    return rows
 
 
 def skill_rows(
@@ -144,6 +185,8 @@ def main() -> None:
     common.write_csv(out / "c_entry_components.csv", component_rows(postings, weights))
     common.write_csv(out / "c_entry_by_role.csv", role_rows(postings, weights))
     common.write_csv(out / "c_entry_one_year.csv", one_year_rows(postings, weights))
+    by_source = one_year_source_rows(load_one_year())
+    common.write_csv(out / "c_entry_one_year_by_source.csv", by_source)
     common.write_csv(out / "c_entry_skills.csv", skill_rows(postings, skills, names, weights))
     print(f"wrote c_entry_* to {out}")
 

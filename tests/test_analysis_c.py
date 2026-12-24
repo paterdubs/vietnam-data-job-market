@@ -183,6 +183,32 @@ def test_the_one_year_table_counts_only_postings_asking_for_one_year():
     assert found == {ALL: (5, 60), "Data Analyst": (5, 31)}
 
 
+def test_the_source_comparison_counts_each_source_and_scope_on_its_own():
+    frame = pd.DataFrame(
+        {
+            "id": range(120),
+            "company_key": [f"c{i}" for i in range(120)],
+            "source_group": ["A"] * 80 + ["C"] * 40,
+            "is_data_ai": [True] * 30 + [False] * 50 + [True] * 29 + [False] * 11,
+            "entry_from_text": [True] * 15 + [False] * 65 + [True] * 4 + [False] * 36,
+        }
+    )
+
+    rows = entry.one_year_source_rows(frame)
+    found = {(r["scope"], r["source_group"]): (r["count"], r["n"]) for r in rows}
+
+    # Data/AI of source C has 29 postings, so it gets no row of its own.
+    assert found == {("all", "A"): (15, 80), ("data_ai", "A"): (15, 30), ("all", "C"): (4, 40)}
+
+
+def test_the_saved_source_comparison_agrees_with_the_whole_market_analysis():
+    by_source = one("b_b3_entry_by_source.csv", source_group="A")
+    ours = one("c_entry_one_year_by_source.csv", scope="all", source_group="A")
+
+    assert (ours["n"], ours["share"]) == (by_source["n_one_year"], by_source["one_year_open_share"])
+    assert float(ours["count"]) == float(by_source["one_year_open"])
+
+
 # --- The notes against the saved results --------------------------------------
 
 

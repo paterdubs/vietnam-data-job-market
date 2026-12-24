@@ -66,21 +66,27 @@ def field_value_rows() -> list[dict]:
     return frame.to_dict("records")
 
 
+# Only postings whose text was read can be found open through it: a band such as "1 - 2 năm" is
+# never read, so counting it would leave the share unequal to one_year_open / n_one_year.
+_ONE_YEAR_COLUMNS = """
+    count(*) filter (where experience_band = '1 năm' and entry_from_text is not null)
+        as n_one_year,
+    count(*) filter (where experience_band = '1 năm' and entry_from_text) as one_year_open,
+    avg(entry_from_text::int) filter (where experience_band = '1 năm') as one_year_open_share
+"""
+
+
 def source_rows() -> list[dict]:
     """Newcomer shares per source group. A description of the sources, not a comparison of years."""
     with common.connect() as connection:
         frame = connection.execute(
-            """
+            f"""
             select
                 coalesce(source_group, 'all') as source_group,
                 count(*) as n,
                 avg(entry_from_experience::int) as experience_field_share,
                 avg(is_entry_level::int) as full_share,
-                count(*) filter (where experience_band = '1 năm') as n_one_year,
-                count(*) filter (where experience_band = '1 năm' and entry_from_text)
-                    as one_year_open,
-                avg(entry_from_text::int) filter (where experience_band = '1 năm')
-                    as one_year_open_share
+                {_ONE_YEAR_COLUMNS}
             from fact_postings
             where year between 2022 and 2025
             group by rollup (source_group)
@@ -88,17 +94,13 @@ def source_rows() -> list[dict]:
             """
         ).df()
         every_year = connection.execute(
-            """
+            f"""
             select
                 'all, every year' as source_group,
                 count(*) as n,
                 avg(entry_from_experience::int) as experience_field_share,
                 avg(is_entry_level::int) as full_share,
-                count(*) filter (where experience_band = '1 năm') as n_one_year,
-                count(*) filter (where experience_band = '1 năm' and entry_from_text)
-                    as one_year_open,
-                avg(entry_from_text::int) filter (where experience_band = '1 năm')
-                    as one_year_open_share
+                {_ONE_YEAR_COLUMNS}
             from fact_postings
             """
         ).df()

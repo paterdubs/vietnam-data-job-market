@@ -21,6 +21,7 @@ Không có nội dung tin, tiêu đề, tên công ty, địa chỉ hay thông t
 | `market_entry_share.csv` | 1 | 15 |
 | `market_entry_change.csv` | 1 | 12 |
 | `market_entry_by_source.csv` | 1 | 5 |
+| `market_entry_one_year.csv` | 1 | 4 |
 | `market_entry_salary.csv` | 1 | 4 |
 | `market_province_share.csv` | 1 | 355 |
 | `market_province_change.csv` | 1 | 21 |
@@ -31,7 +32,7 @@ Không có nội dung tin, tiêu đề, tên công ty, địa chỉ hay thông t
 | `roles_salary_contrast.csv` | 2 | 4 |
 | `roles_salary_disclosure.csv` | 2 | 13 |
 | `roles_entry.csv` | 2 | 5 |
-| `roles_entry_one_year.csv` | 1, 2 | 3 |
+| `roles_entry_one_year.csv` | 2 | 3 |
 | `skills_by_role.csv` | 3, 2 | 325 |
 | `skills_contrast.csv` | 3, 2 | 195 |
 | `skills_pairs.csv` | 3 | 381 |
@@ -167,9 +168,27 @@ Nguồn: `reports/results/b_b3_entry_by_source.csv`.
 | `n` | cỡ mẫu (mẫu số) của dòng |
 | `experience_field_share` | tỷ lệ người mới theo riêng ô kinh nghiệm (0-1) |
 | `full_share` | tỷ lệ người mới sau khi đọc cả tiêu đề và nội dung (0-1) |
-| `n_one_year` | số tin ghi '1 năm' |
+| `n_one_year` | số tin ghi '1 năm' đã đọc nội dung (mẫu số của one_year_open_share) |
 | `one_year_open` | số tin ghi '1 năm' nhưng nhận người mới |
 | `one_year_open_share` | tỷ lệ tin ghi '1 năm' nhưng nhận người mới (0-1) |
+
+## market_entry_one_year.csv
+
+Mỗi dòng là một phạm vi × một nhóm nguồn: tin ghi '1 năm' có câu trong nội dung nhận người mới. Thời kỳ: 2022-2025 (nhóm nguồn A); 2025-2026 (nhóm nguồn C).
+Nguồn: `reports/results/c_entry_one_year_by_source.csv`.
+
+| Cột | Ý nghĩa |
+|---|---|
+| `scope` | all: mọi ngành; data_ai: chỉ tin Data/AI |
+| `source_group` | nhóm nguồn suy đoán A, B, C (all: gộp; AB: A và B) |
+| `period` | năm hoặc khoảng năm |
+| `count` | số tin thỏa điều kiện (tin nhiều tỉnh tính theo trọng số) |
+| `n` | cỡ mẫu (mẫu số) của dòng |
+| `share` | tỷ lệ (0-1) |
+| `wilson_low` | cận dưới khoảng Wilson 95% |
+| `wilson_high` | cận trên khoảng Wilson 95% |
+| `company_low` | cận dưới khoảng 95% lấy mẫu lại theo công ty |
+| `company_high` | cận trên khoảng 95% lấy mẫu lại theo công ty |
 
 ## market_entry_salary.csv
 

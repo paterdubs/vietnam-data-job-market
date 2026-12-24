@@ -101,25 +101,52 @@ def test_overview_numbers_match_reports():
     assert percent(latest["share"]) in shown
 
 
-def test_one_year_shares_are_shown_side_by_side():
+def one_year_result(scope: str, source: str) -> pd.Series:
+    return result("c_entry_one_year_by_source", scope=scope, source_group=source)
+
+
+def test_one_year_shares_are_compared_on_the_same_basis():
     app = open_page("overview")
 
-    market = result("b_b3_entry_by_source", source_group="A")
-    data_ai = result("c_entry_one_year", scenario="all", group="Tất cả Data/AI")
-    assert [m.value for m in app.metric] == [
-        percent(market["one_year_open_share"]),
-        percent(data_ai["share"]),
-    ]
+    every, data_ai = one_year_result("all", "A"), one_year_result("data_ai", "A")
+    assert [m.value for m in app.metric] == [percent(every["share"]), percent(data_ai["share"])]
+    shown = text_of(app)
+    assert f"{vn(data_ai['count'], 0)}/{vn(data_ai['n'], 0)} tin" in shown
+    low, high = data_ai["company_low"], data_ai["company_high"]
+    assert f"{percent(low)} đến {percent(high)}" in shown
 
 
-def test_overview_without_the_one_year_table(published_copy):
-    (published_copy / "roles_entry_one_year.csv").unlink(missing_ok=True)
+def test_the_one_year_note_quotes_the_other_source():
+    shown = text_of(open_page("overview"))
+
+    every, data_ai = one_year_result("all", "C"), one_year_result("data_ai", "C")
+    assert (
+        f"Data/AI {percent(data_ai['share'])} "
+        f"({vn(data_ai['count'], 0)}/{vn(data_ai['n'], 0)} tin), mọi ngành "
+        f"{percent(every['share'])} (n = {vn(every['n'], 0)})"
+    ) in shown
+
+
+def test_the_note_is_right_that_one_source_holds_most_current_data_ai_postings():
+    everything = result("c_structure_scenarios", scenario="all")
+    without_c = result("c_structure_scenarios", scenario="drop_C")
+
+    assert without_c["n"] < everything["n"] / 2
+
+
+@pytest.mark.parametrize("source", ["A", "C"])
+def test_a_small_data_ai_sample_gets_no_share(published_copy, source):
+    path = published_copy / "market_entry_one_year.csv"
+    frame = pd.read_csv(path, encoding="utf-8")
+    small = (frame["scope"] == "data_ai") & (frame["source_group"] == source)
+    frame.loc[small, "n"] = 29
+    frame.to_csv(path, index=False, encoding="utf-8")
 
     app = open_page("overview")
 
     assert_clean(app)
-    assert len(app.metric) == 1
-    assert "Đừng áp con số này cho nghề Data/AI" in text_of(app)
+    assert len(app.metric) == (1 if source == "A" else 2)
+    assert "chưa đủ 30 tin" in text_of(app)
 
 
 def test_roles_numbers_match_reports():
@@ -144,8 +171,9 @@ def test_skills_numbers_match_reports():
     assert f"SQL có trong {percent(sql['share'])} tin" in shown
     summary = json.loads((config.RESULTS_DIR / "c5_summary.json").read_text(encoding="utf-8"))
     assert (
-        f"{summary['raw_interval_excludes_zero']} kỹ năng trông như đi kèm lương khác, "
-        f"sau khi so công bằng còn {summary['significant_after_adjustment']}"
+        f"{summary['raw_interval_excludes_zero']} kỹ năng trông như đi kèm lương khác: "
+        f"so công bằng còn {summary['controlled_interval_excludes_zero']}, trừ việc thử nhiều "
+        f"kỹ năng cùng lúc còn {summary['significant_after_adjustment']}"
     ) in shown
     assert "Chưa đủ bằng chứng" in shown
 

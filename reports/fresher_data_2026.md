@@ -44,11 +44,11 @@ Số tin Data Analyst đáp ứng được (trong 244 tin):
 
 ## 3. Nộp tin không đòi kinh nghiệm trước
 
-Trong tin Data Analyst, 26,3% ghi "không yêu cầu" hoặc "dưới 1 năm" kinh nghiệm (khoảng 21,1–31,4%, n = 354). Hãy lọc và nộp nhóm này trước.
+Trong tin Data Analyst, 26,3% ghi "không yêu cầu" hoặc "dưới 1 năm" kinh nghiệm (khoảng 21,1–31,4%, n = 354).
 
 Tin ghi "1 năm" thì đọc phần yêu cầu, nhưng đừng trông chờ nhiều. Chỉ 13,8% tin Data Analyst loại này nhận người mới (8/58, khoảng 5,7–23,3%). Gộp mọi nghề Data/AI: 14,5% (22/152, khoảng 8,2–21,5%).
 
-**Điều chưa chắc:** các tỷ lệ này phụ thuộc nguồn. Tính cả tin thực tập, fresher, 28,8% tin Data Analyst nhận người mới; bỏ nhóm nguồn chiếm phần lớn thì còn 8,1% (6/74).
+**Điều chưa chắc:** tỷ lệ tùy nguồn và cách đếm (gồm tiêu đề, loại việc; web chỉ đếm nội dung). Tính cả tin thực tập, fresher, 28,8% tin Data Analyst nhận người mới; bỏ nhóm nguồn chiếm phần lớn thì còn 8,1% (6/74).
 
 ## 4. Hỏi lương: coi số dưới đây là điểm tham khảo
 
@@ -65,9 +65,9 @@ Một nửa số tin cho người mới nằm trong khoảng 9,7–25,0 triệu,
 
 ## 5. Đừng chọn đường học vì lời đồn lương cao hay "cơn sốt"
 
-**Lương theo kỹ năng:** xét 40 kỹ năng trên 420 tin, so các tin cùng vị trí, kinh nghiệm, nơi làm. Chưa kỹ năng nào đủ bằng chứng là đi kèm lương cao hơn, chứ không phải là không liên quan. Cũng chưa chắc AI/ML trả cao hơn Data Analyst.
+**Lương theo kỹ năng:** xét 40 kỹ năng trên 420 tin, so các tin cùng vị trí, kinh nghiệm, nơi làm. Chưa kỹ năng nào đủ bằng chứng đi kèm lương cao hơn; chưa phải là không liên quan. Cũng chưa chắc AI/ML trả cao hơn Data Analyst.
 
-**Cơn sốt:** gộp mọi nguồn, số tin Data/AI trên mỗi 10.000 tin tăng từ 6,3 (2022) lên 23,6 (2025), tức 3,8 lần. Chỉ so trong cùng một nguồn thì từ 6,3 lên 10,9, tức 1,7 lần (n = 53 và 155 tin Data/AI). Mức tăng này là 4,6 tin, khoảng 0,8–8,9, đầu dưới sát 0. Phần lớn "cơn sốt" đi cùng việc đổi nguồn.
+**Cơn sốt:** gộp mọi nguồn, số tin Data/AI trên mỗi 10.000 tin tăng từ 6,3 (2022) lên 23,6 (2025), tức 3,8 lần. Chỉ so trong cùng một nguồn thì từ 6,3 lên 10,9, tức 1,7 lần (n = 53 và 155 tin Data/AI). Mức tăng này là 4,6 tin, khoảng 0,8–8,9, đầu dưới sát 0. Gộp nguồn cho mức tăng lớn hơn nhiều.
 
 **Nơi làm:** tin Data/AI tập trung ở Hà Nội 56,2% (khoảng 50,6–62,0%) và TP. Hồ Chí Minh 38,4% (khoảng 33,2–44,1%), n = 1.013. Đổi nguồn thì thứ tự hai nơi đảo.
 
@@ -75,7 +75,7 @@ Một nửa số tin cho người mới nằm trong khoảng 9,7–25,0 triệu,
 
 - Tin tuyển dụng không phải toàn bộ việc làm, hay mức lương bạn sẽ nhận.
 - "Tin nhắc tới" không phải "bắt buộc".
-- Máy đọc tin có sai sót. Đọc kỹ năng: đúng 0,991, tìm được 0,966 (thang 0 đến 1). Nhận vị trí còn sót: tính trên toàn bộ tiêu đề, chỉ tìm được 0,634. Đọc lương đạt 0,970, dưới mức đặt ra 0,980. Xem [báo cáo đánh giá](evaluation.md).
+- Máy đọc tin có sai sót. Đọc kỹ năng: đúng 0,991, tìm được 0,966 (thang 0 đến 1). Nhận vị trí còn sót: ước lượng có trọng số từ 150 tiêu đề, chỉ tìm được 0,634. Đọc lương đạt 0,970, dưới mức đặt ra 0,980. Xem [báo cáo đánh giá](evaluation.md).
 - Số liệu chỉ cho biết điều gì đi cùng nhau, không cho biết nguyên nhân.
 
 ---

@@ -12,7 +12,7 @@
 
 ## Ba bước và sáu bước: mới, cũ, phổ biến
 
-Tổng số tin phù hợp cộng qua 46 hồ sơ (chưa có gì, từng kỹ năng và từng cặp trong 9 kỹ năng thông dụng). "Phổ biến": học các kỹ năng được nhắc nhiều nhất chưa có.
+Tổng số tin phù hợp cộng qua 46 hồ sơ (chưa có gì, từng kỹ năng và từng cặp trong 9 kỹ năng thông dụng: Python, SQL, Excel, Power BI, Tableau, Machine Learning, AWS, Java, C++). "Phổ biến": học các kỹ năng được nhắc nhiều nhất chưa có.
 
 | Vị trí | 3 bước: mới | cũ | phổ biến | 6 bước: mới | cũ | phổ biến |
 |---|---|---|---|---|---|---|

@@ -136,9 +136,29 @@
         "n": "cỡ mẫu (mẫu số) của dòng",
         "experience_field_share": "tỷ lệ người mới theo riêng ô kinh nghiệm (0-1)",
         "full_share": "tỷ lệ người mới sau khi đọc cả tiêu đề và nội dung (0-1)",
-        "n_one_year": "số tin ghi '1 năm'",
+        "n_one_year": "số tin ghi '1 năm' đã đọc nội dung (mẫu số của one_year_open_share)",
         "one_year_open": "số tin ghi '1 năm' nhưng nhận người mới",
         "one_year_open_share": "tỷ lệ tin ghi '1 năm' nhưng nhận người mới (0-1)"
+      }
+    },
+    {
+      "file": "market_entry_one_year.csv",
+      "pages": "1",
+      "rows": 4,
+      "one_row_is": "một phạm vi × một nhóm nguồn: tin ghi '1 năm' có câu trong nội dung nhận người mới",
+      "source": "reports/results/c_entry_one_year_by_source.csv",
+      "period": "2022-2025 (nhóm nguồn A); 2025-2026 (nhóm nguồn C)",
+      "columns": {
+        "scope": "all: mọi ngành; data_ai: chỉ tin Data/AI",
+        "source_group": "nhóm nguồn suy đoán A, B, C (all: gộp; AB: A và B)",
+        "period": "năm hoặc khoảng năm",
+        "count": "số tin thỏa điều kiện (tin nhiều tỉnh tính theo trọng số)",
+        "n": "cỡ mẫu (mẫu số) của dòng",
+        "share": "tỷ lệ (0-1)",
+        "wilson_low": "cận dưới khoảng Wilson 95%",
+        "wilson_high": "cận trên khoảng Wilson 95%",
+        "company_low": "cận dưới khoảng 95% lấy mẫu lại theo công ty",
+        "company_high": "cận trên khoảng 95% lấy mẫu lại theo công ty"
       }
     },
     {
@@ -343,7 +363,7 @@
     },
     {
       "file": "roles_entry_one_year.csv",
-      "pages": "1, 2",
+      "pages": "2",
       "rows": 3,
       "one_row_is": "một nhóm vị trí: tin ghi '1 năm' nhưng nhận người mới",
       "source": "reports/results/c_entry_one_year.csv",

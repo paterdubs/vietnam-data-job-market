@@ -117,7 +117,7 @@ Cỡ mẫu (2022 / 2025): gộp 103.948 / 145.278 tin, riêng lương 103.337 / 
 | Trung vị lương theo vị trí (triệu/tháng) | AI/ML 24,5 (21,2–30,0; 195 tin), Data Engineer 24,5 (22,4–25,5; 74), Data Analyst 17,3 (15,5–19,2; 184) | Thứ tự giữ nguyên. Bỏ C: chỉ còn AI/ML 17,3 (50 tin) và Data Analyst 15,0 (66 tin) |
 | Tỷ lệ tin người mới: Data/AI so với toàn thị trường | Data/AI cao hơn: 29,3% so với 22,8% (chênh 2,2–11,1 điểm %) | **Đổi chiều** khi bỏ A (32,7% so với 46,8%) hoặc bỏ C (12,5% so với 19,2%; 168 tin Data/AI). Bỏ B: vẫn cao hơn |
 
-Hạn chế: số tin Data/AI hiện nay dựa nhiều vào C. Vị trí chưa đủ 30 tin thì không xếp hạng. Khoảng tin cậy của kỹ năng và vị trí chưa tính việc một công ty đăng nhiều tin, nên có thể hẹp hơn thật.
+Khoảng của trung vị lương ở đây và ở `results/notes_data_jobs.md` là hai lần lấy mẫu lại riêng, nên cận có thể lệch nhẹ.\n\nHạn chế: số tin Data/AI hiện nay dựa nhiều vào C. Vị trí chưa đủ 30 tin thì không xếp hạng. Khoảng tin cậy của kỹ năng và vị trí chưa tính việc một công ty đăng nhiều tin, nên có thể hẹp hơn thật.
 
 ## Hạn chế chung
 

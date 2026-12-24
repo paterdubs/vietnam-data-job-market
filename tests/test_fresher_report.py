@@ -223,7 +223,7 @@ def quality_claims() -> list[str]:
     return [
         f"lấy từ {count(total['n'])} tin tuyển dụng",
         f"đúng {values['skills', 'precision']}, tìm được {values['skills', 'recall']}",
-        f"chỉ tìm được {dec(weighted, 3)}.",
+        f"từ {test['tasks']['roles']['n']} tiêu đề, chỉ tìm được {dec(weighted, 3)}.",
         f"đạt {dec(salary['value'], 3)}, dưới mức đặt ra {dec(salary['threshold'], 3)}",
     ]
 

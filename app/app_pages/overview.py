@@ -144,33 +144,57 @@ def entry_share() -> None:
     )
 
 
+def one_year_cell(frame: pd.DataFrame, scope: str, source: str) -> pd.Series | None:
+    """One row of the one-year table; None when it has too few postings to be reported."""
+    found = frame[(frame["scope"] == scope) & (frame["source_group"] == source)]
+    found = found[found["n"] >= data.MIN_N]
+    return None if found.empty else found.iloc[0]
+
+
 def one_year() -> None:
-    market = data.row(data.table("market_entry_by_source"), source_group="A")
-    roles = data.optional_table("roles_entry_one_year")
-    data_ai = None if roles is None else data.row(roles, group=data.ALL_ROLES)
-    every = fmt.pct(market["one_year_open_share"])
-    title = f"Tin “1 năm”: mọi ngành {every} nhận người mới"
-    if data_ai is not None:
-        title += f", riêng Data/AI chỉ {fmt.pct(data_ai['share'])}"
-    st.subheader(title, anchor=False)
+    frame = data.table("market_entry_one_year")
+    every = data.row(frame, scope="all", source_group="A")
+    data_ai = one_year_cell(frame, "data_ai", "A")
+    st.subheader(
+        "Tin “1 năm” nhận người mới nhiều hay ít: tùy rất mạnh vào nguồn tin", anchor=False
+    )
+    st.markdown(
+        "Phần tin ghi “1 năm” mà nội dung có câu nhận người chưa có kinh nghiệm. Hai số dưới "
+        "đây đếm cùng một cách, cùng nguồn (nhóm A), 2022–2025."
+    )
     left, right = st.columns(2)
-    left.metric("Mọi ngành, 2022–2025", fmt.pct(market["one_year_open_share"]))
-    left.caption(
-        f"Phần tin ghi “1 năm” có câu nhận người chưa có kinh nghiệm. "
-        f"n = {fmt.count(market['n_one_year'])} tin."
-    )
+    left.metric("Mọi ngành", fmt.pct(every["share"]))
+    left.caption(f"{fmt.count(every['count'])}/{fmt.count(every['n'])} tin.")
     if data_ai is None:
-        right.markdown("**Đừng áp con số này cho nghề Data/AI**: nó gộp mọi ngành.")
-        return
-    right.metric("Riêng Data/AI, 2025–2026", fmt.pct(data_ai["share"]))
-    right.caption(
-        f"{fmt.count(data_ai['count'])}/{fmt.count(data_ai['n'])} tin ghi “1 năm”. Muốn vào "
-        "Data/AI thì nhìn số này, không phải số bên trái."
+        right.markdown(f"**Data/AI:** chưa đủ {data.MIN_N} tin nên không đưa ra tỷ lệ.")
+    else:
+        right.metric("Riêng Data/AI", fmt.pct(data_ai["share"]))
+        right.caption(
+            f"{fmt.count(data_ai['count'])}/{fmt.count(data_ai['n'])} tin. Khoảng tin cậy 95% "
+            "(lấy mẫu lại theo công ty): "
+            f"{fmt.span(fmt.pct(data_ai['company_low']), fmt.pct(data_ai['company_high']))}."
+        )
+    one_year_elsewhere(frame)
+
+
+def one_year_elsewhere(frame: pd.DataFrame) -> None:
+    """The same count in the source behind most current Data/AI postings."""
+    every = data.row(frame, scope="all", source_group="C")
+    data_ai = one_year_cell(frame, "data_ai", "C")
+    if data_ai is None:
+        found = f"Data/AI chưa đủ {data.MIN_N} tin"
+    else:
+        found = (
+            f"Data/AI {fmt.pct(data_ai['share'])} "
+            f"({fmt.count(data_ai['count'])}/{fmt.count(data_ai['n'])} tin)"
+        )
+    st.markdown(
+        "**Đừng kỳ vọng mức ở trên khi đọc tin đang đăng.** Phần lớn tin Data/AI 2025–2026 đến "
+        f"từ một nguồn khác (nhóm C). Ở đó, đếm cùng cách: {found}, mọi ngành "
+        f"{fmt.pct(every['share'])} (n = {fmt.count(every['n'])}). Hãy đọc phần yêu cầu của "
+        "từng tin."
     )
-    st.caption(
-        "Số Data/AI lệch nhiều giữa 2025 và 2026 vì nguồn dữ liệu đổi, nên đừng đọc là xu "
-        "hướng. Gợi ý cho người mới nằm trong tệp `reports/fresher_data_2026.md` của dự án."
-    )
+    st.caption("Gợi ý cho người mới nằm trong tệp `reports/fresher_data_2026.md` của dự án.")
 
 
 def entry_salary() -> None:

@@ -81,6 +81,11 @@ TABLES: tuple[Table, ...] = (
           "một nhóm nguồn (gồm tỷ lệ tin ghi '1 năm' nhưng nhận người mới)",
           "source_group=source_row n experience_field_share full_share n_one_year one_year_open "
           "one_year_open_share"),
+    Table("market_entry_one_year.csv", "c_entry_one_year_by_source.csv", "1",
+          "2022-2025 (nhóm nguồn A); 2025-2026 (nhóm nguồn C)",
+          "một phạm vi × một nhóm nguồn: tin ghi '1 năm' có câu trong nội dung nhận người mới",
+          "scope=posting_scope source_group=source period=period count n share wilson_low "
+          "wilson_high company_low company_high"),
     Table("market_entry_salary.csv", "b_b3_entry_salary.csv", "1", TREND,
           "một năm: lương tin cho người mới so với tin khác, mọi ngành",
           "year n_entry median_entry n_other median_other difference ci_low ci_high "
@@ -129,7 +134,7 @@ TABLES: tuple[Table, ...] = (
           "group=role count n share wilson_low wilson_high company_low company_high "
           "role_share_of_entry role_share_of_all",
           _ALL),
-    Table("roles_entry_one_year.csv", "c_entry_one_year.csv", "1, 2", CURRENT,
+    Table("roles_entry_one_year.csv", "c_entry_one_year.csv", "2", CURRENT,
           "một nhóm vị trí: tin ghi '1 năm' nhưng nhận người mới",
           "group=role count n share wilson_low wilson_high company_low company_high",
           _ALL),
@@ -343,7 +348,7 @@ COLUMN_HELP = {
     "n_data_ai": "số tin Data/AI",
     "n_entry": "số tin cho người mới",
     "n_entry_level": "số tin nhận người mới",
-    "n_one_year": "số tin ghi '1 năm'",
+    "n_one_year": "số tin ghi '1 năm' đã đọc nội dung (mẫu số của one_year_open_share)",
     "n_other": "số tin khác",
     "n_postings": "số tin được xét",
     "n_with": "số tin có kỹ năng",
@@ -397,6 +402,7 @@ COLUMN_HELP = {
     "same_sign_excluding_zero": "số cách tính giữ dấu và khoảng không chứa 0",
     "scenario": "kịch bản đếm hoặc bỏ nhóm nguồn",
     "scenarios": "số cách tính được thử",
+    "scope": "all: mọi ngành; data_ai: chỉ tin Data/AI",
     "share": "tỷ lệ (0-1)",
     "share_a": "tỷ lệ tin có kỹ năng ở vị trí a (0-1)",
     "share_all": "tỷ lệ kỹ năng trong mọi tin (0-1)",

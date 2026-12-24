@@ -9,6 +9,7 @@ import re
 import sys
 from functools import lru_cache
 
+import duckdb
 import numpy as np
 import pandas as pd
 import pytest
@@ -18,6 +19,7 @@ from vnjobs import config
 sys.path.insert(0, str(config.PROJECT_ROOT))
 
 from analysis import b_common as bc  # noqa: E402
+from analysis import b_entry as entry  # noqa: E402
 from analysis import b_provinces as provinces  # noqa: E402
 from analysis import b_salary as salary  # noqa: E402
 
@@ -147,6 +149,43 @@ def test_a_posting_in_two_provinces_counts_half_in_each():
     assert every[provinces.HCM].value == pytest.approx(0.5)
     assert every[provinces.TWO_CITIES].value == pytest.approx(2 / 3)
     assert known[provinces.HCM].value == pytest.approx(0.75)
+
+
+def test_the_one_year_share_is_counted_among_the_postings_whose_text_was_read(
+    tmp_path, monkeypatch
+):
+    warehouse = tmp_path / "made-up.duckdb"
+    with duckdb.connect(str(warehouse)) as connection:
+        connection.execute(
+            """
+            create table fact_postings as
+            select * from (values
+                (2022, 'A', '1 năm', false, true, true),
+                (2022, 'A', '1 năm', false, false, false),
+                -- A range such as "1 - 2 năm": the text is never read.
+                (2022, 'A', '1 năm', false, false, null),
+                (2022, 'A', '2 năm', false, false, null)
+            ) as made_up(
+                year, source_group, experience_band, entry_from_experience, is_entry_level,
+                entry_from_text
+            )
+            """
+        )
+    monkeypatch.setenv(config.WAREHOUSE_ENV_VAR, str(warehouse))
+
+    for row in entry.source_rows():
+        assert (row["n"], row["n_one_year"], row["one_year_open"]) == (4, 2, 1)
+        assert row["one_year_open_share"] == pytest.approx(0.5)
+
+
+@pytest.mark.parametrize("path", [config.RESULTS_DIR / "b_b3_entry_by_source.csv",
+                                  config.PUBLISHED_DIR / "market_entry_by_source.csv"])  # fmt: skip
+def test_the_saved_one_year_share_equals_open_over_read(path):
+    frame = pd.read_csv(path, encoding="utf-8")
+
+    assert frame["one_year_open_share"].tolist() == pytest.approx(
+        (frame["one_year_open"] / frame["n_one_year"]).tolist(), abs=1e-6
+    )
 
 
 # --- The notes against the saved results --------------------------------------

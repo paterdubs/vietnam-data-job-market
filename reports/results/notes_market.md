@@ -134,13 +134,13 @@ Tách theo số năm kinh nghiệm yêu cầu:
 
 **Kết luận.** Trong tin đòi "1 năm" của nguồn A, 41,5% có câu nhận người chưa có kinh nghiệm (n = 129.585).
 
-- Số: trên mọi tin, mọi nguồn, mọi năm, tỷ lệ này là 37,9% (n = 149.098). Riêng B chỉ 5,4% (n = 6.707), nên kết quả rất phụ thuộc nguồn.
+- Số: trên mọi tin, mọi nguồn, mọi năm, tỷ lệ này là 37,9% (n = 146.642). Riêng B chỉ 5,4% (n = 6.703), nên kết quả rất phụ thuộc nguồn.
 - Hạn chế: nhận ra bằng luật tìm câu chữ, chưa đo độ chính xác riêng. Nên đọc kỹ tin trước khi nộp.
 - Nguồn: `b_b3_entry_year.csv`, `b_b3_entry_by_source.csv`, `b_b3_field_values.csv`
 
 **Kết luận.** Chưa đủ bằng chứng là cơ hội cho người mới tăng hay giảm từ 2022 đến 2025.
 
-- Số: từ 14,2% đến 15,7%, thay đổi +1,4 điểm (−1,1 đến 4,7). Bỏ 1% công ty đăng nhiều nhất thì thành giảm, 14,8% còn 13,6%, −1,3 điểm (−1,8 đến −0,8).
+- Số: từ 14,2% đến 15,7%, thay đổi +1,4 điểm (−1,1 đến 4,7). Bỏ 1% công ty đăng nhiều nhất thì thành giảm, 14,8% còn 13,5%, −1,3 điểm (−1,8 đến −0,8).
 - Hạn chế: chiều thay đổi phụ thuộc vài công ty lớn.
 - Nguồn: `b_b3_entry_changes.csv`
 
@@ -186,7 +186,7 @@ Tin ghi nhiều tỉnh được chia đều trọng số. "Mọi tin" tính cả
 
 **Kết luận.** Chưa chắc phần của hai thành phố giảm.
 
-- Số: tính mọi tin thì giảm 3,5 điểm (−6,1 đến −0,6). Bỏ tin không rõ tỉnh thì −1,8 điểm (−4,5 đến 1,0).
+- Số: tính mọi tin thì giảm 3,5 điểm (−6,1 đến −0,6). Bỏ tin không rõ tỉnh thì −1,7 điểm (−4,5 đến 1,0).
 - Hạn chế: tỷ lệ không rõ tỉnh tăng từ 2,3% lên 4,4%, đủ làm đổi kết luận.
 - Nguồn: `b_b4_province_changes.csv`
 

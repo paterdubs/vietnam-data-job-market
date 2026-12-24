@@ -277,6 +277,8 @@ Lương của một tin là trung điểm (trung bình nhân) của khoảng ghi
 | AI/ML Engineer | 195 | 15,0 | 24,5 | 38,7 | 21,2–30,0 |
 | Data Engineer | 74 | 17,3 | 24,5 | 36,9 | 22,4–26,5 |
 
+Khoảng của trung vị ở đây và ở `../source_shift.md` là hai lần lấy mẫu lại riêng, nên cận có thể lệch nhẹ.
+
 **Kết luận.** Trung vị của AI/ML Engineer và Data Engineer cao hơn Data Analyst. Giữa AI/ML Engineer và Data Engineer chưa đủ bằng chứng là khác nhau.
 
 - Số: chênh AI/ML Engineer − Data Analyst 7,2 triệu (khoảng 3,9–12,7); Data Engineer − Data Analyst 7,2 triệu (khoảng 4,6–9,5).

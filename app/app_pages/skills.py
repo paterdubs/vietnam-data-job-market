@@ -158,8 +158,8 @@ def pay() -> None:
         "để học chỉ vì một con số lương trên mạng."
     )
     layout.figure(
-        f"{fmt.count(steps[0])} kỹ năng trông như đi kèm lương khác, sau khi so công bằng còn "
-        f"{fmt.count(steps[2])}",
+        f"{fmt.count(steps[0])} kỹ năng trông như đi kèm lương khác: so công bằng còn "
+        f"{fmt.count(steps[1])}, trừ việc thử nhiều kỹ năng cùng lúc còn {fmt.count(steps[2])}",
         f"Số kỹ năng còn đáng tin qua từng bước, trên {fmt.count(considered)} kỹ năng được xét "
         f"(“AI”, “NoSQL” để riêng). “So công bằng” là so các tin giống nhau về vị trí, kinh "
         f"nghiệm, nơi làm, năm, nguồn và số kỹ năng liệt kê. "

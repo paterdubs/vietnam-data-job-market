@@ -90,6 +90,7 @@ def vocabulary() -> Vocabulary:
         "province": provinces | {"TP. Hồ Chí Minh + Hà Nội"},
         "experience_band": bands,
         "source": sources,
+        "posting_scope": {"all", "data_ai"},
         "source_row": sources | {"all, every year"},
         "role_or_source": roles | sources,
         "structure_item": roles
