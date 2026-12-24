@@ -35,6 +35,10 @@ JSONL, UTF-8, mỗi dòng một mẫu, trong `data/labels/dev/` và `data/labels
 | `roles.jsonl` | `id`, `role`, `labeler`, `reviewed` |
 | `salary.jsonl` | `id`, `min`, `max`, `currency`, `period`, `is_one_sided`, `status`, `labeler`, `reviewed` |
 | `provinces.jsonl` | `id`, `provinces` (danh sách `{province, old_provinces}`), `labeler`, `reviewed` |
+| `roles.reviewed.jsonl`, `skills.reviewed.jsonl` | kết quả duyệt: `id`, `decision` (`accepted`, `edited`, `skipped`), nhãn, `reviewed_at`; vị trí có thêm `blind`, `first_choice` |
+
+- Duyệt bằng `tools/label_app.py`. File nhãn sơ bộ không bị sửa, nên đếm được số nhãn sơ bộ mà người duyệt đã đổi. Mục `skipped` chưa được tính là đã duyệt.
+- Với vị trí, app mặc định giấu nhãn sơ bộ cho tới khi người duyệt chọn (`blind: true`). Với kỹ năng, người duyệt thấy nhãn sơ bộ ngay từ đầu, nên kết quả có thể nghiêng về nhãn đó.
 
 ## 4. Kỹ năng
 
