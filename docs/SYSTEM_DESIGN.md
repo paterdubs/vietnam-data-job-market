@@ -103,7 +103,7 @@ flowchart LR
 |---|---|---|---|
 | [tinixai/vietnamese-job-descriptions](https://huggingface.co/datasets/tinixai/vietnamese-job-descriptions) | 606.878 tin, 14 cột, 2022–2026 | CC BY-NC 4.0 | Dữ liệu chính |
 | [dinhieufam/VietJobs](https://huggingface.co/datasets/dinhieufam/VietJobs) | 48.092 tin TopCV năm 2025 | **Thẻ dataset không ghi.** Repo GitHub ghi MIT cho dự án | Chỉ đối chứng trên máy |
-| [World Bank FP.CPI.TOTL.ZG](https://api.worldbank.org/v2/country/VNM/indicator/FP.CPI.TOTL.ZG?format=json) | Lạm phát Việt Nam theo năm | Xác nhận khi viết README | Tính lương thực |
+| [World Bank FP.CPI.TOTL.ZG](https://api.worldbank.org/v2/country/VNM/indicator/FP.CPI.TOTL.ZG?format=json) | Lạm phát Việt Nam theo năm | CC BY 4.0 (số gốc của IMF) | Tính lương thực |
 
 Quy tắc công bố:
 
