@@ -1,0 +1,1154 @@
+scenario,role,skill_a,skill_b,shared,n_a,n_b,n,lift,ci_low,ci_high
+all,AI/ML Engineer,AWS,Azure,46,55,49,296,5.052319,3.858319,6.857549
+all,AI/ML Engineer,AWS,GCP,41,55,45,296,4.903434,3.774461,6.7019
+all,AI/ML Engineer,Azure,GCP,36,49,45,296,4.832653,3.662175,6.502922
+all,AI/ML Engineer,LangChain,Vector Database,34,52,47,296,4.11784,3.244957,5.520868
+all,AI/ML Engineer,C,C++,43,47,74,296,3.659574,2.716967,5.454951
+all,AI/ML Engineer,RAG,Vector Database,38,73,47,296,3.278345,2.649542,4.211929
+all,AI/ML Engineer,LangChain,RAG,38,52,73,296,2.963119,2.396791,3.680936
+all,AI/ML Engineer,Docker,Kubernetes,32,109,32,296,2.715596,2.201252,3.582689
+all,AI/ML Engineer,Docker,MLflow,30,109,31,296,2.627996,2.122931,3.379747
+all,AI/ML Engineer,C,Git,31,47,79,296,2.471317,0.675019,3.102067
+all,AI/ML Engineer,Docker,Flask,30,109,33,296,2.468724,1.937778,3.178273
+all,AI/ML Engineer,CI/CD,Docker,30,36,109,296,2.262997,1.74833,2.970173
+all,AI/ML Engineer,Docker,FastAPI,35,109,42,296,2.262997,1.765008,2.822501
+all,AI/ML Engineer,Docker,REST API,39,109,49,296,2.161393,1.693004,2.738639
+all,AI/ML Engineer,Docker,Git,61,109,79,296,2.096853,1.77347,2.5175
+all,AI/ML Engineer,LLM,Prompt Engineering,42,138,44,296,2.047431,1.742691,2.464406
+all,AI/ML Engineer,C,Docker,35,47,109,296,2.022253,1.151052,2.396444
+all,AI/ML Engineer,LLM,LangChain,49,138,52,296,2.021182,1.722012,2.438341
+all,AI/ML Engineer,LLM,RAG,66,138,73,296,1.93925,1.665147,2.319662
+all,AI/ML Engineer,LLM,Vector Database,42,138,47,296,1.916744,1.605936,2.317241
+all,AI/ML Engineer,Keras,NLP,31,39,126,296,1.867318,1.405474,2.291433
+all,AI/ML Engineer,Docker,Microservices,33,109,48,296,1.866972,1.304221,2.371681
+all,AI/ML Engineer,Keras,TensorFlow,39,39,163,296,1.815951,1.611644,2.108548
+all,AI/ML Engineer,Fine-tuning,RAG,31,70,73,296,1.795695,1.275196,2.460113
+all,AI/ML Engineer,AI Agents,LLM,49,59,138,296,1.78138,1.53391,2.106133
+all,AI/ML Engineer,Keras,PyTorch,39,39,169,296,1.751479,1.554857,2.007374
+all,AI/ML Engineer,C++,Git,34,74,79,296,1.721519,0.893451,2.082357
+all,AI/ML Engineer,PyTorch,TensorFlow,159,169,163,296,1.708498,1.525638,1.948177
+all,AI/ML Engineer,PyTorch,scikit-learn,59,169,61,296,1.694054,1.504358,1.944503
+all,AI/ML Engineer,C,NLP,33,47,126,296,1.649443,0.680852,1.948651
+all,AI/ML Engineer,C,TensorFlow,42,47,163,296,1.622765,1.350882,1.865523
+all,AI/ML Engineer,TensorFlow,scikit-learn,54,163,61,296,1.607563,1.395297,1.875023
+all,AI/ML Engineer,Computer Vision,TensorFlow,97,110,163,296,1.601339,1.42828,1.828402
+all,AI/ML Engineer,Fine-tuning,LLM,52,70,138,296,1.593375,1.330218,1.860851
+all,AI/ML Engineer,Computer Vision,Deep Learning,95,110,161,296,1.587804,1.408422,1.802281
+all,AI/ML Engineer,C++,TensorFlow,64,74,163,296,1.570552,1.376711,1.776851
+all,AI/ML Engineer,Microservices,NLP,32,48,126,296,1.566138,1.060553,1.912246
+all,AI/ML Engineer,Computer Vision,NLP,73,110,126,296,1.559019,1.315926,1.841046
+all,AI/ML Engineer,MLOps,NLP,44,67,126,296,1.542762,1.179967,1.876117
+all,AI/ML Engineer,Docker,MLOps,38,109,67,296,1.540189,1.049953,1.944291
+all,AI/ML Engineer,NLP,REST API,32,126,49,296,1.534176,0.963987,1.912012
+all,AI/ML Engineer,Git,NLP,51,79,126,296,1.516576,1.163458,1.76331
+all,AI/ML Engineer,Computer Vision,PyTorch,95,110,169,296,1.512641,1.353637,1.714425
+all,AI/ML Engineer,Generative AI,LLM,41,60,138,296,1.4657,1.183796,1.821071
+all,AI/ML Engineer,C,PyTorch,39,47,169,296,1.453355,1.032597,1.659267
+all,AI/ML Engineer,Docker,NLP,67,109,126,296,1.444008,1.224225,1.652321
+all,AI/ML Engineer,C++,PyTorch,61,74,169,296,1.443787,1.254092,1.622673
+all,AI/ML Engineer,Fine-tuning,NLP,43,70,126,296,1.443084,1.073024,1.745478
+all,AI/ML Engineer,NLP,TensorFlow,99,126,163,296,1.426819,1.285963,1.585971
+all,AI/ML Engineer,Hugging Face,PyTorch,30,37,169,296,1.420118,1.158763,1.678625
+all,AI/ML Engineer,C++,Computer Vision,39,74,110,296,1.418182,0.979013,1.863435
+all,AI/ML Engineer,Computer Vision,MLOps,35,110,67,296,1.405699,0.894365,1.758143
+all,AI/ML Engineer,Deep Learning,MLOps,51,161,67,296,1.399462,1.159043,1.608274
+all,AI/ML Engineer,Docker,Fine-tuning,36,109,70,296,1.396592,0.939834,1.75164
+all,AI/ML Engineer,Machine Learning,scikit-learn,60,209,61,296,1.39305,1.247092,1.575404
+all,AI/ML Engineer,NLP,PyTorch,100,126,169,296,1.390063,1.265086,1.533761
+all,AI/ML Engineer,Deep Learning,scikit-learn,46,161,61,296,1.386417,1.161607,1.63959
+all,AI/ML Engineer,Deep Learning,PyTorch,127,161,169,296,1.381602,1.259678,1.534214
+all,AI/ML Engineer,Deep Learning,TensorFlow,122,161,163,296,1.376062,1.248672,1.542971
+all,AI/ML Engineer,MLflow,Machine Learning,30,31,209,296,1.370582,1.191757,1.540118
+all,AI/ML Engineer,Deep Learning,FastAPI,31,161,42,296,1.356995,0.89716,1.616688
+all,AI/ML Engineer,MLOps,Machine Learning,64,67,209,296,1.352853,1.227582,1.501541
+all,AI/ML Engineer,Deep Learning,Microservices,35,161,48,296,1.34058,0.927779,1.585522
+all,AI/ML Engineer,FastAPI,TensorFlow,31,42,163,296,1.340345,0.91315,1.608924
+all,AI/ML Engineer,Docker,scikit-learn,30,109,61,296,1.335539,0.97919,1.82177
+all,AI/ML Engineer,Deep Learning,Machine Learning,151,161,209,296,1.328301,1.21135,1.470791
+all,AI/ML Engineer,Deep Learning,NLP,90,161,126,296,1.313221,1.136524,1.506131
+all,AI/ML Engineer,LLM,NLP,77,138,126,296,1.310789,1.097462,1.519859
+all,AI/ML Engineer,Docker,RAG,35,109,73,296,1.301998,0.974006,1.739645
+all,AI/ML Engineer,Azure,Machine Learning,45,49,209,296,1.300654,1.159649,1.474127
+all,AI/ML Engineer,FastAPI,PyTorch,31,42,169,296,1.292759,0.871692,1.544061
+all,AI/ML Engineer,GCP,Machine Learning,41,45,209,296,1.290377,1.134869,1.464255
+all,AI/ML Engineer,AWS,Machine Learning,50,55,209,296,1.287516,1.135994,1.465729
+all,AI/ML Engineer,C++,NLP,40,74,126,296,1.269841,0.749253,1.512362
+all,AI/ML Engineer,Docker,PyTorch,79,109,169,296,1.269421,1.106739,1.409857
+all,AI/ML Engineer,Deep Learning,GCP,31,161,45,296,1.266529,1.019958,1.5407
+all,AI/ML Engineer,Computer Vision,Machine Learning,98,110,209,296,1.261766,1.133522,1.410666
+all,AI/ML Engineer,CI/CD,Machine Learning,32,36,209,296,1.258905,1.088543,1.444494
+all,AI/ML Engineer,NLP,RAG,39,126,73,296,1.255055,0.968761,1.599414
+all,AI/ML Engineer,GCP,TensorFlow,31,45,163,296,1.250988,0.998636,1.532163
+all,AI/ML Engineer,C++,Docker,34,74,109,296,1.247706,0.519079,1.567713
+all,AI/ML Engineer,MLOps,TensorFlow,46,67,163,296,1.246772,0.990328,1.451908
+all,AI/ML Engineer,Microservices,PyTorch,34,48,169,296,1.240631,0.861407,1.496921
+all,AI/ML Engineer,MLOps,PyTorch,47,67,169,296,1.22865,0.980254,1.428332
+all,AI/ML Engineer,Hugging Face,Machine Learning,32,37,209,296,1.22488,1.028797,1.420594
+all,AI/ML Engineer,Azure,TensorFlow,33,49,163,296,1.222987,0.982363,1.474556
+all,AI/ML Engineer,REST API,TensorFlow,33,49,163,296,1.222987,0.805086,1.506662
+all,AI/ML Engineer,Git,PyTorch,55,79,169,296,1.219384,0.927479,1.394852
+all,AI/ML Engineer,Git,TensorFlow,53,79,163,296,1.218296,0.90246,1.407718
+all,AI/ML Engineer,C++,Deep Learning,49,74,161,296,1.217391,0.923795,1.532611
+all,AI/ML Engineer,Docker,TensorFlow,73,109,163,296,1.216187,1.031373,1.35589
+all,AI/ML Engineer,PyTorch,REST API,34,169,49,296,1.215312,0.846046,1.471193
+all,AI/ML Engineer,Microservices,TensorFlow,32,48,163,296,1.210634,0.781582,1.478869
+all,AI/ML Engineer,GCP,PyTorch,31,45,169,296,1.206575,0.971198,1.459699
+all,AI/ML Engineer,Fine-tuning,PyTorch,48,70,169,296,1.201014,0.969808,1.390547
+all,AI/ML Engineer,Deep Learning,REST API,32,161,49,296,1.200659,0.777156,1.478666
+all,AI/ML Engineer,Machine Learning,PyTorch,143,209,169,296,1.198381,1.100923,1.312539
+all,AI/ML Engineer,Machine Learning,TensorFlow,137,209,163,296,1.19036,1.086592,1.305079
+all,AI/ML Engineer,Machine Learning,Microservices,40,209,48,296,1.180223,0.940383,1.340878
+all,AI/ML Engineer,Machine Learning,NLP,105,209,126,296,1.180223,1.037112,1.323419
+all,AI/ML Engineer,Azure,PyTorch,33,49,169,296,1.179568,0.949289,1.433012
+all,AI/ML Engineer,C,Python,47,47,251,296,1.179283,1.114943,1.255143
+all,AI/ML Engineer,C++,Python,74,74,251,296,1.179283,1.114943,1.255143
+all,AI/ML Engineer,FastAPI,Python,42,42,251,296,1.179283,1.114943,1.255143
+all,AI/ML Engineer,Flask,Python,33,33,251,296,1.179283,1.114943,1.255143
+all,AI/ML Engineer,Java,Python,43,43,251,296,1.179283,1.114943,1.255143
+all,AI/ML Engineer,Keras,Python,39,39,251,296,1.179283,1.114943,1.255143
+all,AI/ML Engineer,Python,scikit-learn,61,251,61,296,1.179283,1.114943,1.255143
+all,AI/ML Engineer,Generative AI,NLP,30,60,126,296,1.174603,0.877527,1.545616
+all,AI/ML Engineer,Fine-tuning,TensorFlow,45,70,163,296,1.167397,0.922008,1.362672
+all,AI/ML Engineer,LangChain,Python,51,52,251,296,1.156604,1.082125,1.234822
+all,AI/ML Engineer,AWS,TensorFlow,35,55,163,296,1.155605,0.937429,1.406558
+all,AI/ML Engineer,Python,REST API,48,251,49,296,1.155216,1.076003,1.23913
+all,AI/ML Engineer,FastAPI,Machine Learning,34,42,209,296,1.146503,0.85551,1.338182
+all,AI/ML Engineer,AWS,PyTorch,36,55,169,296,1.146423,0.92504,1.377798
+all,AI/ML Engineer,Python,TensorFlow,158,251,163,296,1.143109,1.085953,1.211107
+all,AI/ML Engineer,Docker,LLM,58,109,138,296,1.141338,0.851951,1.37991
+all,AI/ML Engineer,AWS,Deep Learning,34,55,161,296,1.136533,0.884596,1.384343
+all,AI/ML Engineer,NLP,Python,121,126,251,296,1.132486,1.073934,1.200304
+all,AI/ML Engineer,PyTorch,Python,162,169,251,296,1.130437,1.075877,1.199092
+all,AI/ML Engineer,Machine Learning,REST API,39,209,49,296,1.127234,0.880106,1.314328
+all,AI/ML Engineer,GCP,Python,43,45,251,296,1.12687,1.034145,1.21594
+all,AI/ML Engineer,Azure,Deep Learning,30,49,161,296,1.125618,0.862261,1.402507
+all,AI/ML Engineer,Computer Vision,Git,33,110,79,296,1.124051,0.626455,1.517072
+all,AI/ML Engineer,Python,SQL,39,251,41,296,1.121757,1.008603,1.224916
+all,AI/ML Engineer,Java,Machine Learning,34,43,209,296,1.11984,0.925856,1.315256
+all,AI/ML Engineer,Hugging Face,Python,35,37,251,296,1.115538,1.017152,1.210127
+all,AI/ML Engineer,Docker,Python,103,109,251,296,1.114368,1.04834,1.183987
+all,AI/ML Engineer,Kubernetes,Python,30,32,251,296,1.105578,0.982498,1.205349
+all,AI/ML Engineer,Git,Python,74,79,251,296,1.104645,1.032869,1.179376
+all,AI/ML Engineer,Python,Vector Database,44,251,47,296,1.104009,1.000704,1.197004
+all,AI/ML Engineer,Deep Learning,Generative AI,36,161,60,296,1.103106,0.850577,1.347737
+all,AI/ML Engineer,LLM,Python,128,138,251,296,1.093828,1.038137,1.155724
+all,AI/ML Engineer,Generative AI,Machine Learning,46,60,209,296,1.085805,0.912255,1.281548
+all,AI/ML Engineer,Azure,Python,45,49,251,296,1.083015,0.973144,1.193655
+all,AI/ML Engineer,Computer Vision,Python,101,110,251,296,1.082796,1.007021,1.158649
+all,AI/ML Engineer,Python,RAG,67,251,73,296,1.082356,1.004654,1.16359
+all,AI/ML Engineer,Microservices,Python,44,48,251,296,1.081009,0.951722,1.185394
+all,AI/ML Engineer,Docker,Machine Learning,83,109,209,296,1.078443,0.902302,1.24021
+all,AI/ML Engineer,AWS,Python,50,55,251,296,1.072075,0.960096,1.176118
+all,AI/ML Engineer,Machine Learning,Python,190,209,251,296,1.072075,1.02869,1.123641
+all,AI/ML Engineer,Prompt Engineering,Python,40,44,251,296,1.072075,0.95981,1.163133
+all,AI/ML Engineer,Machine Learning,SQL,31,209,41,296,1.070837,0.859613,1.283852
+all,AI/ML Engineer,Deep Learning,Docker,63,161,109,296,1.062625,0.85453,1.258246
+all,AI/ML Engineer,Deep Learning,Python,145,161,251,296,1.062087,1.011969,1.115058
+all,AI/ML Engineer,Computer Vision,Docker,43,110,109,296,1.061551,0.728153,1.350022
+all,AI/ML Engineer,AI Agents,Python,53,59,251,296,1.059356,0.961236,1.154416
+all,AI/ML Engineer,Git,LLM,38,79,138,296,1.031737,0.63618,1.379345
+all,AI/ML Engineer,Machine Learning,RAG,53,209,73,296,1.028249,0.86612,1.198867
+all,AI/ML Engineer,LLM,MLOps,32,138,67,296,1.024443,0.717484,1.441814
+all,AI/ML Engineer,Git,Machine Learning,57,79,209,296,1.021864,0.789143,1.242078
+all,AI/ML Engineer,MLOps,Python,58,67,251,296,1.020872,0.89967,1.115181
+all,AI/ML Engineer,CI/CD,Python,31,36,251,296,1.015494,0.881995,1.149032
+all,AI/ML Engineer,C++,Machine Learning,53,74,209,296,1.014354,0.747947,1.247094
+all,AI/ML Engineer,Fine-tuning,Python,60,70,251,296,1.010814,0.891566,1.095497
+all,AI/ML Engineer,LangChain,Machine Learning,37,52,209,296,1.007729,0.818965,1.202244
+all,AI/ML Engineer,Deep Learning,RAG,40,161,73,296,1.007402,0.789033,1.218616
+all,AI/ML Engineer,Deep Learning,Git,43,161,79,296,1.000708,0.677846,1.269786
+all,AI/ML Engineer,LLM,Machine Learning,97,138,209,296,0.995493,0.884952,1.112419
+all,AI/ML Engineer,LLM,PyTorch,77,138,169,296,0.977275,0.829267,1.10608
+all,AI/ML Engineer,LLM,TensorFlow,74,138,163,296,0.973771,0.813324,1.107763
+all,AI/ML Engineer,C,Machine Learning,32,47,209,296,0.964268,0.56129,1.333835
+all,AI/ML Engineer,Machine Learning,Vector Database,32,209,47,296,0.964268,0.761772,1.184635
+all,AI/ML Engineer,Deep Learning,LLM,72,161,138,296,0.959222,0.824441,1.095683
+all,AI/ML Engineer,Deep Learning,Fine-tuning,35,161,70,296,0.919255,0.652217,1.220476
+all,AI/ML Engineer,C++,LLM,31,74,138,296,0.898551,0.487559,1.214528
+all,AI/ML Engineer,Fine-tuning,Machine Learning,44,70,209,296,0.890226,0.673726,1.129278
+all,AI/ML Engineer,AI Agents,Machine Learning,37,59,209,296,0.888168,0.696915,1.069165
+all,AI/ML Engineer,PyTorch,RAG,37,169,73,296,0.887736,0.683571,1.079801
+all,AI/ML Engineer,RAG,TensorFlow,35,73,163,296,0.870661,0.662479,1.076635
+all,AI/ML Engineer,Generative AI,Python,44,60,251,296,0.864807,0.72237,0.996523
+all,AI/ML Engineer,Computer Vision,LLM,41,110,138,296,0.799473,0.596536,1.019081
+all,Data Analyst,Python,R,48,129,50,294,2.187907,1.904887,2.529564
+all,Data Analyst,Machine Learning,Python,34,42,129,294,1.844961,1.529973,2.203978
+all,Data Analyst,Power BI,Tableau,114,173,117,294,1.655847,1.493332,1.845206
+all,Data Analyst,R,Tableau,32,50,117,294,1.608205,1.233483,2.022132
+all,Data Analyst,Looker Studio,Power BI,33,35,173,294,1.602312,1.404733,1.80538
+all,Data Analyst,Python,Statistics,42,129,61,294,1.569196,1.305698,1.876903
+all,Data Analyst,R,SQL,48,50,194,294,1.454845,1.323222,1.619957
+all,Data Analyst,Statistics,Tableau,35,61,117,294,1.441782,1.142452,1.75297
+all,Data Analyst,Data Warehouse,SQL,57,60,194,294,1.439691,1.297898,1.608172
+all,Data Analyst,Data Modeling,SQL,35,37,194,294,1.433547,1.26079,1.628545
+all,Data Analyst,Data Warehouse,Python,37,60,129,294,1.405426,1.110601,1.705194
+all,Data Analyst,Python,SQL,118,129,194,294,1.386238,1.271909,1.526021
+all,Data Analyst,Python,Tableau,71,129,117,294,1.383025,1.188899,1.612338
+all,Data Analyst,SQL,Tableau,104,194,117,294,1.347079,1.240627,1.481264
+all,Data Analyst,SQL,Statistics,53,194,61,294,1.316715,1.178901,1.480441
+all,Data Analyst,Power BI,Statistics,45,173,61,294,1.253672,1.07392,1.440826
+all,Data Analyst,Machine Learning,SQL,34,42,194,294,1.226804,1.052594,1.40002
+all,Data Analyst,Power BI,SQL,138,173,194,294,1.208867,1.125555,1.308461
+all,Data Analyst,Power BI,R,35,173,50,294,1.189595,0.954847,1.416672
+all,Data Analyst,Power BI,Python,88,173,129,294,1.159296,1.041007,1.298133
+all,Data Analyst,Excel,Power BI,108,160,173,294,1.14711,1.050274,1.258229
+all,Data Analyst,Excel,Tableau,67,160,117,294,1.052244,0.925504,1.193486
+all,Data Analyst,Data Warehouse,Power BI,37,60,173,294,1.047977,0.812888,1.278173
+all,Data Analyst,Excel,SQL,107,160,194,294,1.013466,0.922248,1.091341
+all,Data Analyst,Excel,Python,64,160,129,294,0.911628,0.779306,1.031389
+all,Data Analyst,Excel,Statistics,30,160,61,294,0.903689,0.701237,1.124015
+all,Data Engineer,Azure,GCP,38,52,47,130,2.021277,1.686852,2.545634
+all,Data Engineer,AWS,GCP,40,58,47,130,1.907557,1.578855,2.397557
+all,Data Engineer,AWS,Azure,39,58,52,130,1.681034,1.372651,2.071446
+all,Data Engineer,Hadoop,Spark,46,49,74,130,1.6492,1.423193,1.973568
+all,Data Engineer,Data Lake,Data Modeling,32,47,54,130,1.639086,1.335578,2.013585
+all,Data Engineer,Kafka,Spark,34,38,74,130,1.571835,1.349745,1.905739
+all,Data Engineer,Data Lake,Data Warehouse,41,47,78,130,1.453901,1.253901,1.710703
+all,Data Engineer,Azure,Data Modeling,30,52,54,130,1.388889,1.116337,1.669415
+all,Data Engineer,Data Modeling,Data Warehouse,45,54,78,130,1.388889,1.201612,1.621242
+all,Data Engineer,Airflow,Data Warehouse,35,43,78,130,1.356589,1.133964,1.63507
+all,Data Engineer,Java,Spark,34,45,74,130,1.327327,1.133279,1.582839
+all,Data Engineer,ETL,Scala,31,90,34,130,1.316993,1.162777,1.525424
+all,Data Engineer,Data Warehouse,Java,35,78,45,130,1.296296,1.083328,1.579784
+all,Data Engineer,Data Warehouse,ETL,69,78,90,130,1.277778,1.161856,1.44944
+all,Data Engineer,Airflow,ETL,38,43,90,130,1.276486,1.106154,1.477825
+all,Data Engineer,AWS,ETL,51,58,90,130,1.270115,1.122889,1.458109
+all,Data Engineer,Airflow,Spark,31,43,74,130,1.266499,0.995743,1.50961
+all,Data Engineer,Data Modeling,ETL,47,54,90,130,1.257202,1.103883,1.442981
+all,Data Engineer,AWS,Data Modeling,30,58,54,130,1.245211,1.008968,1.52301
+all,Data Engineer,ETL,GCP,40,90,47,130,1.229314,1.06462,1.429075
+all,Data Engineer,ETL,Java,38,90,45,130,1.219753,1.059554,1.408261
+all,Data Engineer,Python,Scala,33,104,34,130,1.213235,1.114174,1.351653
+all,Data Engineer,Data Warehouse,GCP,34,78,47,130,1.205674,1.002916,1.440905
+all,Data Engineer,Data Lake,Spark,32,47,74,130,1.19609,0.975234,1.43867
+all,Data Engineer,Azure,ETL,43,52,90,130,1.194444,1.03652,1.367971
+all,Data Engineer,Java,Python,43,45,104,130,1.194444,1.095629,1.320857
+all,Data Engineer,Java,SQL,45,45,113,130,1.150442,1.076271,1.25
+all,Data Engineer,SQL,Scala,34,113,34,130,1.150442,1.076271,1.25
+all,Data Engineer,AWS,Data Warehouse,40,58,78,130,1.149425,0.989703,1.356305
+all,Data Engineer,Data Modeling,Spark,35,54,74,130,1.138639,0.93056,1.349283
+all,Data Engineer,Data Lake,ETL,37,47,90,130,1.137116,0.986157,1.324333
+all,Data Engineer,Airflow,SQL,42,43,113,130,1.123688,1.046439,1.224753
+all,Data Engineer,Hadoop,Python,44,49,104,130,1.122449,1.014154,1.248474
+all,Data Engineer,AWS,Spark,37,58,74,130,1.12069,0.93779,1.32732
+all,Data Engineer,SQL,Spark,72,113,74,130,1.119349,1.050884,1.214117
+all,Data Engineer,GCP,Python,42,47,104,130,1.117021,1.020843,1.232448
+all,Data Engineer,Azure,Spark,33,52,74,130,1.114865,0.919494,1.320339
+all,Data Engineer,Python,Spark,66,104,74,130,1.114865,1.029669,1.228853
+all,Data Engineer,Machine Learning,SQL,31,32,113,130,1.114491,1.024553,1.217419
+all,Data Engineer,ETL,Spark,57,90,74,130,1.112613,0.991908,1.243919
+all,Data Engineer,Azure,SQL,50,52,113,130,1.106195,1.030369,1.204371
+all,Data Engineer,Airflow,Python,38,43,104,130,1.104651,0.974654,1.243256
+all,Data Engineer,GCP,SQL,45,47,113,130,1.101487,1.021923,1.202664
+all,Data Engineer,ETL,SQL,86,90,113,130,1.099312,1.036906,1.195922
+all,Data Engineer,Data Lake,Python,41,47,104,130,1.090426,0.977656,1.217937
+all,Data Engineer,Azure,Data Warehouse,34,52,78,130,1.089744,0.905677,1.30667
+all,Data Engineer,Kafka,Python,33,38,104,130,1.085526,0.963268,1.226399
+all,Data Engineer,Python,SQL,98,104,113,130,1.084071,1.026017,1.163479
+all,Data Engineer,ETL,Python,78,90,104,130,1.083333,1.013195,1.165827
+all,Data Engineer,Power BI,SQL,30,32,113,130,1.07854,0.963435,1.186844
+all,Data Engineer,Data Warehouse,SQL,73,78,113,130,1.076696,1.011226,1.16854
+all,Data Engineer,Data Modeling,SQL,50,54,113,130,1.065225,0.983138,1.165977
+all,Data Engineer,Data Modeling,Python,46,54,104,130,1.064815,0.951187,1.180512
+all,Data Engineer,Kafka,SQL,35,38,113,130,1.059618,0.963716,1.162517
+all,Data Engineer,Azure,Python,44,52,104,130,1.057692,0.952816,1.162555
+all,Data Engineer,Data Warehouse,Python,66,78,104,130,1.057692,0.975694,1.14768
+all,Data Engineer,AWS,Python,49,58,104,130,1.056034,0.958556,1.168074
+all,Data Engineer,Data Lake,SQL,43,47,113,130,1.052532,0.957729,1.153787
+all,Data Engineer,AWS,SQL,53,58,113,130,1.051266,0.977563,1.138148
+all,Data Engineer,Data Warehouse,Spark,46,78,74,130,1.036036,0.874819,1.189744
+all,Data Engineer,Hadoop,SQL,44,49,113,130,1.03305,0.939281,1.128269
+all,Data Engineer,ETL,Hadoop,35,90,49,130,1.031746,0.874937,1.196172
+all,Data Scientist,R,Statistics,33,38,54,86,1.383041,1.13762,1.754441
+all,Data Scientist,SQL,Spark,34,61,35,86,1.369555,1.154764,1.6985
+all,Data Scientist,R,SQL,36,38,61,86,1.335634,1.114631,1.628099
+all,Data Scientist,AWS,Python,30,30,76,86,1.131579,1.031238,1.241435
+all,Data Scientist,Python,R,38,76,38,86,1.131579,1.031238,1.241435
+all,Data Scientist,Python,SQL,61,76,61,86,1.131579,1.031238,1.241435
+all,Data Scientist,Python,Spark,35,76,35,86,1.131579,1.031238,1.241435
+all,Data Scientist,Python,scikit-learn,30,76,30,86,1.131579,1.031238,1.241435
+all,Data Scientist,SQL,Statistics,43,61,54,86,1.122647,0.9375,1.292323
+all,Data Scientist,Python,Statistics,52,76,54,86,1.089669,0.9882,1.203433
+all,Data Scientist,Machine Learning,R,38,82,38,86,1.04878,1.0,1.137964
+all,Data Scientist,Machine Learning,scikit-learn,30,82,30,86,1.04878,1.0,1.137964
+all,Data Scientist,Machine Learning,SQL,59,82,61,86,1.014394,0.990293,1.053435
+all,Data Scientist,Machine Learning,Statistics,52,82,54,86,1.009937,0.97826,1.046467
+all,Data Scientist,Machine Learning,Python,73,82,76,86,1.007381,0.989458,1.041724
+all,Data Scientist,Machine Learning,Spark,33,82,35,86,0.98885,0.892195,1.031258
+drop_A,AI/ML Engineer,AWS,Azure,40,48,43,247,4.786822,3.605385,6.66516
+drop_A,AI/ML Engineer,AWS,GCP,34,48,37,247,4.728604,3.560972,6.632073
+drop_A,AI/ML Engineer,Azure,GCP,30,43,37,247,4.657448,3.491664,6.413487
+drop_A,AI/ML Engineer,LangChain,Vector Database,30,46,40,247,4.027174,3.08647,5.473017
+drop_A,AI/ML Engineer,C,C++,40,44,64,247,3.508523,2.606967,5.370584
+drop_A,AI/ML Engineer,RAG,Vector Database,34,66,40,247,3.181061,2.548143,4.160732
+drop_A,AI/ML Engineer,LangChain,RAG,34,46,66,247,2.76614,2.220719,3.501942
+drop_A,AI/ML Engineer,Docker,MLflow,30,98,30,247,2.520408,2.058787,3.308862
+drop_A,AI/ML Engineer,C,Git,30,44,70,247,2.405844,0.784593,2.999345
+drop_A,AI/ML Engineer,Docker,FastAPI,34,98,40,247,2.142347,1.696775,2.740147
+drop_A,AI/ML Engineer,Docker,REST API,35,98,43,247,2.051495,1.607109,2.605573
+drop_A,AI/ML Engineer,Docker,Git,54,98,70,247,1.944315,1.63259,2.339675
+drop_A,AI/ML Engineer,LLM,Prompt Engineering,39,124,40,247,1.942137,1.642529,2.356389
+drop_A,AI/ML Engineer,LLM,LangChain,44,124,46,247,1.90533,1.621015,2.291458
+drop_A,AI/ML Engineer,C,Docker,33,44,98,247,1.890306,1.014031,2.303956
+drop_A,AI/ML Engineer,LLM,Vector Database,37,124,40,247,1.84254,1.555232,2.240054
+drop_A,AI/ML Engineer,LLM,RAG,60,124,66,247,1.81085,1.556598,2.181394
+drop_A,AI/ML Engineer,C++,Git,32,64,70,247,1.764286,0.952871,2.136437
+drop_A,AI/ML Engineer,Keras,TensorFlow,35,35,140,247,1.764286,1.539304,2.081118
+drop_A,AI/ML Engineer,Keras,PyTorch,35,35,144,247,1.715278,1.513837,1.992008
+drop_A,AI/ML Engineer,AI Agents,LLM,48,57,124,247,1.677419,1.42224,2.009031
+drop_A,AI/ML Engineer,PyTorch,TensorFlow,136,144,140,247,1.66627,1.474037,1.933974
+drop_A,AI/ML Engineer,PyTorch,scikit-learn,46,144,48,247,1.643808,1.444901,1.921905
+drop_A,AI/ML Engineer,C,TensorFlow,40,44,140,247,1.603896,1.341219,1.858734
+drop_A,AI/ML Engineer,C,NLP,32,44,113,247,1.589702,0.734923,1.875139
+drop_A,AI/ML Engineer,TensorFlow,scikit-learn,43,140,48,247,1.580506,1.34479,1.883881
+drop_A,AI/ML Engineer,Computer Vision,TensorFlow,85,96,140,247,1.562128,1.387321,1.816547
+drop_A,AI/ML Engineer,Computer Vision,NLP,68,96,113,247,1.548304,1.30625,1.828917
+drop_A,AI/ML Engineer,C++,TensorFlow,56,64,140,247,1.54375,1.342686,1.776646
+drop_A,AI/ML Engineer,Fine-tuning,LLM,50,65,124,247,1.532258,1.269977,1.789309
+drop_A,AI/ML Engineer,Microservices,NLP,30,43,113,247,1.525005,1.000662,1.892713
+drop_A,AI/ML Engineer,Computer Vision,Deep Learning,82,96,139,247,1.517836,1.334319,1.734451
+drop_A,AI/ML Engineer,Computer Vision,PyTorch,82,96,144,247,1.465133,1.305032,1.67394
+drop_A,AI/ML Engineer,C++,Computer Vision,36,64,96,247,1.447266,0.997765,1.927012
+drop_A,AI/ML Engineer,Docker,MLOps,35,98,61,247,1.446136,0.971207,1.828456
+drop_A,AI/ML Engineer,C,PyTorch,37,44,144,247,1.442393,1.027541,1.658244
+drop_A,AI/ML Engineer,Git,NLP,46,70,113,247,1.43641,1.067578,1.699926
+drop_A,AI/ML Engineer,C++,PyTorch,53,64,144,247,1.420464,1.233372,1.624868
+drop_A,AI/ML Engineer,Generative AI,LLM,37,52,124,247,1.417339,1.149541,1.744627
+drop_A,AI/ML Engineer,Fine-tuning,NLP,42,65,113,247,1.412389,1.062989,1.695103
+drop_A,AI/ML Engineer,NLP,TensorFlow,90,113,140,247,1.405183,1.265082,1.582612
+drop_A,AI/ML Engineer,MLOps,NLP,39,61,113,247,1.397505,1.029585,1.713344
+drop_A,AI/ML Engineer,NLP,PyTorch,90,113,144,247,1.36615,1.241982,1.513178
+drop_A,AI/ML Engineer,Docker,NLP,61,98,113,247,1.360574,1.132481,1.571442
+drop_A,AI/ML Engineer,Docker,Fine-tuning,35,98,65,247,1.357143,0.916227,1.697421
+drop_A,AI/ML Engineer,Computer Vision,MLOps,32,96,61,247,1.349727,0.82131,1.700725
+drop_A,AI/ML Engineer,Deep Learning,PyTorch,109,139,144,247,1.345074,1.221701,1.510953
+drop_A,AI/ML Engineer,Deep Learning,MLOps,46,139,61,247,1.340017,1.095308,1.539608
+drop_A,AI/ML Engineer,Machine Learning,scikit-learn,47,181,48,247,1.336211,1.19433,1.529474
+drop_A,AI/ML Engineer,Deep Learning,FastAPI,30,139,40,247,1.332734,0.89108,1.615205
+drop_A,AI/ML Engineer,Deep Learning,TensorFlow,105,139,140,247,1.332734,1.19918,1.50283
+drop_A,AI/ML Engineer,Deep Learning,scikit-learn,36,139,48,247,1.332734,1.090376,1.613891
+drop_A,AI/ML Engineer,FastAPI,TensorFlow,30,40,140,247,1.323214,0.887689,1.578002
+drop_A,AI/ML Engineer,Deep Learning,Microservices,32,139,43,247,1.322403,0.888093,1.577103
+drop_A,AI/ML Engineer,MLOps,Machine Learning,58,61,181,247,1.297527,1.164892,1.451454
+drop_A,AI/ML Engineer,FastAPI,PyTorch,30,40,144,247,1.286458,0.871386,1.542108
+drop_A,AI/ML Engineer,Deep Learning,NLP,81,139,113,247,1.273763,1.104556,1.461235
+drop_A,AI/ML Engineer,Deep Learning,Machine Learning,129,139,181,247,1.266465,1.161057,1.403996
+drop_A,AI/ML Engineer,Docker,PyTorch,72,98,144,247,1.260204,1.100741,1.404548
+drop_A,AI/ML Engineer,Azure,Machine Learning,39,43,181,247,1.237698,1.091306,1.411937
+drop_A,AI/ML Engineer,Microservices,PyTorch,31,43,144,247,1.236596,0.816759,1.512879
+drop_A,AI/ML Engineer,C++,NLP,36,64,113,247,1.229535,0.670749,1.473245
+drop_A,AI/ML Engineer,AWS,Machine Learning,43,48,181,247,1.222491,1.067147,1.387755
+drop_A,AI/ML Engineer,GCP,Machine Learning,33,37,181,247,1.217112,1.056193,1.391545
+drop_A,AI/ML Engineer,LLM,NLP,69,124,113,247,1.216315,1.004955,1.413781
+drop_A,AI/ML Engineer,MLOps,TensorFlow,42,61,140,247,1.214754,0.916744,1.425738
+drop_A,AI/ML Engineer,Fine-tuning,PyTorch,46,65,144,247,1.213889,0.979021,1.410563
+drop_A,AI/ML Engineer,Git,TensorFlow,48,70,140,247,1.209796,0.875168,1.404228
+drop_A,AI/ML Engineer,MLOps,PyTorch,43,61,144,247,1.20913,0.933917,1.426928
+drop_A,AI/ML Engineer,Computer Vision,Machine Learning,85,96,181,247,1.208276,1.082447,1.362999
+drop_A,AI/ML Engineer,Docker,TensorFlow,67,98,140,247,1.206195,1.034204,1.349115
+drop_A,AI/ML Engineer,Git,PyTorch,49,70,144,247,1.200694,0.893959,1.377979
+drop_A,AI/ML Engineer,PyTorch,REST API,30,144,43,247,1.196705,0.767416,1.4589
+drop_A,AI/ML Engineer,Docker,RAG,31,98,66,247,1.183828,0.87354,1.61712
+drop_A,AI/ML Engineer,C++,Docker,30,64,98,247,1.181441,0.359537,1.490376
+drop_A,AI/ML Engineer,Fine-tuning,TensorFlow,43,65,140,247,1.167143,0.90086,1.371657
+drop_A,AI/ML Engineer,C++,Deep Learning,42,64,139,247,1.166142,0.872504,1.480876
+drop_A,AI/ML Engineer,Machine Learning,PyTorch,122,181,144,247,1.156154,1.061424,1.267395
+drop_A,AI/ML Engineer,Machine Learning,TensorFlow,118,181,140,247,1.150197,1.051366,1.259801
+drop_A,AI/ML Engineer,C,Python,44,44,215,247,1.148837,1.08942,1.225999
+drop_A,AI/ML Engineer,C++,Python,64,64,215,247,1.148837,1.08942,1.225999
+drop_A,AI/ML Engineer,FastAPI,Python,40,40,215,247,1.148837,1.08942,1.225999
+drop_A,AI/ML Engineer,Flask,Python,31,31,215,247,1.148837,1.08942,1.225999
+drop_A,AI/ML Engineer,Java,Python,39,39,215,247,1.148837,1.08942,1.225999
+drop_A,AI/ML Engineer,Keras,Python,35,35,215,247,1.148837,1.08942,1.225999
+drop_A,AI/ML Engineer,Python,scikit-learn,48,215,48,247,1.148837,1.08942,1.225999
+drop_A,AI/ML Engineer,Machine Learning,Microservices,36,181,43,247,1.14249,0.887234,1.309599
+drop_A,AI/ML Engineer,Deep Learning,Generative AI,33,139,52,247,1.127698,0.868895,1.365083
+drop_A,AI/ML Engineer,NLP,RAG,34,113,66,247,1.126039,0.845563,1.456761
+drop_A,AI/ML Engineer,FastAPI,Machine Learning,33,40,181,247,1.125829,0.864596,1.308717
+drop_A,AI/ML Engineer,LangChain,Python,45,46,215,247,1.123862,1.048853,1.203123
+drop_A,AI/ML Engineer,Machine Learning,NLP,93,181,113,247,1.123112,0.986223,1.256161
+drop_A,AI/ML Engineer,Python,REST API,42,215,43,247,1.12212,1.044588,1.202153
+drop_A,AI/ML Engineer,Python,TensorFlow,135,215,140,247,1.107807,1.05146,1.178242
+drop_A,AI/ML Engineer,Computer Vision,Git,30,96,70,247,1.102679,0.581715,1.508761
+drop_A,AI/ML Engineer,NLP,Python,108,113,215,247,1.098004,1.042313,1.16257
+drop_A,AI/ML Engineer,PyTorch,Python,137,144,215,247,1.092991,1.041361,1.158915
+drop_A,AI/ML Engineer,GCP,Python,35,37,215,247,1.086738,0.978447,1.185217
+drop_A,AI/ML Engineer,Java,Machine Learning,31,39,181,247,1.084715,0.893932,1.284362
+drop_A,AI/ML Engineer,Docker,Python,92,98,215,247,1.0785,1.013437,1.146781
+drop_A,AI/ML Engineer,Hugging Face,Python,30,32,215,247,1.077035,0.964923,1.179632
+drop_A,AI/ML Engineer,Python,SQL,30,215,32,247,1.077035,0.948738,1.189584
+drop_A,AI/ML Engineer,Computer Vision,Docker,41,96,98,247,1.076424,0.742852,1.361026
+drop_A,AI/ML Engineer,Generative AI,Machine Learning,41,52,181,247,1.075967,0.895162,1.2627
+drop_A,AI/ML Engineer,AWS,PyTorch,30,48,144,247,1.072049,0.832437,1.318367
+drop_A,AI/ML Engineer,Git,Python,65,70,215,247,1.066777,0.990582,1.14664
+drop_A,AI/ML Engineer,LLM,Python,115,124,215,247,1.065454,1.014246,1.124228
+drop_A,AI/ML Engineer,Python,Vector Database,37,215,40,247,1.062674,0.94606,1.158679
+drop_A,AI/ML Engineer,Deep Learning,Docker,58,139,98,247,1.051681,0.847555,1.239042
+drop_A,AI/ML Engineer,Machine Learning,REST API,33,181,43,247,1.047283,0.766227,1.240803
+drop_A,AI/ML Engineer,Python,RAG,60,215,66,247,1.044397,0.968775,1.126016
+drop_A,AI/ML Engineer,Azure,Python,39,43,215,247,1.041969,0.922073,1.152539
+drop_A,AI/ML Engineer,Microservices,Python,39,43,215,247,1.041969,0.888876,1.153521
+drop_A,AI/ML Engineer,Computer Vision,Python,87,96,215,247,1.041134,0.962761,1.115449
+drop_A,AI/ML Engineer,Machine Learning,Python,164,181,215,247,1.040935,1.002252,1.088382
+drop_A,AI/ML Engineer,Prompt Engineering,Python,36,40,215,247,1.033953,0.917225,1.128967
+drop_A,AI/ML Engineer,Deep Learning,Python,125,139,215,247,1.033127,0.98243,1.084228
+drop_A,AI/ML Engineer,Docker,Machine Learning,74,98,181,247,1.030443,0.860151,1.178122
+drop_A,AI/ML Engineer,AWS,Python,43,48,215,247,1.029167,0.910946,1.140917
+drop_A,AI/ML Engineer,AI Agents,Python,51,57,215,247,1.027907,0.934749,1.112701
+drop_A,AI/ML Engineer,Docker,LLM,50,98,124,247,1.016294,0.732538,1.234375
+drop_A,AI/ML Engineer,Deep Learning,Git,40,139,70,247,1.015416,0.68623,1.285729
+drop_A,AI/ML Engineer,Fine-tuning,Python,57,65,215,247,1.007442,0.910376,1.083927
+drop_A,AI/ML Engineer,Git,Machine Learning,51,70,181,247,0.994238,0.74674,1.211555
+drop_A,AI/ML Engineer,C++,Machine Learning,46,64,181,247,0.980836,0.699023,1.216061
+drop_A,AI/ML Engineer,MLOps,Python,52,61,215,247,0.979337,0.84866,1.071482
+drop_A,AI/ML Engineer,LLM,PyTorch,70,124,144,247,0.968302,0.817209,1.089854
+drop_A,AI/ML Engineer,LLM,TensorFlow,67,124,140,247,0.953283,0.788942,1.088699
+drop_A,AI/ML Engineer,Machine Learning,RAG,46,181,66,247,0.951113,0.789014,1.121834
+drop_A,AI/ML Engineer,LangChain,Machine Learning,32,46,181,247,0.949315,0.758294,1.14599
+drop_A,AI/ML Engineer,LLM,Machine Learning,86,124,181,247,0.946444,0.841305,1.056912
+drop_A,AI/ML Engineer,C,Machine Learning,30,44,181,247,0.930437,0.518863,1.279167
+drop_A,AI/ML Engineer,Deep Learning,RAG,34,139,66,247,0.915413,0.701214,1.12185
+drop_A,AI/ML Engineer,Git,LLM,32,70,124,247,0.910599,0.517609,1.243569
+drop_A,AI/ML Engineer,Deep Learning,LLM,63,139,124,247,0.90282,0.771756,1.045126
+drop_A,AI/ML Engineer,Deep Learning,Fine-tuning,33,139,65,247,0.902158,0.646022,1.187829
+drop_A,AI/ML Engineer,Generative AI,Python,40,52,215,247,0.883721,0.750647,1.007697
+drop_A,AI/ML Engineer,Fine-tuning,Machine Learning,42,65,181,247,0.881768,0.662334,1.125872
+drop_A,AI/ML Engineer,AI Agents,Machine Learning,36,57,181,247,0.861878,0.673193,1.031363
+drop_A,AI/ML Engineer,PyTorch,RAG,32,144,66,247,0.83165,0.610662,1.043065
+drop_A,AI/ML Engineer,RAG,TensorFlow,30,66,140,247,0.801948,0.569477,1.025724
+drop_A,AI/ML Engineer,Computer Vision,LLM,37,96,124,247,0.767725,0.574192,0.993183
+drop_A,Data Analyst,Python,R,43,107,43,225,2.102804,1.820911,2.458434
+drop_A,Data Analyst,Power BI,Tableau,100,141,103,225,1.549267,1.406058,1.73031
+drop_A,Data Analyst,Looker Studio,Power BI,32,34,141,225,1.501877,1.33178,1.704464
+drop_A,Data Analyst,Python,Statistics,38,107,54,225,1.479751,1.225677,1.7827
+drop_A,Data Analyst,R,SQL,42,43,162,225,1.356589,1.237348,1.50187
+drop_A,Data Analyst,Data Warehouse,SQL,55,58,162,225,1.31705,1.197934,1.450341
+drop_A,Data Analyst,Data Modeling,SQL,32,34,162,225,1.30719,1.165318,1.461723
+drop_A,Data Analyst,Data Warehouse,Python,36,58,107,225,1.305189,1.030826,1.581323
+drop_A,Data Analyst,Python,SQL,99,107,162,225,1.285047,1.19013,1.413477
+drop_A,Data Analyst,SQL,Tableau,93,162,103,225,1.254045,1.158395,1.368221
+drop_A,Data Analyst,Python,Tableau,61,107,103,225,1.24535,1.073161,1.453129
+drop_A,Data Analyst,Statistics,Tableau,30,54,103,225,1.213592,0.944271,1.481558
+drop_A,Data Analyst,SQL,Statistics,47,162,54,225,1.208848,1.08506,1.354977
+drop_A,Data Analyst,Excel,Power BI,85,117,141,225,1.159302,1.054249,1.284461
+drop_A,Data Analyst,Power BI,Statistics,39,141,54,225,1.152482,0.974536,1.330086
+drop_A,Data Analyst,Power BI,SQL,116,141,162,225,1.142632,1.072284,1.236334
+drop_A,Data Analyst,Power BI,Python,74,141,107,225,1.103599,0.985443,1.231536
+drop_A,Data Analyst,Excel,Tableau,58,117,103,225,1.082898,0.940211,1.235441
+drop_A,Data Analyst,Data Warehouse,Power BI,37,58,141,225,1.017975,0.805396,1.221341
+drop_A,Data Analyst,Excel,SQL,84,117,162,225,0.997151,0.909686,1.084496
+drop_A,Data Analyst,Excel,Python,49,117,107,225,0.880661,0.741968,1.009501
+drop_A,Data Engineer,Azure,GCP,34,46,42,107,1.883023,1.552944,2.343442
+drop_A,Data Engineer,AWS,GCP,35,53,42,107,1.68239,1.394892,2.056702
+drop_A,Data Engineer,Hadoop,Spark,37,40,64,107,1.546484,1.320667,1.874578
+drop_A,Data Engineer,AWS,Azure,35,53,46,107,1.536095,1.26239,1.846078
+drop_A,Data Engineer,Kafka,Spark,30,33,64,107,1.519886,1.29804,1.868797
+drop_A,Data Engineer,Data Lake,Data Warehouse,34,40,66,107,1.37803,1.162635,1.644394
+drop_A,Data Engineer,Data Modeling,Data Warehouse,39,48,66,107,1.317235,1.142349,1.557941
+drop_A,Data Engineer,Data Warehouse,Java,32,66,41,107,1.265336,1.06656,1.543727
+drop_A,Data Engineer,Java,Spark,31,41,64,107,1.264101,1.076651,1.504403
+drop_A,Data Engineer,Data Warehouse,ETL,59,66,79,107,1.210779,1.096608,1.3724
+drop_A,Data Engineer,Airflow,ETL,31,35,79,107,1.199638,1.047791,1.38647
+drop_A,Data Engineer,AWS,ETL,46,53,79,107,1.175543,1.050256,1.33697
+drop_A,Data Engineer,Java,Python,39,41,87,107,1.169891,1.064614,1.306727
+drop_A,Data Engineer,Data Warehouse,GCP,30,66,42,107,1.158009,0.958507,1.384784
+drop_A,Data Engineer,Data Modeling,ETL,41,48,79,107,1.156909,1.015023,1.31901
+drop_A,Data Engineer,ETL,Java,35,79,41,107,1.156221,1.00628,1.333261
+drop_A,Data Engineer,AWS,Spark,36,53,64,107,1.135613,0.974786,1.335803
+drop_A,Data Engineer,ETL,GCP,35,79,42,107,1.128692,0.987828,1.291065
+drop_A,Data Engineer,Azure,Spark,31,46,64,107,1.126698,0.942585,1.337886
+drop_A,Data Engineer,Java,SQL,41,41,95,107,1.126316,1.052598,1.228604
+drop_A,Data Engineer,Azure,ETL,38,46,79,107,1.118877,0.981654,1.271443
+drop_A,Data Engineer,SQL,Spark,63,95,64,107,1.108717,1.036421,1.205645
+drop_A,Data Engineer,AWS,Data Warehouse,36,53,66,107,1.101201,0.951672,1.296299
+drop_A,Data Engineer,ETL,Spark,52,79,64,107,1.100475,0.990566,1.232696
+drop_A,Data Engineer,Python,Spark,57,87,64,107,1.095366,1.011733,1.212319
+drop_A,Data Engineer,Airflow,SQL,34,35,95,107,1.094135,1.01043,1.197717
+drop_A,Data Engineer,Kafka,SQL,32,33,95,107,1.092185,1.008243,1.19492
+drop_A,Data Engineer,Airflow,Python,31,35,87,107,1.089327,0.942445,1.246459
+drop_A,Data Engineer,GCP,Python,37,42,87,107,1.08347,0.979443,1.207192
+drop_A,Data Engineer,Azure,SQL,44,46,95,107,1.077346,1.001089,1.175553
+drop_A,Data Engineer,Data Lake,Python,35,40,87,107,1.076149,0.958655,1.209622
+drop_A,Data Engineer,Hadoop,Python,35,40,87,107,1.076149,0.941965,1.220737
+drop_A,Data Engineer,Python,SQL,83,87,95,107,1.074531,1.0141,1.152966
+drop_A,Data Engineer,GCP,SQL,40,42,95,107,1.072682,0.994491,1.174258
+drop_A,Data Engineer,Azure,Python,40,46,87,107,1.069465,0.961588,1.180823
+drop_A,Data Engineer,ETL,SQL,75,79,95,107,1.069287,1.007533,1.148725
+drop_A,Data Engineer,ETL,Python,68,79,87,107,1.058635,0.992419,1.145813
+drop_A,Data Engineer,Data Warehouse,SQL,62,66,95,107,1.058054,0.990737,1.142515
+drop_A,Data Engineer,Azure,Data Warehouse,30,46,66,107,1.057312,0.878538,1.25241
+drop_A,Data Engineer,Data Lake,ETL,31,40,79,107,1.049684,0.892513,1.218919
+drop_A,Data Engineer,Data Modeling,Spark,30,48,64,107,1.044922,0.843673,1.240835
+drop_A,Data Engineer,Data Warehouse,Python,56,66,87,107,1.043539,0.9542,1.13979
+drop_A,Data Engineer,Data Lake,SQL,37,40,95,107,1.041842,0.947566,1.147343
+drop_A,Data Engineer,Data Modeling,SQL,44,48,95,107,1.032456,0.95241,1.123944
+drop_A,Data Engineer,Data Modeling,Python,40,48,87,107,1.024904,0.900855,1.146815
+drop_A,Data Engineer,AWS,Python,44,53,87,107,1.021037,0.930334,1.124911
+drop_A,Data Engineer,AWS,SQL,48,53,95,107,1.02006,0.948815,1.105469
+drop_A,Data Engineer,ETL,Hadoop,30,79,40,107,1.015823,0.852702,1.181118
+drop_A,Data Engineer,Hadoop,SQL,36,40,95,107,1.013684,0.907412,1.108717
+drop_A,Data Engineer,Data Warehouse,Spark,40,66,64,107,1.013258,0.869822,1.16327
+drop_A,Data Scientist,SQL,Spark,32,57,33,82,1.395003,1.158676,1.750329
+drop_A,Data Scientist,R,SQL,34,36,57,82,1.358674,1.125,1.697996
+drop_A,Data Scientist,R,Statistics,31,36,52,82,1.357906,1.120594,1.697784
+drop_A,Data Scientist,Python,R,36,72,36,82,1.138889,1.035073,1.25
+drop_A,Data Scientist,Python,SQL,57,72,57,82,1.138889,1.035073,1.25
+drop_A,Data Scientist,Python,Spark,33,72,33,82,1.138889,1.035073,1.25
+drop_A,Data Scientist,SQL,Statistics,41,57,52,82,1.134278,0.944967,1.309411
+drop_A,Data Scientist,Python,Statistics,50,72,52,82,1.095085,0.991304,1.214299
+drop_A,Data Scientist,Machine Learning,R,36,78,36,82,1.051282,1.0,1.147086
+drop_A,Data Scientist,Machine Learning,SQL,55,78,57,82,1.014395,0.988625,1.056506
+drop_A,Data Scientist,Machine Learning,Statistics,50,78,52,82,1.010848,0.979584,1.049033
+drop_A,Data Scientist,Machine Learning,Python,69,78,72,82,1.007479,0.988618,1.04378
+drop_A,Data Scientist,Machine Learning,Spark,31,78,33,82,0.987568,0.890898,1.033493
+drop_B,AI/ML Engineer,AWS,Azure,46,55,49,293,5.001113,3.82313,6.805642
+drop_B,AI/ML Engineer,AWS,GCP,41,55,45,293,4.853737,3.732566,6.621315
+drop_B,AI/ML Engineer,Azure,GCP,36,49,45,293,4.783673,3.633917,6.417782
+drop_B,AI/ML Engineer,LangChain,Vector Database,33,51,46,293,4.121483,3.228507,5.534235
+drop_B,AI/ML Engineer,C,C++,43,47,74,293,3.622484,2.698445,5.419188
+drop_B,AI/ML Engineer,RAG,Vector Database,37,72,46,293,3.273249,2.62726,4.218171
+drop_B,AI/ML Engineer,LangChain,RAG,37,51,72,293,2.952342,2.381605,3.67103
+drop_B,AI/ML Engineer,Docker,Kubernetes,32,107,32,293,2.738318,2.216764,3.631139
+drop_B,AI/ML Engineer,Docker,MLflow,30,107,31,293,2.649985,2.138983,3.397493
+drop_B,AI/ML Engineer,Docker,Flask,30,107,33,293,2.48938,1.946219,3.252869
+drop_B,AI/ML Engineer,C,Git,31,47,78,293,2.477632,0.687075,3.093606
+drop_B,AI/ML Engineer,CI/CD,Docker,30,36,107,293,2.281931,1.761466,3.002154
+drop_B,AI/ML Engineer,Docker,FastAPI,35,107,42,293,2.281931,1.788455,2.850185
+drop_B,AI/ML Engineer,Docker,REST API,38,107,47,293,2.213959,1.746283,2.846688
+drop_B,AI/ML Engineer,Docker,Git,60,107,78,293,2.106398,1.774948,2.516658
+drop_B,AI/ML Engineer,LLM,LangChain,49,138,51,293,2.039926,1.746304,2.454317
+drop_B,AI/ML Engineer,C,Docker,35,47,107,293,2.039173,1.182279,2.432927
+drop_B,AI/ML Engineer,LLM,Prompt Engineering,42,138,44,293,2.02668,1.722585,2.439755
+drop_B,AI/ML Engineer,LLM,RAG,66,138,72,293,1.946256,1.676005,2.326373
+drop_B,AI/ML Engineer,LLM,Vector Database,42,138,46,293,1.938563,1.632337,2.354811
+drop_B,AI/ML Engineer,Docker,Microservices,33,107,48,293,1.882593,1.317381,2.411439
+drop_B,AI/ML Engineer,Keras,NLP,31,39,126,293,1.848392,1.394671,2.273029
+drop_B,AI/ML Engineer,AI Agents,LLM,49,57,138,293,1.825197,1.557056,2.162195
+drop_B,AI/ML Engineer,Keras,TensorFlow,39,39,162,293,1.808642,1.605443,2.100878
+drop_B,AI/ML Engineer,Fine-tuning,RAG,31,70,72,293,1.802183,1.287263,2.469434
+drop_B,AI/ML Engineer,Keras,PyTorch,39,39,168,293,1.744048,1.546368,2.0
+drop_B,AI/ML Engineer,C++,Git,34,74,78,293,1.725918,0.892991,2.081461
+drop_B,AI/ML Engineer,PyTorch,TensorFlow,158,168,162,293,1.700985,1.516207,1.940414
+drop_B,AI/ML Engineer,PyTorch,scikit-learn,59,168,61,293,1.686866,1.497285,1.939272
+drop_B,AI/ML Engineer,C,NLP,33,47,126,293,1.632725,0.675342,1.928304
+drop_B,AI/ML Engineer,C,TensorFlow,42,47,162,293,1.616233,1.337916,1.858881
+drop_B,AI/ML Engineer,TensorFlow,scikit-learn,54,162,61,293,1.601093,1.389641,1.869659
+drop_B,AI/ML Engineer,Computer Vision,TensorFlow,97,110,162,293,1.594893,1.426111,1.814407
+drop_B,AI/ML Engineer,NLP,REST API,32,126,47,293,1.583249,1.028077,1.955564
+drop_B,AI/ML Engineer,Fine-tuning,LLM,52,70,138,293,1.577226,1.31413,1.849048
+drop_B,AI/ML Engineer,Computer Vision,Deep Learning,95,110,161,293,1.571711,1.391052,1.784419
+drop_B,AI/ML Engineer,C++,TensorFlow,64,74,162,293,1.564231,1.369866,1.777443
+drop_B,AI/ML Engineer,Docker,MLOps,38,107,67,293,1.553076,1.055626,1.959984
+drop_B,AI/ML Engineer,Microservices,NLP,32,48,126,293,1.550265,1.051367,1.890356
+drop_B,AI/ML Engineer,Computer Vision,NLP,73,110,126,293,1.543218,1.303322,1.822395
+drop_B,AI/ML Engineer,MLOps,NLP,44,67,126,293,1.527126,1.163324,1.845469
+drop_B,AI/ML Engineer,Git,NLP,51,78,126,293,1.520452,1.160856,1.764381
+drop_B,AI/ML Engineer,Computer Vision,PyTorch,95,110,168,293,1.506223,1.349553,1.704215
+drop_B,AI/ML Engineer,Docker,NLP,67,107,126,293,1.45609,1.231947,1.657306
+drop_B,AI/ML Engineer,Generative AI,LLM,41,60,138,293,1.450845,1.167225,1.802501
+drop_B,AI/ML Engineer,C,PyTorch,39,47,168,293,1.447188,1.024153,1.655919
+drop_B,AI/ML Engineer,C++,PyTorch,61,74,168,293,1.437661,1.253091,1.616149
+drop_B,AI/ML Engineer,Fine-tuning,NLP,43,70,126,293,1.428458,1.061426,1.726635
+drop_B,AI/ML Engineer,NLP,TensorFlow,99,126,162,293,1.421076,1.282942,1.580166
+drop_B,AI/ML Engineer,Hugging Face,PyTorch,30,37,168,293,1.414093,1.152582,1.677837
+drop_B,AI/ML Engineer,Docker,Fine-tuning,36,107,70,293,1.408278,0.941044,1.756117
+drop_B,AI/ML Engineer,C++,Computer Vision,39,74,110,293,1.403808,0.972193,1.846684
+drop_B,AI/ML Engineer,Computer Vision,MLOps,35,110,67,293,1.391452,0.884713,1.743857
+drop_B,AI/ML Engineer,Deep Learning,MLOps,51,161,67,293,1.385279,1.151284,1.58542
+drop_B,AI/ML Engineer,NLP,PyTorch,100,126,168,293,1.384165,1.258613,1.524433
+drop_B,AI/ML Engineer,Machine Learning,scikit-learn,60,209,61,293,1.378932,1.235298,1.559641
+drop_B,AI/ML Engineer,Deep Learning,PyTorch,127,161,168,293,1.375739,1.25431,1.532579
+drop_B,AI/ML Engineer,Deep Learning,scikit-learn,46,161,61,293,1.372365,1.1501,1.617314
+drop_B,AI/ML Engineer,Deep Learning,TensorFlow,122,161,162,293,1.370524,1.242947,1.536083
+drop_B,AI/ML Engineer,MLflow,Machine Learning,30,31,209,293,1.356691,1.177241,1.524178
+drop_B,AI/ML Engineer,Docker,scikit-learn,30,107,61,293,1.346714,0.983961,1.826394
+drop_B,AI/ML Engineer,Deep Learning,FastAPI,31,161,42,293,1.343242,0.886986,1.601784
+drop_B,AI/ML Engineer,MLOps,Machine Learning,64,67,209,293,1.339142,1.211264,1.489072
+drop_B,AI/ML Engineer,FastAPI,TensorFlow,31,42,162,293,1.33495,0.916536,1.59658
+drop_B,AI/ML Engineer,Deep Learning,Microservices,35,161,48,293,1.326993,0.921418,1.568834
+drop_B,AI/ML Engineer,Deep Learning,Machine Learning,151,161,209,293,1.314838,1.198627,1.452726
+drop_B,AI/ML Engineer,Deep Learning,NLP,90,161,126,293,1.299911,1.124236,1.488906
+drop_B,AI/ML Engineer,LLM,NLP,77,138,126,293,1.297504,1.087314,1.505633
+drop_B,AI/ML Engineer,Docker,RAG,34,107,72,293,1.293094,0.964403,1.743078
+drop_B,AI/ML Engineer,Azure,Machine Learning,45,49,209,293,1.287472,1.142947,1.460539
+drop_B,AI/ML Engineer,FastAPI,PyTorch,31,42,168,293,1.287273,0.86982,1.538127
+drop_B,AI/ML Engineer,GCP,Machine Learning,41,45,209,293,1.277299,1.125272,1.448298
+drop_B,AI/ML Engineer,AWS,Machine Learning,50,55,209,293,1.274467,1.121571,1.452151
+drop_B,AI/ML Engineer,Docker,PyTorch,78,107,168,293,1.271362,1.10472,1.40846
+drop_B,AI/ML Engineer,NLP,RAG,39,126,72,293,1.25959,0.977365,1.597395
+drop_B,AI/ML Engineer,C++,Docker,34,74,107,293,1.258146,0.52861,1.574578
+drop_B,AI/ML Engineer,C++,NLP,40,74,126,293,1.256971,0.74598,1.493358
+drop_B,AI/ML Engineer,Deep Learning,GCP,31,161,45,293,1.253692,1.01119,1.523116
+drop_B,AI/ML Engineer,Computer Vision,Machine Learning,98,110,209,293,1.248978,1.122486,1.392986
+drop_B,AI/ML Engineer,CI/CD,Machine Learning,32,36,209,293,1.246146,1.071627,1.429207
+drop_B,AI/ML Engineer,GCP,TensorFlow,31,45,162,293,1.245953,0.997796,1.531949
+drop_B,AI/ML Engineer,MLOps,TensorFlow,46,67,162,293,1.241754,0.981495,1.442561
+drop_B,AI/ML Engineer,Deep Learning,REST API,32,161,47,293,1.239064,0.797542,1.525379
+drop_B,AI/ML Engineer,Microservices,PyTorch,34,48,168,293,1.235367,0.857074,1.489028
+drop_B,AI/ML Engineer,REST API,TensorFlow,32,47,162,293,1.231416,0.797277,1.53144
+drop_B,AI/ML Engineer,PyTorch,REST API,33,168,47,293,1.224544,0.842736,1.490358
+drop_B,AI/ML Engineer,MLOps,PyTorch,47,67,168,293,1.223436,0.974246,1.42604
+drop_B,AI/ML Engineer,Azure,TensorFlow,33,49,162,293,1.218065,0.983796,1.469489
+drop_B,AI/ML Engineer,Docker,TensorFlow,72,107,162,293,1.21703,1.027009,1.360147
+drop_B,AI/ML Engineer,Hugging Face,Machine Learning,32,37,209,293,1.212466,1.016141,1.40672
+drop_B,AI/ML Engineer,Git,PyTorch,54,78,168,293,1.207418,0.909766,1.377463
+drop_B,AI/ML Engineer,Git,TensorFlow,52,78,162,293,1.205761,0.883211,1.393239
+drop_B,AI/ML Engineer,Microservices,TensorFlow,32,48,162,293,1.205761,0.776395,1.469254
+drop_B,AI/ML Engineer,C++,Deep Learning,49,74,161,293,1.205053,0.914712,1.512834
+drop_B,AI/ML Engineer,GCP,PyTorch,31,45,168,293,1.201455,0.969086,1.456042
+drop_B,AI/ML Engineer,Fine-tuning,PyTorch,48,70,168,293,1.195918,0.966571,1.384908
+drop_B,AI/ML Engineer,Machine Learning,PyTorch,143,209,168,293,1.193296,1.09549,1.304609
+drop_B,AI/ML Engineer,Machine Learning,TensorFlow,137,209,162,293,1.185569,1.085809,1.302739
+drop_B,AI/ML Engineer,C,Python,47,47,248,293,1.181452,1.116715,1.259632
+drop_B,AI/ML Engineer,C++,Python,74,74,248,293,1.181452,1.116715,1.259632
+drop_B,AI/ML Engineer,FastAPI,Python,42,42,248,293,1.181452,1.116715,1.259632
+drop_B,AI/ML Engineer,Flask,Python,33,33,248,293,1.181452,1.116715,1.259632
+drop_B,AI/ML Engineer,Java,Python,42,42,248,293,1.181452,1.116715,1.259632
+drop_B,AI/ML Engineer,Keras,Python,39,39,248,293,1.181452,1.116715,1.259632
+drop_B,AI/ML Engineer,Python,scikit-learn,61,248,61,293,1.181452,1.116715,1.259632
+drop_B,AI/ML Engineer,Azure,PyTorch,33,49,168,293,1.174563,0.945846,1.421707
+drop_B,AI/ML Engineer,Machine Learning,Microservices,40,209,48,293,1.168262,0.935915,1.327068
+drop_B,AI/ML Engineer,Machine Learning,NLP,105,209,126,293,1.168262,1.02643,1.310395
+drop_B,AI/ML Engineer,Machine Learning,REST API,39,209,47,293,1.16329,0.934921,1.347556
+drop_B,AI/ML Engineer,Fine-tuning,TensorFlow,45,70,162,293,1.162698,0.910766,1.35966
+drop_B,AI/ML Engineer,Generative AI,NLP,30,60,126,293,1.162698,0.869542,1.534108
+drop_B,AI/ML Engineer,LangChain,Python,50,51,248,293,1.158286,1.084169,1.237755
+drop_B,AI/ML Engineer,Python,REST API,46,248,47,293,1.156314,1.07505,1.24081
+drop_B,AI/ML Engineer,AWS,TensorFlow,35,55,162,293,1.150954,0.93417,1.404615
+drop_B,AI/ML Engineer,Docker,LLM,58,107,138,293,1.150887,0.860119,1.402022
+drop_B,AI/ML Engineer,Python,TensorFlow,157,248,162,293,1.144987,1.086971,1.214605
+drop_B,AI/ML Engineer,AWS,PyTorch,36,55,168,293,1.141558,0.919339,1.371972
+drop_B,AI/ML Engineer,FastAPI,Machine Learning,34,42,209,293,1.134883,0.84713,1.32234
+drop_B,AI/ML Engineer,Java,Machine Learning,34,42,209,293,1.134883,0.950644,1.324175
+drop_B,AI/ML Engineer,NLP,Python,121,126,248,293,1.134569,1.074715,1.203259
+drop_B,AI/ML Engineer,PyTorch,Python,161,168,248,293,1.132224,1.076684,1.201157
+drop_B,AI/ML Engineer,GCP,Python,43,45,248,293,1.128943,1.036096,1.21892
+drop_B,AI/ML Engineer,Computer Vision,Git,33,110,78,293,1.126923,0.628797,1.521749
+drop_B,AI/ML Engineer,AWS,Deep Learning,34,55,161,293,1.125014,0.877072,1.369548
+drop_B,AI/ML Engineer,Python,SQL,38,248,40,293,1.122379,1.006124,1.227308
+drop_B,AI/ML Engineer,Hugging Face,Python,35,37,248,293,1.117589,1.019222,1.213197
+drop_B,AI/ML Engineer,Docker,Python,101,107,248,293,1.115202,1.048309,1.185052
+drop_B,AI/ML Engineer,Azure,Deep Learning,30,49,161,293,1.11421,0.854276,1.385781
+drop_B,AI/ML Engineer,Kubernetes,Python,30,32,248,293,1.107611,0.983617,1.207265
+drop_B,AI/ML Engineer,Git,Python,73,78,248,293,1.105718,1.032906,1.181002
+drop_B,AI/ML Engineer,Python,Vector Database,43,248,46,293,1.1044,0.999584,1.199162
+drop_B,AI/ML Engineer,LLM,Python,128,138,248,293,1.095839,1.039828,1.158781
+drop_B,AI/ML Engineer,Deep Learning,Generative AI,36,161,60,293,1.091925,0.843127,1.329952
+drop_B,AI/ML Engineer,Docker,Machine Learning,83,107,209,293,1.087466,0.911363,1.245395
+drop_B,AI/ML Engineer,Machine Learning,SQL,31,209,40,293,1.086483,0.885031,1.287702
+drop_B,AI/ML Engineer,Azure,Python,45,49,248,293,1.085007,0.974801,1.19693
+drop_B,AI/ML Engineer,Computer Vision,Python,101,110,248,293,1.084787,1.008451,1.160801
+drop_B,AI/ML Engineer,Microservices,Python,44,48,248,293,1.082997,0.954578,1.18953
+drop_B,AI/ML Engineer,Python,RAG,66,248,72,293,1.082997,1.004514,1.165031
+drop_B,AI/ML Engineer,Generative AI,Machine Learning,46,60,209,293,1.074801,0.902919,1.266413
+drop_B,AI/ML Engineer,AWS,Python,50,55,248,293,1.074047,0.961038,1.178127
+drop_B,AI/ML Engineer,Machine Learning,Python,190,209,248,293,1.074047,1.030141,1.126663
+drop_B,AI/ML Engineer,Prompt Engineering,Python,40,44,248,293,1.074047,0.961712,1.164065
+drop_B,AI/ML Engineer,Deep Learning,Docker,63,161,107,293,1.071516,0.865737,1.265669
+drop_B,AI/ML Engineer,Computer Vision,Docker,43,110,107,293,1.070433,0.737875,1.371673
+drop_B,AI/ML Engineer,Deep Learning,Python,145,161,248,293,1.06404,1.015031,1.116594
+drop_B,AI/ML Engineer,AI Agents,Python,51,57,248,293,1.057088,0.956924,1.154702
+drop_B,AI/ML Engineer,Git,LLM,38,78,138,293,1.034374,0.639459,1.389286
+drop_B,AI/ML Engineer,Machine Learning,RAG,53,209,72,293,1.031964,0.873364,1.19726
+drop_B,AI/ML Engineer,Git,Machine Learning,57,78,209,293,1.024476,0.786803,1.239239
+drop_B,AI/ML Engineer,MLOps,Python,58,67,248,293,1.022749,0.902671,1.116354
+drop_B,AI/ML Engineer,CI/CD,Python,31,36,248,293,1.017361,0.883321,1.150204
+drop_B,AI/ML Engineer,LangChain,Machine Learning,37,51,209,293,1.017075,0.831314,1.205109
+drop_B,AI/ML Engineer,LLM,MLOps,32,138,67,293,1.01406,0.712913,1.427569
+drop_B,AI/ML Engineer,Fine-tuning,Python,60,70,248,293,1.012673,0.895057,1.096448
+drop_B,AI/ML Engineer,Deep Learning,RAG,40,161,72,293,1.011042,0.790195,1.222362
+drop_B,AI/ML Engineer,C++,Machine Learning,53,74,209,293,1.004073,0.738845,1.232755
+drop_B,AI/ML Engineer,Deep Learning,Git,43,161,78,293,1.003265,0.679512,1.267198
+drop_B,AI/ML Engineer,LLM,Machine Learning,97,138,209,293,0.985403,0.874468,1.096194
+drop_B,AI/ML Engineer,Machine Learning,Vector Database,32,209,46,293,0.975244,0.766445,1.196393
+drop_B,AI/ML Engineer,LLM,PyTorch,77,138,168,293,0.973128,0.826321,1.097774
+drop_B,AI/ML Engineer,LLM,TensorFlow,74,138,162,293,0.969851,0.808612,1.103139
+drop_B,AI/ML Engineer,C,Machine Learning,32,47,209,293,0.954495,0.55742,1.319637
+drop_B,AI/ML Engineer,Deep Learning,LLM,72,161,138,293,0.9495,0.81618,1.085476
+drop_B,AI/ML Engineer,AI Agents,Machine Learning,37,57,209,293,0.910014,0.719986,1.083338
+drop_B,AI/ML Engineer,Deep Learning,Fine-tuning,35,161,70,293,0.909938,0.648205,1.208583
+drop_B,AI/ML Engineer,C++,LLM,31,74,138,293,0.889444,0.482002,1.203398
+drop_B,AI/ML Engineer,Fine-tuning,Machine Learning,44,70,209,293,0.881203,0.667934,1.116537
+drop_B,AI/ML Engineer,PyTorch,RAG,36,168,72,293,0.872024,0.670956,1.062045
+drop_B,AI/ML Engineer,Generative AI,Python,44,60,248,293,0.866398,0.724512,0.997227
+drop_B,AI/ML Engineer,RAG,TensorFlow,34,72,162,293,0.854081,0.648254,1.062669
+drop_B,AI/ML Engineer,Computer Vision,LLM,41,110,138,293,0.79137,0.592216,1.0113
+drop_B,Data Analyst,Python,R,48,127,50,290,2.192126,1.911209,2.542936
+drop_B,Data Analyst,Machine Learning,Python,34,42,127,290,1.848519,1.537343,2.210257
+drop_B,Data Analyst,Power BI,Tableau,113,172,116,290,1.642442,1.479798,1.821586
+drop_B,Data Analyst,R,Tableau,32,50,116,290,1.6,1.224469,2.020503
+drop_B,Data Analyst,Looker Studio,Power BI,33,35,172,290,1.589701,1.396379,1.792688
+drop_B,Data Analyst,Python,Statistics,41,127,60,290,1.560367,1.290572,1.860627
+drop_B,Data Analyst,Statistics,Tableau,35,60,116,290,1.458333,1.154274,1.771395
+drop_B,Data Analyst,R,SQL,48,50,192,290,1.45,1.319492,1.617492
+drop_B,Data Analyst,Data Warehouse,SQL,56,59,192,290,1.433616,1.291849,1.602392
+drop_B,Data Analyst,Data Modeling,SQL,35,37,192,290,1.428773,1.256468,1.620503
+drop_B,Data Analyst,Python,Tableau,71,127,116,290,1.397638,1.203045,1.626392
+drop_B,Data Analyst,Data Warehouse,Python,36,59,127,290,1.3933,1.091788,1.690935
+drop_B,Data Analyst,Python,SQL,116,127,192,290,1.379593,1.266207,1.519854
+drop_B,Data Analyst,SQL,Tableau,104,192,116,290,1.354167,1.247656,1.48979
+drop_B,Data Analyst,SQL,Statistics,52,192,60,290,1.309028,1.173742,1.472159
+drop_B,Data Analyst,Power BI,Statistics,45,172,60,290,1.264535,1.088829,1.449866
+drop_B,Data Analyst,Machine Learning,SQL,34,42,192,290,1.222718,1.050438,1.393822
+drop_B,Data Analyst,Power BI,SQL,138,172,192,290,1.211846,1.129096,1.314645
+drop_B,Data Analyst,Power BI,R,35,172,50,290,1.180233,0.947277,1.404516
+drop_B,Data Analyst,Power BI,Python,88,172,127,290,1.168284,1.053977,1.303843
+drop_B,Data Analyst,Excel,Power BI,107,159,172,290,1.134635,1.040119,1.237258
+drop_B,Data Analyst,Data Warehouse,Power BI,37,59,172,290,1.057351,0.83338,1.272193
+drop_B,Data Analyst,Excel,Tableau,66,159,116,290,1.037736,0.913997,1.178745
+drop_B,Data Analyst,Excel,SQL,107,159,192,290,1.016444,0.926695,1.093785
+drop_B,Data Analyst,Excel,Python,64,159,127,290,0.91913,0.785556,1.038044
+drop_B,Data Analyst,Excel,Statistics,30,159,60,290,0.91195,0.705259,1.128189
+drop_B,Data Engineer,Azure,GCP,38,52,47,130,2.021277,1.686852,2.545634
+drop_B,Data Engineer,AWS,GCP,40,58,47,130,1.907557,1.578855,2.397557
+drop_B,Data Engineer,AWS,Azure,39,58,52,130,1.681034,1.372651,2.071446
+drop_B,Data Engineer,Hadoop,Spark,46,49,74,130,1.6492,1.423193,1.973568
+drop_B,Data Engineer,Data Lake,Data Modeling,32,47,54,130,1.639086,1.335578,2.013585
+drop_B,Data Engineer,Kafka,Spark,34,38,74,130,1.571835,1.349745,1.905739
+drop_B,Data Engineer,Data Lake,Data Warehouse,41,47,78,130,1.453901,1.253901,1.710703
+drop_B,Data Engineer,Azure,Data Modeling,30,52,54,130,1.388889,1.116337,1.669415
+drop_B,Data Engineer,Data Modeling,Data Warehouse,45,54,78,130,1.388889,1.201612,1.621242
+drop_B,Data Engineer,Airflow,Data Warehouse,35,43,78,130,1.356589,1.133964,1.63507
+drop_B,Data Engineer,Java,Spark,34,45,74,130,1.327327,1.133279,1.582839
+drop_B,Data Engineer,ETL,Scala,31,90,34,130,1.316993,1.162777,1.525424
+drop_B,Data Engineer,Data Warehouse,Java,35,78,45,130,1.296296,1.083328,1.579784
+drop_B,Data Engineer,Data Warehouse,ETL,69,78,90,130,1.277778,1.161856,1.44944
+drop_B,Data Engineer,Airflow,ETL,38,43,90,130,1.276486,1.106154,1.477825
+drop_B,Data Engineer,AWS,ETL,51,58,90,130,1.270115,1.122889,1.458109
+drop_B,Data Engineer,Airflow,Spark,31,43,74,130,1.266499,0.995743,1.50961
+drop_B,Data Engineer,Data Modeling,ETL,47,54,90,130,1.257202,1.103883,1.442981
+drop_B,Data Engineer,AWS,Data Modeling,30,58,54,130,1.245211,1.008968,1.52301
+drop_B,Data Engineer,ETL,GCP,40,90,47,130,1.229314,1.06462,1.429075
+drop_B,Data Engineer,ETL,Java,38,90,45,130,1.219753,1.059554,1.408261
+drop_B,Data Engineer,Python,Scala,33,104,34,130,1.213235,1.114174,1.351653
+drop_B,Data Engineer,Data Warehouse,GCP,34,78,47,130,1.205674,1.002916,1.440905
+drop_B,Data Engineer,Data Lake,Spark,32,47,74,130,1.19609,0.975234,1.43867
+drop_B,Data Engineer,Azure,ETL,43,52,90,130,1.194444,1.03652,1.367971
+drop_B,Data Engineer,Java,Python,43,45,104,130,1.194444,1.095629,1.320857
+drop_B,Data Engineer,Java,SQL,45,45,113,130,1.150442,1.076271,1.25
+drop_B,Data Engineer,SQL,Scala,34,113,34,130,1.150442,1.076271,1.25
+drop_B,Data Engineer,AWS,Data Warehouse,40,58,78,130,1.149425,0.989703,1.356305
+drop_B,Data Engineer,Data Modeling,Spark,35,54,74,130,1.138639,0.93056,1.349283
+drop_B,Data Engineer,Data Lake,ETL,37,47,90,130,1.137116,0.986157,1.324333
+drop_B,Data Engineer,Airflow,SQL,42,43,113,130,1.123688,1.046439,1.224753
+drop_B,Data Engineer,Hadoop,Python,44,49,104,130,1.122449,1.014154,1.248474
+drop_B,Data Engineer,AWS,Spark,37,58,74,130,1.12069,0.93779,1.32732
+drop_B,Data Engineer,SQL,Spark,72,113,74,130,1.119349,1.050884,1.214117
+drop_B,Data Engineer,GCP,Python,42,47,104,130,1.117021,1.020843,1.232448
+drop_B,Data Engineer,Azure,Spark,33,52,74,130,1.114865,0.919494,1.320339
+drop_B,Data Engineer,Python,Spark,66,104,74,130,1.114865,1.029669,1.228853
+drop_B,Data Engineer,Machine Learning,SQL,31,32,113,130,1.114491,1.024553,1.217419
+drop_B,Data Engineer,ETL,Spark,57,90,74,130,1.112613,0.991908,1.243919
+drop_B,Data Engineer,Azure,SQL,50,52,113,130,1.106195,1.030369,1.204371
+drop_B,Data Engineer,Airflow,Python,38,43,104,130,1.104651,0.974654,1.243256
+drop_B,Data Engineer,GCP,SQL,45,47,113,130,1.101487,1.021923,1.202664
+drop_B,Data Engineer,ETL,SQL,86,90,113,130,1.099312,1.036906,1.195922
+drop_B,Data Engineer,Data Lake,Python,41,47,104,130,1.090426,0.977656,1.217937
+drop_B,Data Engineer,Azure,Data Warehouse,34,52,78,130,1.089744,0.905677,1.30667
+drop_B,Data Engineer,Kafka,Python,33,38,104,130,1.085526,0.963268,1.226399
+drop_B,Data Engineer,Python,SQL,98,104,113,130,1.084071,1.026017,1.163479
+drop_B,Data Engineer,ETL,Python,78,90,104,130,1.083333,1.013195,1.165827
+drop_B,Data Engineer,Power BI,SQL,30,32,113,130,1.07854,0.963435,1.186844
+drop_B,Data Engineer,Data Warehouse,SQL,73,78,113,130,1.076696,1.011226,1.16854
+drop_B,Data Engineer,Data Modeling,SQL,50,54,113,130,1.065225,0.983138,1.165977
+drop_B,Data Engineer,Data Modeling,Python,46,54,104,130,1.064815,0.951187,1.180512
+drop_B,Data Engineer,Kafka,SQL,35,38,113,130,1.059618,0.963716,1.162517
+drop_B,Data Engineer,Azure,Python,44,52,104,130,1.057692,0.952816,1.162555
+drop_B,Data Engineer,Data Warehouse,Python,66,78,104,130,1.057692,0.975694,1.14768
+drop_B,Data Engineer,AWS,Python,49,58,104,130,1.056034,0.958556,1.168074
+drop_B,Data Engineer,Data Lake,SQL,43,47,113,130,1.052532,0.957729,1.153787
+drop_B,Data Engineer,AWS,SQL,53,58,113,130,1.051266,0.977563,1.138148
+drop_B,Data Engineer,Data Warehouse,Spark,46,78,74,130,1.036036,0.874819,1.189744
+drop_B,Data Engineer,Hadoop,SQL,44,49,113,130,1.03305,0.939281,1.128269
+drop_B,Data Engineer,ETL,Hadoop,35,90,49,130,1.031746,0.874937,1.196172
+drop_B,Data Scientist,R,Statistics,33,38,54,86,1.383041,1.13762,1.754441
+drop_B,Data Scientist,SQL,Spark,34,61,35,86,1.369555,1.154764,1.6985
+drop_B,Data Scientist,R,SQL,36,38,61,86,1.335634,1.114631,1.628099
+drop_B,Data Scientist,AWS,Python,30,30,76,86,1.131579,1.031238,1.241435
+drop_B,Data Scientist,Python,R,38,76,38,86,1.131579,1.031238,1.241435
+drop_B,Data Scientist,Python,SQL,61,76,61,86,1.131579,1.031238,1.241435
+drop_B,Data Scientist,Python,Spark,35,76,35,86,1.131579,1.031238,1.241435
+drop_B,Data Scientist,Python,scikit-learn,30,76,30,86,1.131579,1.031238,1.241435
+drop_B,Data Scientist,SQL,Statistics,43,61,54,86,1.122647,0.9375,1.292323
+drop_B,Data Scientist,Python,Statistics,52,76,54,86,1.089669,0.9882,1.203433
+drop_B,Data Scientist,Machine Learning,R,38,82,38,86,1.04878,1.0,1.137964
+drop_B,Data Scientist,Machine Learning,scikit-learn,30,82,30,86,1.04878,1.0,1.137964
+drop_B,Data Scientist,Machine Learning,SQL,59,82,61,86,1.014394,0.990293,1.053435
+drop_B,Data Scientist,Machine Learning,Statistics,52,82,54,86,1.009937,0.97826,1.046467
+drop_B,Data Scientist,Machine Learning,Python,73,82,76,86,1.007381,0.989458,1.041724
+drop_B,Data Scientist,Machine Learning,Spark,33,82,35,86,0.98885,0.892195,1.031258
+only_2025,AI/ML Engineer,PyTorch,scikit-learn,36,73,36,121,1.657534,1.457831,1.931064
+only_2025,AI/ML Engineer,PyTorch,TensorFlow,69,73,71,121,1.610843,1.425817,1.857464
+only_2025,AI/ML Engineer,Computer Vision,TensorFlow,39,42,71,121,1.582495,1.383269,1.858438
+only_2025,AI/ML Engineer,Computer Vision,NLP,30,42,55,121,1.571429,1.304551,1.922147
+only_2025,AI/ML Engineer,TensorFlow,scikit-learn,33,71,36,121,1.562207,1.355284,1.829659
+only_2025,AI/ML Engineer,Computer Vision,PyTorch,38,42,73,121,1.499674,1.301498,1.758461
+only_2025,AI/ML Engineer,Computer Vision,Deep Learning,40,42,78,121,1.477411,1.303953,1.686371
+only_2025,AI/ML Engineer,NLP,TensorFlow,45,55,71,121,1.394366,1.214783,1.606546
+only_2025,AI/ML Engineer,NLP,PyTorch,46,55,73,121,1.386301,1.208819,1.601248
+only_2025,AI/ML Engineer,LLM,NLP,34,54,55,121,1.385185,1.175666,1.634043
+only_2025,AI/ML Engineer,Deep Learning,scikit-learn,31,78,36,121,1.335826,1.162654,1.555779
+only_2025,AI/ML Engineer,Deep Learning,NLP,47,78,55,121,1.325641,1.172855,1.50732
+only_2025,AI/ML Engineer,Deep Learning,PyTorch,62,78,73,121,1.317527,1.194788,1.487407
+only_2025,AI/ML Engineer,Machine Learning,scikit-learn,36,92,36,121,1.315217,1.2,1.468505
+only_2025,AI/ML Engineer,Deep Learning,TensorFlow,60,78,71,121,1.310943,1.18328,1.474493
+only_2025,AI/ML Engineer,Deep Learning,Machine Learning,76,78,92,121,1.281494,1.17207,1.422705
+only_2025,AI/ML Engineer,Computer Vision,Machine Learning,40,42,92,121,1.252588,1.128672,1.393152
+only_2025,AI/ML Engineer,Machine Learning,NLP,52,92,55,121,1.243478,1.130149,1.376073
+only_2025,AI/ML Engineer,Machine Learning,PyTorch,67,92,73,121,1.207117,1.105961,1.33099
+only_2025,AI/ML Engineer,Deep Learning,LLM,42,78,54,121,1.206553,1.067944,1.377867
+only_2025,AI/ML Engineer,Machine Learning,TensorFlow,65,92,71,121,1.204072,1.102554,1.329367
+only_2025,AI/ML Engineer,Docker,Machine Learning,31,34,92,121,1.199169,1.061458,1.347967
+only_2025,AI/ML Engineer,LLM,Machine Learning,48,54,92,121,1.169082,1.05483,1.296045
+only_2025,AI/ML Engineer,Computer Vision,Python,42,42,105,121,1.152381,1.071397,1.252758
+only_2025,AI/ML Engineer,Docker,Python,34,34,105,121,1.152381,1.071397,1.252758
+only_2025,AI/ML Engineer,NLP,Python,55,55,105,121,1.152381,1.071397,1.252758
+only_2025,AI/ML Engineer,PyTorch,Python,73,73,105,121,1.152381,1.071397,1.252758
+only_2025,AI/ML Engineer,Python,TensorFlow,71,105,71,121,1.152381,1.071397,1.252758
+only_2025,AI/ML Engineer,Python,scikit-learn,36,105,36,121,1.152381,1.071397,1.252758
+only_2025,AI/ML Engineer,Deep Learning,Python,76,78,105,121,1.122833,1.051514,1.207546
+only_2025,AI/ML Engineer,Machine Learning,Python,89,92,105,121,1.114803,1.04707,1.197076
+only_2025,AI/ML Engineer,LLM,Python,52,54,105,121,1.1097,1.031177,1.20408
+only_2025,AI/ML Engineer,LLM,PyTorch,36,54,73,121,1.105023,0.959508,1.276462
+only_2025,AI/ML Engineer,LLM,TensorFlow,35,54,71,121,1.104591,0.939365,1.276622
+only_2025,Data Analyst,Power BI,Tableau,38,64,39,115,1.750801,1.479096,2.181843
+only_2025,Data Analyst,Python,SQL,48,51,75,115,1.443137,1.273463,1.684288
+only_2025,Data Analyst,SQL,Tableau,36,75,39,115,1.415385,1.234983,1.677459
+only_2025,Data Analyst,Power BI,SQL,52,64,75,115,1.245833,1.116419,1.419513
+only_2025,Data Analyst,Power BI,Python,35,64,51,115,1.23315,1.04434,1.494634
+only_2025,Data Analyst,Excel,Power BI,46,74,64,115,1.116976,0.989399,1.272347
+only_2025,Data Analyst,Excel,SQL,52,74,75,115,1.077477,0.957849,1.193351
+only_2025,Data Analyst,Excel,Python,32,74,51,115,0.975093,0.792511,1.136561
+only_2025,Data Engineer,Hadoop,Spark,33,33,40,64,1.6,1.339137,1.968796
+only_2025,Data Engineer,Java,Python,32,32,52,64,1.230769,1.106061,1.419371
+only_2025,Data Engineer,ETL,Java,30,50,32,64,1.2,1.066159,1.391871
+only_2025,Data Engineer,Hadoop,Python,32,33,52,64,1.193473,1.06976,1.376423
+only_2025,Data Engineer,Data Warehouse,ETL,39,42,50,64,1.188571,1.059448,1.382891
+only_2025,Data Engineer,Python,Spark,36,52,40,64,1.107692,1.004593,1.240134
+only_2025,Data Engineer,ETL,Spark,34,50,40,64,1.088,0.968578,1.226745
+only_2025,Data Engineer,ETL,SQL,50,50,59,64,1.084746,1.017857,1.177778
+only_2025,Data Engineer,Java,SQL,32,32,59,64,1.084746,1.017857,1.177778
+only_2025,Data Engineer,ETL,Python,44,50,52,64,1.083077,1.00628,1.194098
+only_2025,Data Engineer,Data Warehouse,SQL,41,42,59,64,1.058918,1.00333,1.142891
+only_2025,Data Engineer,SQL,Spark,39,59,40,64,1.057627,0.997025,1.142857
+only_2025,Data Engineer,Data Warehouse,Python,36,42,52,64,1.054945,0.96251,1.163089
+only_2025,Data Engineer,Hadoop,SQL,32,33,59,64,1.051875,0.984887,1.142857
+only_2025,Data Engineer,Python,SQL,50,52,59,64,1.043025,0.994897,1.118678
+only_2026,Data Analyst,Power BI,Tableau,76,109,78,179,1.600094,1.424317,1.824521
+only_2026,Data Analyst,Data Warehouse,SQL,39,42,119,179,1.396759,1.233472,1.592399
+only_2026,Data Analyst,Python,SQL,70,78,119,179,1.349925,1.221304,1.519632
+only_2026,Data Analyst,SQL,Statistics,36,119,41,179,1.320762,1.155538,1.518669
+only_2026,Data Analyst,SQL,Tableau,68,119,78,179,1.311355,1.190168,1.461621
+only_2026,Data Analyst,Python,Tableau,44,78,78,179,1.294543,1.080474,1.578283
+only_2026,Data Analyst,Power BI,SQL,86,109,119,179,1.186801,1.097166,1.312126
+only_2026,Data Analyst,Excel,Power BI,62,86,109,179,1.183913,1.058628,1.326258
+only_2026,Data Analyst,Power BI,Python,53,109,78,179,1.115855,0.973566,1.269239
+only_2026,Data Analyst,Excel,Tableau,41,86,78,179,1.094067,0.908731,1.270505
+only_2026,Data Analyst,Excel,SQL,55,86,119,179,0.961989,0.826159,1.087489
+only_2026,Data Analyst,Excel,Python,32,86,78,179,0.853906,0.678958,1.017041
+only_2026,AI/ML Engineer,C,C++,36,39,46,175,3.511706,2.407099,6.725575
+only_2026,AI/ML Engineer,Docker,FastAPI,30,75,33,175,2.121212,1.65552,2.913608
+only_2026,AI/ML Engineer,LLM,Prompt Engineering,31,84,32,175,2.018229,1.62698,2.643106
+only_2026,AI/ML Engineer,LLM,LangChain,34,84,36,175,1.967593,1.582295,2.589049
+only_2026,AI/ML Engineer,Docker,Git,44,75,53,175,1.937107,1.58096,2.462858
+only_2026,AI/ML Engineer,Docker,REST API,31,75,38,175,1.903509,1.455377,2.535965
+only_2026,AI/ML Engineer,LLM,RAG,46,84,52,175,1.842949,1.499692,2.400844
+only_2026,AI/ML Engineer,C,Docker,30,39,75,175,1.794872,0.683986,2.210695
+only_2026,AI/ML Engineer,PyTorch,TensorFlow,90,96,92,175,1.783288,1.521945,2.254146
+only_2026,AI/ML Engineer,C++,TensorFlow,43,46,92,175,1.778119,1.49661,2.257985
+only_2026,AI/ML Engineer,C,TensorFlow,36,39,92,175,1.755853,1.452947,2.187144
+only_2026,AI/ML Engineer,AI Agents,LLM,40,48,84,175,1.736111,1.431602,2.228372
+only_2026,AI/ML Engineer,Computer Vision,Deep Learning,55,68,83,175,1.705351,1.434978,2.074401
+only_2026,AI/ML Engineer,C++,PyTorch,41,46,96,175,1.624774,1.368984,1.978724
+only_2026,AI/ML Engineer,Computer Vision,TensorFlow,58,68,92,175,1.622442,1.383988,2.042237
+only_2026,AI/ML Engineer,C,PyTorch,34,39,96,175,1.589209,1.190031,1.925194
+only_2026,AI/ML Engineer,Computer Vision,NLP,43,68,71,175,1.558616,1.198656,2.015616
+only_2026,AI/ML Engineer,Fine-tuning,LLM,38,51,84,175,1.552288,1.213605,1.906306
+only_2026,AI/ML Engineer,Git,NLP,33,53,71,175,1.53468,0.688004,1.88531
+only_2026,AI/ML Engineer,Computer Vision,PyTorch,57,68,96,175,1.528033,1.316078,1.864324
+only_2026,AI/ML Engineer,Deep Learning,MLOps,33,83,46,175,1.512572,1.093733,1.830833
+only_2026,AI/ML Engineer,NLP,TensorFlow,54,71,92,175,1.446724,1.240538,1.659676
+only_2026,AI/ML Engineer,Deep Learning,PyTorch,65,83,96,175,1.427585,1.242052,1.695539
+only_2026,AI/ML Engineer,Deep Learning,TensorFlow,62,83,92,175,1.420901,1.213014,1.697914
+only_2026,AI/ML Engineer,MLOps,Machine Learning,43,46,117,175,1.398179,1.207526,1.629031
+only_2026,AI/ML Engineer,NLP,PyTorch,54,71,96,175,1.386444,1.197961,1.583181
+only_2026,AI/ML Engineer,Docker,NLP,42,75,71,175,1.380282,0.979639,1.630307
+only_2026,AI/ML Engineer,Deep Learning,Machine Learning,75,83,117,175,1.35156,1.192719,1.562711
+only_2026,AI/ML Engineer,Deep Learning,NLP,43,83,71,175,1.276939,0.984771,1.590276
+only_2026,AI/ML Engineer,Computer Vision,Machine Learning,58,68,117,175,1.275767,1.088041,1.515607
+only_2026,AI/ML Engineer,LLM,NLP,43,84,71,175,1.261737,0.919855,1.604114
+only_2026,AI/ML Engineer,Git,TensorFlow,35,53,92,175,1.256153,0.650844,1.509215
+only_2026,AI/ML Engineer,Fine-tuning,PyTorch,35,51,96,175,1.251021,0.918395,1.50371
+only_2026,AI/ML Engineer,Docker,PyTorch,51,75,96,175,1.239583,0.986951,1.430102
+only_2026,AI/ML Engineer,Git,PyTorch,36,53,96,175,1.238208,0.684729,1.467914
+only_2026,AI/ML Engineer,Fine-tuning,TensorFlow,33,51,92,175,1.230818,0.868732,1.483913
+only_2026,AI/ML Engineer,Machine Learning,Microservices,31,117,38,175,1.220198,0.87102,1.465934
+only_2026,AI/ML Engineer,C,Python,39,39,146,175,1.19863,1.112498,1.318192
+only_2026,AI/ML Engineer,C++,Python,46,46,146,175,1.19863,1.112498,1.318192
+only_2026,AI/ML Engineer,FastAPI,Python,33,33,146,175,1.19863,1.112498,1.318192
+only_2026,AI/ML Engineer,Docker,TensorFlow,47,75,92,175,1.192029,0.887657,1.37193
+only_2026,AI/ML Engineer,MLOps,PyTorch,30,46,96,175,1.188859,0.710757,1.454474
+only_2026,AI/ML Engineer,Machine Learning,PyTorch,76,117,96,175,1.184117,1.043386,1.365384
+only_2026,AI/ML Engineer,Machine Learning,TensorFlow,72,117,92,175,1.170569,1.021785,1.357795
+only_2026,AI/ML Engineer,Python,REST API,37,146,38,175,1.167087,1.068746,1.278721
+only_2026,AI/ML Engineer,LangChain,Python,35,36,146,175,1.165335,1.065616,1.287573
+only_2026,AI/ML Engineer,Python,TensorFlow,87,146,92,175,1.133487,1.054078,1.236163
+only_2026,AI/ML Engineer,Machine Learning,NLP,53,117,71,175,1.116528,0.885509,1.337594
+only_2026,AI/ML Engineer,NLP,Python,66,71,146,175,1.11422,1.031245,1.206529
+only_2026,AI/ML Engineer,PyTorch,Python,89,96,146,175,1.11123,1.036909,1.2052
+only_2026,AI/ML Engineer,Git,Python,49,53,146,175,1.108167,1.009146,1.215799
+only_2026,AI/ML Engineer,Docker,Python,69,75,146,175,1.10274,1.011557,1.196238
+only_2026,AI/ML Engineer,Deep Learning,Docker,39,83,75,175,1.096386,0.787834,1.342009
+only_2026,AI/ML Engineer,LLM,Python,76,84,146,175,1.084475,1.011649,1.169466
+only_2026,AI/ML Engineer,Microservices,Python,34,38,146,175,1.072459,0.901966,1.207201
+only_2026,AI/ML Engineer,Python,RAG,46,146,52,175,1.060327,0.96554,1.174549
+only_2026,AI/ML Engineer,AI Agents,Python,42,48,146,175,1.048801,0.932098,1.161376
+only_2026,AI/ML Engineer,Computer Vision,Python,59,68,146,175,1.039988,0.923242,1.144852
+only_2026,AI/ML Engineer,Docker,Machine Learning,52,75,117,175,1.037037,0.813983,1.236719
+only_2026,AI/ML Engineer,Machine Learning,Python,101,117,146,175,1.034715,0.977093,1.110274
+only_2026,AI/ML Engineer,Fine-tuning,Python,44,51,146,175,1.034112,0.898494,1.129857
+only_2026,AI/ML Engineer,Computer Vision,Docker,30,68,75,175,1.029412,0.583079,1.34236
+only_2026,AI/ML Engineer,C++,Machine Learning,31,46,117,175,1.00799,0.610458,1.361633
+only_2026,AI/ML Engineer,Deep Learning,Python,69,83,146,175,0.996452,0.897401,1.078544
+only_2026,AI/ML Engineer,Git,Machine Learning,35,53,117,175,0.987744,0.643803,1.288761
+only_2026,AI/ML Engineer,Docker,LLM,35,75,84,175,0.972222,0.625906,1.246796
+only_2026,AI/ML Engineer,MLOps,Python,37,46,146,175,0.964116,0.740312,1.092594
+only_2026,AI/ML Engineer,Machine Learning,RAG,33,117,52,175,0.949211,0.743705,1.191999
+only_2026,AI/ML Engineer,LLM,PyTorch,41,84,96,175,0.889757,0.636423,1.080892
+only_2026,AI/ML Engineer,LLM,TensorFlow,39,84,92,175,0.883152,0.618188,1.077942
+only_2026,AI/ML Engineer,LLM,Machine Learning,49,84,117,175,0.872507,0.721884,1.041883
+only_2026,AI/ML Engineer,Deep Learning,LLM,30,83,84,175,0.753012,0.549394,0.970676
+only_2026,Data Scientist,SQL,Statistics,35,49,44,71,1.152597,0.93647,1.344861
+only_2026,Data Scientist,Python,SQL,49,62,49,71,1.145161,1.030281,1.271436
+only_2026,Data Scientist,Python,Statistics,42,62,44,71,1.093109,0.969286,1.227143
+only_2026,Data Scientist,Machine Learning,SQL,47,67,49,71,1.016448,0.986341,1.066683
+only_2026,Data Scientist,Machine Learning,Statistics,42,67,44,71,1.011533,0.970989,1.055605
+only_2026,Data Scientist,Machine Learning,Python,59,67,62,71,1.008426,0.987182,1.050932
+only_2026,Data Engineer,Data Warehouse,ETL,30,36,40,66,1.375,1.167042,1.717693
+only_2026,Data Engineer,SQL,Spark,33,54,34,66,1.186275,1.059443,1.377793
+only_2026,Data Engineer,Python,SQL,48,52,54,66,1.128205,1.025311,1.285801
+only_2026,Data Engineer,Python,Spark,30,52,34,66,1.11991,0.992583,1.320079
+only_2026,Data Engineer,ETL,SQL,36,40,54,66,1.1,0.992608,1.256773
+only_2026,Data Engineer,Data Warehouse,SQL,32,36,54,66,1.08642,0.966856,1.25278
+only_2026,Data Engineer,ETL,Python,34,40,52,66,1.078846,0.962264,1.227681
+only_2026,Data Engineer,Data Warehouse,Python,30,36,52,66,1.057692,0.915251,1.208818
+one_per_company_title,AI/ML Engineer,AWS,Azure,44,52,47,278,5.00491,3.846151,6.774732
+one_per_company_title,AI/ML Engineer,AWS,GCP,39,52,43,278,4.848837,3.736672,6.566788
+one_per_company_title,AI/ML Engineer,Azure,GCP,35,47,43,278,4.814448,3.703299,6.428968
+one_per_company_title,AI/ML Engineer,LangChain,Vector Database,33,51,44,278,4.088235,3.224055,5.482033
+one_per_company_title,AI/ML Engineer,C,C++,35,37,65,278,4.045738,3.048658,5.775387
+one_per_company_title,AI/ML Engineer,RAG,Vector Database,36,70,44,278,3.249351,2.641173,4.117361
+one_per_company_title,AI/ML Engineer,LangChain,RAG,38,51,70,278,2.959104,2.436147,3.673612
+one_per_company_title,AI/ML Engineer,Docker,Kubernetes,31,97,31,278,2.865979,2.351912,3.670905
+one_per_company_title,AI/ML Engineer,CI/CD,Docker,30,36,97,278,2.388316,1.877779,3.061477
+one_per_company_title,AI/ML Engineer,Docker,Git,51,97,67,278,2.181566,1.826865,2.627438
+one_per_company_title,AI/ML Engineer,Docker,REST API,31,97,41,278,2.16696,1.685134,2.789714
+one_per_company_title,AI/ML Engineer,LLM,Prompt Engineering,41,131,43,278,2.023433,1.74282,2.384691
+one_per_company_title,AI/ML Engineer,LLM,LangChain,48,131,51,278,1.997306,1.716532,2.368008
+one_per_company_title,AI/ML Engineer,LLM,RAG,63,131,70,278,1.909924,1.663232,2.243717
+one_per_company_title,AI/ML Engineer,Keras,TensorFlow,37,37,146,278,1.90411,1.674279,2.206443
+one_per_company_title,AI/ML Engineer,LLM,Vector Database,39,131,44,278,1.880985,1.584954,2.24181
+one_per_company_title,AI/ML Engineer,Keras,PyTorch,37,37,152,278,1.828947,1.620106,2.088022
+one_per_company_title,AI/ML Engineer,PyTorch,TensorFlow,142,152,146,278,1.778839,1.584881,2.026524
+one_per_company_title,AI/ML Engineer,PyTorch,scikit-learn,56,152,58,278,1.76588,1.565264,2.03191
+one_per_company_title,AI/ML Engineer,AI Agents,LLM,48,58,131,278,1.756252,1.516868,2.051346
+one_per_company_title,AI/ML Engineer,TensorFlow,scikit-learn,51,146,58,278,1.674303,1.451577,1.949159
+one_per_company_title,AI/ML Engineer,Computer Vision,TensorFlow,84,97,146,278,1.64892,1.466609,1.883535
+one_per_company_title,AI/ML Engineer,C,TensorFlow,32,37,146,278,1.646797,1.300892,1.94642
+one_per_company_title,AI/ML Engineer,Computer Vision,Deep Learning,82,97,144,278,1.632016,1.433971,1.871665
+one_per_company_title,AI/ML Engineer,C++,TensorFlow,55,65,146,278,1.61117,1.401427,1.848854
+one_per_company_title,AI/ML Engineer,Fine-tuning,LLM,47,64,131,278,1.558445,1.292658,1.822407
+one_per_company_title,AI/ML Engineer,Computer Vision,NLP,60,97,111,278,1.549178,1.29311,1.850754
+one_per_company_title,AI/ML Engineer,Computer Vision,PyTorch,82,97,152,278,1.54612,1.3777,1.760059
+one_per_company_title,AI/ML Engineer,Git,NLP,40,67,111,278,1.495227,1.117334,1.784788
+one_per_company_title,AI/ML Engineer,Fine-tuning,NLP,38,64,111,278,1.48705,1.134195,1.791452
+one_per_company_title,AI/ML Engineer,Hugging Face,PyTorch,30,37,152,278,1.48293,1.211687,1.763291
+one_per_company_title,AI/ML Engineer,Docker,Fine-tuning,33,97,64,278,1.477771,1.034808,1.830861
+one_per_company_title,AI/ML Engineer,MLOps,NLP,33,56,111,278,1.475869,1.08745,1.860091
+one_per_company_title,AI/ML Engineer,C++,PyTorch,52,65,152,278,1.463158,1.257846,1.663082
+one_per_company_title,AI/ML Engineer,Generative AI,LLM,39,57,131,278,1.451989,1.17319,1.796374
+one_per_company_title,AI/ML Engineer,NLP,TensorFlow,84,111,146,278,1.440948,1.286435,1.616322
+one_per_company_title,AI/ML Engineer,Deep Learning,scikit-learn,43,144,58,278,1.431274,1.201823,1.694969
+one_per_company_title,AI/ML Engineer,Docker,NLP,55,97,111,278,1.42008,1.175507,1.648828
+one_per_company_title,AI/ML Engineer,Machine Learning,scikit-learn,57,193,58,278,1.41558,1.272929,1.584757
+one_per_company_title,AI/ML Engineer,C++,Computer Vision,32,65,97,278,1.410944,0.971383,1.8922
+one_per_company_title,AI/ML Engineer,Deep Learning,PyTorch,111,144,152,278,1.409814,1.273411,1.576113
+one_per_company_title,AI/ML Engineer,Deep Learning,TensorFlow,106,144,146,278,1.401636,1.25971,1.578663
+one_per_company_title,AI/ML Engineer,NLP,PyTorch,85,111,152,278,1.400545,1.257306,1.556184
+one_per_company_title,AI/ML Engineer,Docker,RAG,34,97,70,278,1.392047,1.066431,1.808472
+one_per_company_title,AI/ML Engineer,Deep Learning,MLOps,40,144,56,278,1.378968,1.130704,1.618455
+one_per_company_title,AI/ML Engineer,LLM,NLP,72,131,111,278,1.376522,1.187398,1.57266
+one_per_company_title,AI/ML Engineer,MLOps,Machine Learning,53,56,193,278,1.363249,1.229472,1.511905
+one_per_company_title,AI/ML Engineer,Deep Learning,Machine Learning,135,144,193,278,1.350389,1.228032,1.501466
+one_per_company_title,AI/ML Engineer,NLP,RAG,37,111,70,278,1.32381,1.030301,1.650992
+one_per_company_title,AI/ML Engineer,Deep Learning,NLP,76,144,111,278,1.321822,1.129353,1.536061
+one_per_company_title,AI/ML Engineer,Azure,Machine Learning,43,47,193,278,1.317826,1.175364,1.486986
+one_per_company_title,AI/ML Engineer,GCP,Machine Learning,39,43,193,278,1.306422,1.151811,1.482578
+one_per_company_title,AI/ML Engineer,AWS,Machine Learning,47,52,193,278,1.301913,1.148519,1.471119
+one_per_company_title,AI/ML Engineer,CI/CD,Machine Learning,32,36,193,278,1.280368,1.107321,1.458924
+one_per_company_title,AI/ML Engineer,Docker,PyTorch,67,97,152,278,1.263294,1.095421,1.424546
+one_per_company_title,AI/ML Engineer,Computer Vision,Machine Learning,85,97,193,278,1.262219,1.128827,1.403849
+one_per_company_title,AI/ML Engineer,Azure,TensorFlow,31,47,146,278,1.255902,1.001448,1.5219
+one_per_company_title,AI/ML Engineer,Hugging Face,Machine Learning,32,37,193,278,1.245764,1.049998,1.436269
+one_per_company_title,AI/ML Engineer,C++,Deep Learning,41,65,144,278,1.217735,0.898476,1.57152
+one_per_company_title,AI/ML Engineer,Machine Learning,PyTorch,128,193,152,278,1.212981,1.110812,1.332299
+one_per_company_title,AI/ML Engineer,Azure,PyTorch,31,47,152,278,1.206327,0.960104,1.465464
+one_per_company_title,AI/ML Engineer,Machine Learning,TensorFlow,122,193,146,278,1.203634,1.097768,1.327669
+one_per_company_title,AI/ML Engineer,Docker,LLM,55,97,131,278,1.203274,0.945551,1.423051
+one_per_company_title,AI/ML Engineer,Fine-tuning,PyTorch,42,64,152,278,1.200247,0.950632,1.399615
+one_per_company_title,AI/ML Engineer,Docker,TensorFlow,61,97,146,278,1.19743,1.003997,1.35881
+one_per_company_title,AI/ML Engineer,C++,NLP,31,65,111,278,1.194456,0.672254,1.489708
+one_per_company_title,AI/ML Engineer,Machine Learning,NLP,92,193,111,278,1.193857,1.047878,1.339525
+one_per_company_title,AI/ML Engineer,C,Python,37,37,233,278,1.193133,1.123182,1.272332
+one_per_company_title,AI/ML Engineer,C++,Python,65,65,233,278,1.193133,1.123182,1.272332
+one_per_company_title,AI/ML Engineer,FastAPI,Python,34,34,233,278,1.193133,1.123182,1.272332
+one_per_company_title,AI/ML Engineer,Java,Python,42,42,233,278,1.193133,1.123182,1.272332
+one_per_company_title,AI/ML Engineer,Keras,Python,37,37,233,278,1.193133,1.123182,1.272332
+one_per_company_title,AI/ML Engineer,Python,scikit-learn,58,233,58,278,1.193133,1.123182,1.272332
+one_per_company_title,AI/ML Engineer,MLOps,TensorFlow,35,56,146,278,1.190068,0.916391,1.431213
+one_per_company_title,AI/ML Engineer,MLOps,PyTorch,36,56,152,278,1.175752,0.916034,1.407293
+one_per_company_title,AI/ML Engineer,Git,PyTorch,43,67,152,278,1.173802,0.865961,1.382919
+one_per_company_title,AI/ML Engineer,AWS,TensorFlow,32,52,146,278,1.17176,0.942024,1.434019
+one_per_company_title,AI/ML Engineer,LangChain,Python,50,51,233,278,1.169738,1.092285,1.2522
+one_per_company_title,AI/ML Engineer,Git,TensorFlow,41,67,146,278,1.165201,0.83595,1.385962
+one_per_company_title,AI/ML Engineer,Python,REST API,40,233,41,278,1.164032,1.079178,1.257926
+one_per_company_title,AI/ML Engineer,AWS,PyTorch,33,52,152,278,1.160678,0.92794,1.396253
+one_per_company_title,AI/ML Engineer,Fine-tuning,TensorFlow,39,64,146,278,1.160317,0.888716,1.369553
+one_per_company_title,AI/ML Engineer,Python,TensorFlow,141,233,146,278,1.152272,1.090984,1.224908
+one_per_company_title,AI/ML Engineer,AWS,Deep Learning,31,52,144,278,1.150908,0.879965,1.418142
+one_per_company_title,AI/ML Engineer,Machine Learning,Microservices,31,193,39,278,1.144945,0.896125,1.322682
+one_per_company_title,AI/ML Engineer,NLP,Python,106,111,233,278,1.139388,1.075661,1.213102
+one_per_company_title,AI/ML Engineer,PyTorch,Python,145,152,233,278,1.138186,1.078155,1.212262
+one_per_company_title,AI/ML Engineer,GCP,Python,41,43,233,278,1.137638,1.040083,1.233649
+one_per_company_title,AI/ML Engineer,Python,SQL,38,233,40,278,1.133476,1.01513,1.240217
+one_per_company_title,AI/ML Engineer,Java,Machine Learning,33,42,193,278,1.131754,0.927302,1.318051
+one_per_company_title,AI/ML Engineer,Hugging Face,Python,35,37,233,278,1.128639,1.02819,1.225226
+one_per_company_title,AI/ML Engineer,Docker,Python,91,97,233,278,1.119331,1.047461,1.193848
+one_per_company_title,AI/ML Engineer,Deep Learning,Generative AI,33,144,57,278,1.11769,0.857251,1.371484
+one_per_company_title,AI/ML Engineer,Python,Vector Database,41,233,44,278,1.111783,1.003576,1.207976
+one_per_company_title,AI/ML Engineer,Git,LLM,35,67,131,278,1.108579,0.728431,1.40804
+one_per_company_title,AI/ML Engineer,Git,Python,62,67,233,278,1.104093,1.017065,1.187809
+one_per_company_title,AI/ML Engineer,LLM,Python,121,131,233,278,1.102054,1.043647,1.167209
+one_per_company_title,AI/ML Engineer,Azure,Python,43,47,233,278,1.09159,0.974599,1.206645
+one_per_company_title,AI/ML Engineer,Python,RAG,64,233,70,278,1.090865,1.009008,1.175501
+one_per_company_title,AI/ML Engineer,Machine Learning,REST API,31,193,41,278,1.089094,0.850827,1.298771
+one_per_company_title,AI/ML Engineer,Generative AI,Machine Learning,43,57,193,278,1.086628,0.916366,1.279676
+one_per_company_title,AI/ML Engineer,Docker,Machine Learning,73,97,193,278,1.084023,0.916842,1.248307
+one_per_company_title,AI/ML Engineer,Computer Vision,Python,88,97,233,278,1.08243,0.997764,1.166738
+one_per_company_title,AI/ML Engineer,Prompt Engineering,Python,39,43,233,278,1.082144,0.969434,1.175039
+one_per_company_title,AI/ML Engineer,Machine Learning,SQL,30,193,40,278,1.080311,0.876942,1.289551
+one_per_company_title,AI/ML Engineer,AWS,Python,47,52,233,278,1.078409,0.95916,1.185136
+one_per_company_title,AI/ML Engineer,Machine Learning,Python,174,193,233,278,1.075674,1.029045,1.128774
+one_per_company_title,AI/ML Engineer,Microservices,Python,35,39,233,278,1.07076,0.93048,1.196482
+one_per_company_title,AI/ML Engineer,AI Agents,Python,52,58,233,278,1.069705,0.971585,1.167851
+one_per_company_title,AI/ML Engineer,Deep Learning,Python,128,144,233,278,1.060563,1.006565,1.118771
+one_per_company_title,AI/ML Engineer,Deep Learning,Docker,52,144,97,278,1.034937,0.830596,1.249427
+one_per_company_title,AI/ML Engineer,Machine Learning,RAG,50,193,70,278,1.028868,0.867459,1.191839
+one_per_company_title,AI/ML Engineer,CI/CD,Python,31,36,233,278,1.02742,0.890961,1.161635
+one_per_company_title,AI/ML Engineer,Deep Learning,RAG,37,144,70,278,1.020437,0.797089,1.239214
+one_per_company_title,AI/ML Engineer,C++,Machine Learning,46,65,193,278,1.01937,0.764791,1.259173
+one_per_company_title,AI/ML Engineer,LangChain,Machine Learning,36,51,193,278,1.016763,0.830616,1.201693
+one_per_company_title,AI/ML Engineer,LLM,Machine Learning,92,131,193,278,1.011589,0.906795,1.119753
+one_per_company_title,AI/ML Engineer,Git,Machine Learning,47,67,193,278,1.01044,0.775994,1.241075
+one_per_company_title,AI/ML Engineer,Fine-tuning,Python,54,64,233,278,1.006706,0.879991,1.099263
+one_per_company_title,AI/ML Engineer,MLOps,Python,47,56,233,278,1.00138,0.872785,1.11061
+one_per_company_title,AI/ML Engineer,LLM,PyTorch,70,131,152,278,0.9773,0.82733,1.100835
+one_per_company_title,AI/ML Engineer,Computer Vision,Docker,33,97,97,278,0.975024,0.698585,1.274393
+one_per_company_title,AI/ML Engineer,LLM,TensorFlow,67,131,146,278,0.973858,0.813936,1.106547
+one_per_company_title,AI/ML Engineer,Deep Learning,LLM,66,144,131,278,0.972646,0.830606,1.112486
+one_per_company_title,AI/ML Engineer,Deep Learning,Git,32,144,67,278,0.922056,0.614221,1.205224
+one_per_company_title,AI/ML Engineer,AI Agents,Machine Learning,37,58,193,278,0.918885,0.735308,1.092262
+one_per_company_title,AI/ML Engineer,Deep Learning,Fine-tuning,30,144,64,278,0.904948,0.621572,1.221575
+one_per_company_title,AI/ML Engineer,Fine-tuning,Machine Learning,40,64,193,278,0.900259,0.683766,1.129548
+one_per_company_title,AI/ML Engineer,PyTorch,RAG,34,152,70,278,0.888346,0.673719,1.088864
+one_per_company_title,AI/ML Engineer,RAG,TensorFlow,32,70,146,278,0.87045,0.648481,1.091186
+one_per_company_title,AI/ML Engineer,Generative AI,Python,41,57,233,278,0.858219,0.711444,0.995591
+one_per_company_title,AI/ML Engineer,Computer Vision,LLM,38,97,131,278,0.831353,0.627868,1.047056
+one_per_company_title,Data Analyst,Python,R,45,123,47,278,2.163985,1.880511,2.503822
+one_per_company_title,Data Analyst,Machine Learning,Python,32,38,123,278,1.903295,1.594745,2.262267
+one_per_company_title,Data Analyst,Power BI,Tableau,106,164,108,278,1.663731,1.504906,1.857589
+one_per_company_title,Data Analyst,Looker Studio,Power BI,32,34,164,278,1.595409,1.391209,1.809031
+one_per_company_title,Data Analyst,Python,Statistics,39,123,57,278,1.546427,1.29115,1.839991
+one_per_company_title,Data Analyst,R,SQL,45,47,180,278,1.478723,1.340678,1.643311
+one_per_company_title,Data Analyst,Data Warehouse,SQL,54,57,180,278,1.463158,1.318321,1.636272
+one_per_company_title,Data Analyst,Data Modeling,SQL,33,35,180,278,1.45619,1.274254,1.657171
+one_per_company_title,Data Analyst,Statistics,Tableau,32,57,108,278,1.445094,1.14258,1.793516
+one_per_company_title,Data Analyst,Data Warehouse,Python,36,57,123,278,1.427471,1.135189,1.715112
+one_per_company_title,Data Analyst,Python,Tableau,68,123,108,278,1.423065,1.227369,1.647216
+one_per_company_title,Data Analyst,Python,SQL,113,123,180,278,1.41888,1.299866,1.55562
+one_per_company_title,Data Analyst,SQL,Tableau,95,180,108,278,1.358539,1.245932,1.493423
+one_per_company_title,Data Analyst,SQL,Statistics,49,180,57,278,1.32768,1.180375,1.494103
+one_per_company_title,Data Analyst,Power BI,Statistics,43,164,57,278,1.278776,1.087463,1.483025
+one_per_company_title,Data Analyst,Machine Learning,SQL,31,38,180,278,1.259942,1.070247,1.453177
+one_per_company_title,Data Analyst,Power BI,SQL,130,164,180,278,1.224255,1.13577,1.329478
+one_per_company_title,Data Analyst,Power BI,R,33,164,47,278,1.190192,0.959293,1.432035
+one_per_company_title,Data Analyst,Power BI,Python,85,164,123,278,1.171426,1.052936,1.301148
+one_per_company_title,Data Analyst,Excel,Power BI,102,152,164,278,1.137516,1.045469,1.239626
+one_per_company_title,Data Analyst,Data Warehouse,Power BI,36,57,164,278,1.070603,0.837638,1.289304
+one_per_company_title,Data Analyst,Excel,Tableau,62,152,108,278,1.049951,0.917632,1.196742
+one_per_company_title,Data Analyst,Excel,SQL,100,152,180,278,1.016082,0.923678,1.098193
+one_per_company_title,Data Analyst,Excel,Python,60,152,123,278,0.892169,0.751869,1.014352
+one_per_company_title,Data Engineer,Azure,GCP,36,48,45,123,2.05,1.697693,2.613242
+one_per_company_title,Data Engineer,AWS,GCP,38,54,45,123,1.923457,1.570089,2.450143
+one_per_company_title,Data Engineer,AWS,Azure,36,54,48,123,1.708333,1.396547,2.109799
+one_per_company_title,Data Engineer,Hadoop,Spark,43,46,68,123,1.690857,1.447553,2.034404
+one_per_company_title,Data Engineer,Kafka,Spark,33,37,68,123,1.613275,1.374165,1.936754
+one_per_company_title,Data Engineer,Data Lake,Data Modeling,31,46,52,123,1.594064,1.312358,1.957765
+one_per_company_title,Data Engineer,Data Lake,Data Warehouse,40,46,74,123,1.445358,1.252361,1.685953
+one_per_company_title,Data Engineer,Data Modeling,Data Warehouse,44,52,74,123,1.406445,1.223969,1.647051
+one_per_company_title,Data Engineer,Airflow,Data Warehouse,33,41,74,123,1.337838,1.12626,1.606938
+one_per_company_title,Data Engineer,Data Warehouse,Java,32,74,40,123,1.32973,1.119968,1.60942
+one_per_company_title,Data Engineer,Airflow,Spark,30,41,68,123,1.323529,1.055,1.579983
+one_per_company_title,Data Engineer,Data Warehouse,ETL,65,74,83,123,1.301693,1.175091,1.490006
+one_per_company_title,Data Engineer,Airflow,ETL,36,41,83,123,1.301205,1.125594,1.51928
+one_per_company_title,Data Engineer,AWS,ETL,47,54,83,123,1.289826,1.132604,1.48738
+one_per_company_title,Data Engineer,Data Modeling,ETL,45,52,83,123,1.282437,1.122715,1.483524
+one_per_company_title,Data Engineer,ETL,GCP,38,83,45,123,1.251406,1.07677,1.465572
+one_per_company_title,Data Engineer,Python,Scala,30,97,31,123,1.227137,1.121168,1.377636
+one_per_company_title,Data Engineer,ETL,Java,33,83,40,123,1.22259,1.040993,1.430341
+one_per_company_title,Data Engineer,Data Lake,Spark,31,46,68,123,1.21899,0.978422,1.469096
+one_per_company_title,Data Engineer,Data Warehouse,GCP,33,74,45,123,1.218919,1.027007,1.451186
+one_per_company_title,Data Engineer,Java,Python,38,40,97,123,1.204639,1.098843,1.341937
+one_per_company_title,Data Engineer,Azure,ETL,39,48,83,123,1.204066,1.038966,1.38874
+one_per_company_title,Data Engineer,AWS,Data Warehouse,38,54,74,123,1.16967,1.01029,1.377731
+one_per_company_title,Data Engineer,Java,SQL,40,40,106,123,1.160377,1.08107,1.265306
+one_per_company_title,Data Engineer,SQL,Scala,31,106,31,123,1.160377,1.08107,1.265306
+one_per_company_title,Data Engineer,Data Lake,ETL,36,46,83,123,1.15977,1.005193,1.350277
+one_per_company_title,Data Engineer,Data Modeling,Spark,33,52,68,123,1.147907,0.940241,1.365528
+one_per_company_title,Data Engineer,AWS,Spark,34,54,68,123,1.138889,0.952695,1.34861
+one_per_company_title,Data Engineer,Airflow,SQL,40,41,106,123,1.132075,1.051183,1.240034
+one_per_company_title,Data Engineer,Azure,Spark,30,48,68,123,1.130515,0.924369,1.36024
+one_per_company_title,Data Engineer,Hadoop,Python,41,46,97,123,1.130211,1.015658,1.265446
+one_per_company_title,Data Engineer,GCP,Python,40,45,97,123,1.127148,1.023496,1.250006
+one_per_company_title,Data Engineer,SQL,Spark,66,106,68,123,1.126249,1.052723,1.226637
+one_per_company_title,Data Engineer,Python,Spark,60,97,68,123,1.11886,1.027667,1.239008
+one_per_company_title,Data Engineer,Airflow,Python,36,41,97,123,1.113402,0.983312,1.261382
+one_per_company_title,Data Engineer,Azure,SQL,46,48,106,123,1.112028,1.030321,1.216984
+one_per_company_title,Data Engineer,ETL,Spark,51,83,68,123,1.111446,0.98086,1.251278
+one_per_company_title,Data Engineer,GCP,SQL,43,45,106,123,1.108805,1.02585,1.213571
+one_per_company_title,Data Engineer,Azure,Data Warehouse,32,48,74,123,1.108108,0.918101,1.321763
+one_per_company_title,Data Engineer,ETL,SQL,79,83,106,123,1.104456,1.036408,1.203812
+one_per_company_title,Data Engineer,Data Lake,Python,40,46,97,123,1.102645,0.98869,1.233489
+one_per_company_title,Data Engineer,Kafka,Python,32,37,97,123,1.096684,0.966648,1.239291
+one_per_company_title,Data Engineer,Python,SQL,91,97,106,123,1.088601,1.026864,1.171266
+one_per_company_title,Data Engineer,ETL,Python,71,83,97,123,1.08471,1.009824,1.173325
+one_per_company_title,Data Engineer,Data Warehouse,SQL,69,74,106,123,1.081973,1.011822,1.174351
+one_per_company_title,Data Engineer,Data Modeling,Python,44,52,97,123,1.072958,0.959288,1.196271
+one_per_company_title,Data Engineer,Data Modeling,SQL,48,52,106,123,1.071118,0.988795,1.176768
+one_per_company_title,Data Engineer,Kafka,SQL,34,37,106,123,1.066293,0.966991,1.174709
+one_per_company_title,Data Engineer,Data Warehouse,Python,62,74,97,123,1.062413,0.975142,1.15643
+one_per_company_title,Data Engineer,Data Lake,SQL,42,46,106,123,1.059475,0.961469,1.165259
+one_per_company_title,Data Engineer,AWS,Python,45,54,97,123,1.056701,0.949755,1.173083
+one_per_company_title,Data Engineer,Azure,Python,40,48,97,123,1.056701,0.942377,1.170624
+one_per_company_title,Data Engineer,AWS,SQL,49,54,106,123,1.052935,0.974315,1.149866
+one_per_company_title,Data Engineer,Data Warehouse,Spark,43,74,68,123,1.051073,0.888812,1.216002
+one_per_company_title,Data Engineer,Hadoop,SQL,41,46,106,123,1.034249,0.93676,1.135149
+one_per_company_title,Data Engineer,ETL,Hadoop,32,83,46,123,1.030906,0.866477,1.205191
+one_per_company_title,Data Scientist,SQL,Statistics,35,50,42,68,1.133333,0.978332,1.312525
+one_per_company_title,Data Scientist,Python,R,30,61,30,68,1.114754,1.020398,1.223887
+one_per_company_title,Data Scientist,Python,SQL,50,61,50,68,1.114754,1.020398,1.223887
+one_per_company_title,Data Scientist,Python,Statistics,41,61,42,68,1.088212,1.0,1.193671
+one_per_company_title,Data Scientist,Machine Learning,R,30,65,30,68,1.046154,1.0,1.142922
+one_per_company_title,Data Scientist,Machine Learning,Statistics,41,65,42,68,1.021245,1.0,1.063448
+one_per_company_title,Data Scientist,Machine Learning,SQL,48,65,50,68,1.004308,0.982456,1.03043
+one_per_company_title,Data Scientist,Machine Learning,Python,58,65,61,68,0.994704,0.982651,1.0

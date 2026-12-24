@@ -1,0 +1,1236 @@
+scenario,role_a,role_b,skill,is_generic,share_a,n_a,share_b,n_b,difference,ci_low,ci_high,mentions,verdict
+all,Data Analyst,AI/ML Engineer,AI,True,0.139456,294,0.952703,296,-0.813247,-0.863116,-0.759348,323,giảm
+all,Data Analyst,AI/ML Engineer,AI Agents,False,0.0,294,0.199324,296,-0.199324,-0.253437,-0.144684,59,giảm
+all,Data Analyst,AI/ML Engineer,AWS,False,0.054422,294,0.185811,296,-0.131389,-0.194708,-0.074013,71,giảm
+all,Data Analyst,AI/ML Engineer,Airflow,False,0.027211,294,0.013514,296,0.013697,-0.009246,0.044365,12,không đủ tin
+all,Data Analyst,AI/ML Engineer,Azure,False,0.030612,294,0.165541,296,-0.134928,-0.195658,-0.084229,58,giảm
+all,Data Analyst,AI/ML Engineer,BigQuery,False,0.068027,294,0.016892,296,0.051135,0.01298,0.088834,25,không đủ tin
+all,Data Analyst,AI/ML Engineer,C,False,0.003401,294,0.158784,296,-0.155382,-0.2455,-0.062807,48,giảm
+all,Data Analyst,AI/ML Engineer,C++,False,0.006803,294,0.25,296,-0.243197,-0.328943,-0.156223,76,giảm
+all,Data Analyst,AI/ML Engineer,CI/CD,False,0.0,294,0.121622,296,-0.121622,-0.163475,-0.085174,36,giảm
+all,Data Analyst,AI/ML Engineer,Computer Vision,False,0.0,294,0.371622,296,-0.371622,-0.452323,-0.300617,110,giảm
+all,Data Analyst,AI/ML Engineer,Data Lake,False,0.02381,294,0.003378,296,0.020431,-0.000297,0.050195,8,không đủ tin
+all,Data Analyst,AI/ML Engineer,Data Modeling,False,0.12585,294,0.006757,296,0.119094,0.081545,0.161038,39,tăng
+all,Data Analyst,AI/ML Engineer,Data Warehouse,False,0.204082,294,0.013514,296,0.190568,0.133648,0.247122,64,tăng
+all,Data Analyst,AI/ML Engineer,Databricks,False,0.017007,294,0.013514,296,0.003493,-0.019591,0.02581,9,không đủ tin
+all,Data Analyst,AI/ML Engineer,Deep Learning,False,0.030612,294,0.543919,296,-0.513307,-0.589613,-0.436533,170,giảm
+all,Data Analyst,AI/ML Engineer,Docker,False,0.020408,294,0.368243,296,-0.347835,-0.435246,-0.258823,115,giảm
+all,Data Analyst,AI/ML Engineer,ETL,False,0.108844,294,0.016892,296,0.091952,0.054114,0.135491,37,tăng
+all,Data Analyst,AI/ML Engineer,Excel,False,0.544218,294,0.02027,296,0.523947,0.460717,0.58741,166,tăng
+all,Data Analyst,AI/ML Engineer,FastAPI,False,0.0,294,0.141892,296,-0.141892,-0.221099,-0.077458,42,giảm
+all,Data Analyst,AI/ML Engineer,Fine-tuning,False,0.0,294,0.236486,296,-0.236486,-0.311907,-0.16842,70,giảm
+all,Data Analyst,AI/ML Engineer,Flask,False,0.0,294,0.111486,296,-0.111486,-0.191132,-0.046754,33,giảm
+all,Data Analyst,AI/ML Engineer,GCP,False,0.017007,294,0.152027,296,-0.13502,-0.187806,-0.088941,50,giảm
+all,Data Analyst,AI/ML Engineer,Generative AI,False,0.003401,294,0.202703,296,-0.199301,-0.258392,-0.143804,61,giảm
+all,Data Analyst,AI/ML Engineer,Git,False,0.020408,294,0.266892,296,-0.246484,-0.335625,-0.1549,85,giảm
+all,Data Analyst,AI/ML Engineer,Google Sheets,False,0.085034,294,0.023649,296,0.061385,0.023381,0.104022,32,tăng
+all,Data Analyst,AI/ML Engineer,Hadoop,False,0.017007,294,0.02027,296,-0.003263,-0.036323,0.02293,11,không đủ tin
+all,Data Analyst,AI/ML Engineer,Hugging Face,False,0.0,294,0.125,296,-0.125,-0.170428,-0.07985,37,giảm
+all,Data Analyst,AI/ML Engineer,Java,False,0.006803,294,0.14527,296,-0.138468,-0.18741,-0.092373,45,giảm
+all,Data Analyst,AI/ML Engineer,Kafka,False,0.003401,294,0.064189,296,-0.060788,-0.14296,-0.007031,20,không đủ tin
+all,Data Analyst,AI/ML Engineer,Keras,False,0.0,294,0.131757,296,-0.131757,-0.211367,-0.067415,39,giảm
+all,Data Analyst,AI/ML Engineer,Kubernetes,False,0.003401,294,0.108108,296,-0.104707,-0.148716,-0.068242,33,giảm
+all,Data Analyst,AI/ML Engineer,LLM,False,0.006803,294,0.466216,296,-0.459413,-0.536603,-0.380089,140,giảm
+all,Data Analyst,AI/ML Engineer,LangChain,False,0.0,294,0.175676,296,-0.175676,-0.227277,-0.124174,52,giảm
+all,Data Analyst,AI/ML Engineer,Linux,False,0.010204,294,0.074324,296,-0.06412,-0.101056,-0.031658,25,không đủ tin
+all,Data Analyst,AI/ML Engineer,Looker,False,0.078231,294,0.003378,296,0.074853,0.041196,0.110752,24,không đủ tin
+all,Data Analyst,AI/ML Engineer,Looker Studio,False,0.119048,294,0.006757,296,0.112291,0.070908,0.157895,37,tăng
+all,Data Analyst,AI/ML Engineer,MLOps,False,0.006803,294,0.226351,296,-0.219549,-0.307654,-0.146989,69,giảm
+all,Data Analyst,AI/ML Engineer,MLflow,False,0.010204,294,0.10473,296,-0.094526,-0.175536,-0.026936,34,giảm
+all,Data Analyst,AI/ML Engineer,Machine Learning,False,0.142857,294,0.706081,296,-0.563224,-0.649846,-0.478152,251,giảm
+all,Data Analyst,AI/ML Engineer,Microservices,False,0.0,294,0.162162,296,-0.162162,-0.245107,-0.093101,48,giảm
+all,Data Analyst,AI/ML Engineer,MongoDB,False,0.017007,294,0.033784,296,-0.016777,-0.043382,0.010757,15,không đủ tin
+all,Data Analyst,AI/ML Engineer,MySQL,False,0.054422,294,0.094595,296,-0.040173,-0.13377,0.032389,44,chưa đủ bằng chứng
+all,Data Analyst,AI/ML Engineer,NLP,False,0.0,294,0.425676,296,-0.425676,-0.50682,-0.340423,126,giảm
+all,Data Analyst,AI/ML Engineer,NoSQL,True,0.020408,294,0.074324,296,-0.053916,-0.097378,-0.014285,28,không đủ tin
+all,Data Analyst,AI/ML Engineer,NumPy,False,0.05102,294,0.094595,296,-0.043574,-0.091992,0.003665,43,chưa đủ bằng chứng
+all,Data Analyst,AI/ML Engineer,Oracle,False,0.102041,294,0.010135,296,0.091906,0.040485,0.149022,33,tăng
+all,Data Analyst,AI/ML Engineer,Pandas,False,0.068027,294,0.097973,296,-0.029946,-0.0799,0.018747,49,chưa đủ bằng chứng
+all,Data Analyst,AI/ML Engineer,PostgreSQL,False,0.054422,294,0.094595,296,-0.040173,-0.128572,0.032531,44,chưa đủ bằng chứng
+all,Data Analyst,AI/ML Engineer,Power BI,False,0.588435,294,0.02027,296,0.568165,0.502381,0.635488,179,tăng
+all,Data Analyst,AI/ML Engineer,Prompt Engineering,False,0.0,294,0.148649,296,-0.148649,-0.191923,-0.109139,44,giảm
+all,Data Analyst,AI/ML Engineer,PyTorch,False,0.013605,294,0.570946,296,-0.557341,-0.631603,-0.480592,173,giảm
+all,Data Analyst,AI/ML Engineer,Python,False,0.438776,294,0.847973,296,-0.409197,-0.4917,-0.325925,380,giảm
+all,Data Analyst,AI/ML Engineer,R,False,0.170068,294,0.033784,296,0.136284,0.087694,0.185911,60,tăng
+all,Data Analyst,AI/ML Engineer,RAG,False,0.0,294,0.246622,296,-0.246622,-0.303259,-0.192433,73,giảm
+all,Data Analyst,AI/ML Engineer,REST API,False,0.006803,294,0.165541,296,-0.158738,-0.238801,-0.088579,51,giảm
+all,Data Analyst,AI/ML Engineer,SQL,False,0.659864,294,0.138514,296,0.52135,0.445138,0.597807,235,tăng
+all,Data Analyst,AI/ML Engineer,SQL Server,False,0.091837,294,0.027027,296,0.06481,0.019233,0.111498,35,tăng
+all,Data Analyst,AI/ML Engineer,Scala,False,0.003401,294,0.010135,296,-0.006734,-0.02624,0.00678,4,không đủ tin
+all,Data Analyst,AI/ML Engineer,Spark,False,0.030612,294,0.033784,296,-0.003172,-0.037513,0.028154,19,không đủ tin
+all,Data Analyst,AI/ML Engineer,Statistics,False,0.207483,294,0.067568,296,0.139915,0.086538,0.196813,81,tăng
+all,Data Analyst,AI/ML Engineer,Tableau,False,0.397959,294,0.016892,296,0.381067,0.315284,0.451427,122,tăng
+all,Data Analyst,AI/ML Engineer,TensorFlow,False,0.013605,294,0.550676,296,-0.53707,-0.609498,-0.459004,167,giảm
+all,Data Analyst,AI/ML Engineer,Vector Database,False,0.0,294,0.158784,296,-0.158784,-0.209234,-0.113921,47,giảm
+all,Data Analyst,AI/ML Engineer,dbt,False,0.02381,294,0.0,296,0.02381,0.006823,0.04483,7,không đủ tin
+all,Data Analyst,AI/ML Engineer,scikit-learn,False,0.02381,294,0.206081,296,-0.182272,-0.239673,-0.123469,68,giảm
+all,Data Analyst,Data Engineer,AI,True,0.139456,294,0.284615,130,-0.14516,-0.252245,-0.045778,78,giảm
+all,Data Analyst,Data Engineer,AI Agents,False,0.0,294,0.053846,130,-0.053846,-0.101455,-0.014493,7,không đủ tin
+all,Data Analyst,Data Engineer,AWS,False,0.054422,294,0.446154,130,-0.391732,-0.487616,-0.298039,74,giảm
+all,Data Analyst,Data Engineer,Airflow,False,0.027211,294,0.330769,130,-0.303558,-0.398797,-0.212182,51,giảm
+all,Data Analyst,Data Engineer,Azure,False,0.030612,294,0.4,130,-0.369388,-0.463825,-0.277597,61,giảm
+all,Data Analyst,Data Engineer,BigQuery,False,0.068027,294,0.223077,130,-0.15505,-0.247889,-0.068472,49,giảm
+all,Data Analyst,Data Engineer,C,False,0.003401,294,0.015385,130,-0.011983,-0.039346,0.006398,3,không đủ tin
+all,Data Analyst,Data Engineer,C++,False,0.006803,294,0.015385,130,-0.008582,-0.035873,0.010486,4,không đủ tin
+all,Data Analyst,Data Engineer,CI/CD,False,0.0,294,0.153846,130,-0.153846,-0.223159,-0.085267,20,không đủ tin
+all,Data Analyst,Data Engineer,Computer Vision,False,0.0,294,0.0,130,0.0,0.0,0.0,0,không đủ tin
+all,Data Analyst,Data Engineer,Data Lake,False,0.02381,294,0.361538,130,-0.337729,-0.453697,-0.223488,54,giảm
+all,Data Analyst,Data Engineer,Data Modeling,False,0.12585,294,0.415385,130,-0.289534,-0.39294,-0.192285,91,giảm
+all,Data Analyst,Data Engineer,Data Warehouse,False,0.204082,294,0.6,130,-0.395918,-0.506948,-0.284739,138,giảm
+all,Data Analyst,Data Engineer,Databricks,False,0.017007,294,0.123077,130,-0.10607,-0.176533,-0.042198,21,không đủ tin
+all,Data Analyst,Data Engineer,Deep Learning,False,0.030612,294,0.023077,130,0.007535,-0.027344,0.039325,12,không đủ tin
+all,Data Analyst,Data Engineer,Docker,False,0.020408,294,0.123077,130,-0.102669,-0.166133,-0.045869,22,không đủ tin
+all,Data Analyst,Data Engineer,ETL,False,0.108844,294,0.692308,130,-0.583464,-0.672231,-0.491217,122,giảm
+all,Data Analyst,Data Engineer,Excel,False,0.544218,294,0.030769,130,0.513448,0.438692,0.577909,164,tăng
+all,Data Analyst,Data Engineer,FastAPI,False,0.0,294,0.015385,130,-0.015385,-0.041667,0.0,2,không đủ tin
+all,Data Analyst,Data Engineer,Fine-tuning,False,0.0,294,0.015385,130,-0.015385,-0.052185,0.0,2,không đủ tin
+all,Data Analyst,Data Engineer,Flask,False,0.0,294,0.007692,130,-0.007692,-0.026316,0.0,1,không đủ tin
+all,Data Analyst,Data Engineer,GCP,False,0.017007,294,0.361538,130,-0.344532,-0.434872,-0.25972,52,giảm
+all,Data Analyst,Data Engineer,Generative AI,False,0.003401,294,0.0,130,0.003401,0.0,0.011111,1,không đủ tin
+all,Data Analyst,Data Engineer,Git,False,0.020408,294,0.138462,130,-0.118053,-0.190725,-0.055987,24,không đủ tin
+all,Data Analyst,Data Engineer,Google Sheets,False,0.085034,294,0.007692,130,0.077342,0.04125,0.118646,26,không đủ tin
+all,Data Analyst,Data Engineer,Hadoop,False,0.017007,294,0.376923,130,-0.359916,-0.462283,-0.270908,54,giảm
+all,Data Analyst,Data Engineer,Hugging Face,False,0.0,294,0.0,130,0.0,0.0,0.0,0,không đủ tin
+all,Data Analyst,Data Engineer,Java,False,0.006803,294,0.346154,130,-0.339351,-0.433411,-0.255062,47,giảm
+all,Data Analyst,Data Engineer,Kafka,False,0.003401,294,0.292308,130,-0.288906,-0.376518,-0.208486,39,giảm
+all,Data Analyst,Data Engineer,Keras,False,0.0,294,0.007692,130,-0.007692,-0.02632,0.0,1,không đủ tin
+all,Data Analyst,Data Engineer,Kubernetes,False,0.003401,294,0.092308,130,-0.088906,-0.146004,-0.040456,13,không đủ tin
+all,Data Analyst,Data Engineer,LLM,False,0.006803,294,0.007692,130,-0.00089,-0.020473,0.014819,3,không đủ tin
+all,Data Analyst,Data Engineer,LangChain,False,0.0,294,0.007692,130,-0.007692,-0.025868,0.0,1,không đủ tin
+all,Data Analyst,Data Engineer,Linux,False,0.010204,294,0.053846,130,-0.043642,-0.091348,-0.002249,10,không đủ tin
+all,Data Analyst,Data Engineer,Looker,False,0.078231,294,0.023077,130,0.055154,0.016656,0.094881,26,không đủ tin
+all,Data Analyst,Data Engineer,Looker Studio,False,0.119048,294,0.023077,130,0.095971,0.048968,0.143999,38,tăng
+all,Data Analyst,Data Engineer,MLOps,False,0.006803,294,0.046154,130,-0.039351,-0.083558,0.000158,8,không đủ tin
+all,Data Analyst,Data Engineer,MLflow,False,0.010204,294,0.030769,130,-0.020565,-0.055187,0.009553,7,không đủ tin
+all,Data Analyst,Data Engineer,Machine Learning,False,0.142857,294,0.246154,130,-0.103297,-0.198391,-0.013613,74,giảm
+all,Data Analyst,Data Engineer,Microservices,False,0.0,294,0.053846,130,-0.053846,-0.1057,-0.01302,7,không đủ tin
+all,Data Analyst,Data Engineer,MongoDB,False,0.017007,294,0.176923,130,-0.159916,-0.230345,-0.098605,28,không đủ tin
+all,Data Analyst,Data Engineer,MySQL,False,0.054422,294,0.2,130,-0.145578,-0.222695,-0.070405,42,giảm
+all,Data Analyst,Data Engineer,NLP,False,0.0,294,0.023077,130,-0.023077,-0.052643,0.0,3,không đủ tin
+all,Data Analyst,Data Engineer,NoSQL,True,0.020408,294,0.246154,130,-0.225746,-0.314124,-0.151506,38,giảm
+all,Data Analyst,Data Engineer,NumPy,False,0.05102,294,0.023077,130,0.027943,-0.012466,0.064409,18,không đủ tin
+all,Data Analyst,Data Engineer,Oracle,False,0.102041,294,0.238462,130,-0.136421,-0.230211,-0.044695,61,giảm
+all,Data Analyst,Data Engineer,Pandas,False,0.068027,294,0.053846,130,0.014181,-0.036248,0.064193,27,không đủ tin
+all,Data Analyst,Data Engineer,PostgreSQL,False,0.054422,294,0.246154,130,-0.191732,-0.291749,-0.111223,48,giảm
+all,Data Analyst,Data Engineer,Power BI,False,0.588435,294,0.246154,130,0.342282,0.23984,0.441522,205,tăng
+all,Data Analyst,Data Engineer,Prompt Engineering,False,0.0,294,0.023077,130,-0.023077,-0.058346,0.0,3,không đủ tin
+all,Data Analyst,Data Engineer,PyTorch,False,0.013605,294,0.007692,130,0.005913,-0.014926,0.025215,5,không đủ tin
+all,Data Analyst,Data Engineer,Python,False,0.438776,294,0.8,130,-0.361224,-0.447989,-0.257615,233,giảm
+all,Data Analyst,Data Engineer,R,False,0.170068,294,0.084615,130,0.085453,0.000626,0.157634,61,tăng
+all,Data Analyst,Data Engineer,RAG,False,0.0,294,0.0,130,0.0,0.0,0.0,0,không đủ tin
+all,Data Analyst,Data Engineer,REST API,False,0.006803,294,0.076923,130,-0.07012,-0.129113,-0.024793,12,không đủ tin
+all,Data Analyst,Data Engineer,SQL,False,0.659864,294,0.869231,130,-0.209367,-0.295912,-0.117354,307,giảm
+all,Data Analyst,Data Engineer,SQL Server,False,0.091837,294,0.169231,130,-0.077394,-0.168573,0.013339,49,chưa đủ bằng chứng
+all,Data Analyst,Data Engineer,Scala,False,0.003401,294,0.261538,130,-0.258137,-0.333333,-0.16901,35,giảm
+all,Data Analyst,Data Engineer,Spark,False,0.030612,294,0.569231,130,-0.538619,-0.630991,-0.439801,83,giảm
+all,Data Analyst,Data Engineer,Statistics,False,0.207483,294,0.046154,130,0.161329,0.092497,0.22914,67,tăng
+all,Data Analyst,Data Engineer,Tableau,False,0.397959,294,0.1,130,0.297959,0.209965,0.377572,130,tăng
+all,Data Analyst,Data Engineer,TensorFlow,False,0.013605,294,0.015385,130,-0.001779,-0.028716,0.022729,6,không đủ tin
+all,Data Analyst,Data Engineer,Vector Database,False,0.0,294,0.015385,130,-0.015385,-0.041239,0.0,2,không đủ tin
+all,Data Analyst,Data Engineer,dbt,False,0.02381,294,0.2,130,-0.17619,-0.256524,-0.097252,33,giảm
+all,Data Analyst,Data Engineer,scikit-learn,False,0.02381,294,0.007692,130,0.016117,-0.007397,0.040764,8,không đủ tin
+all,AI/ML Engineer,Data Engineer,AI,True,0.952703,296,0.284615,130,0.668087,0.57069,0.760655,319,tăng
+all,AI/ML Engineer,Data Engineer,AI Agents,False,0.199324,296,0.053846,130,0.145478,0.068902,0.214874,66,tăng
+all,AI/ML Engineer,Data Engineer,AWS,False,0.185811,296,0.446154,130,-0.260343,-0.37525,-0.150135,113,giảm
+all,AI/ML Engineer,Data Engineer,Airflow,False,0.013514,296,0.330769,130,-0.317256,-0.414557,-0.228115,47,giảm
+all,AI/ML Engineer,Data Engineer,Azure,False,0.165541,296,0.4,130,-0.234459,-0.326799,-0.131055,101,giảm
+all,AI/ML Engineer,Data Engineer,BigQuery,False,0.016892,296,0.223077,130,-0.206185,-0.290002,-0.122417,34,giảm
+all,AI/ML Engineer,Data Engineer,C,False,0.158784,296,0.015385,130,0.143399,0.052975,0.241579,49,tăng
+all,AI/ML Engineer,Data Engineer,C++,False,0.25,296,0.015385,130,0.234615,0.144715,0.320936,76,tăng
+all,AI/ML Engineer,Data Engineer,CI/CD,False,0.121622,296,0.153846,130,-0.032225,-0.113944,0.046962,56,chưa đủ bằng chứng
+all,AI/ML Engineer,Data Engineer,Computer Vision,False,0.371622,296,0.0,130,0.371622,0.300617,0.452323,110,tăng
+all,AI/ML Engineer,Data Engineer,Data Lake,False,0.003378,296,0.361538,130,-0.35816,-0.468757,-0.252764,48,giảm
+all,AI/ML Engineer,Data Engineer,Data Modeling,False,0.006757,296,0.415385,130,-0.408628,-0.504138,-0.317925,56,giảm
+all,AI/ML Engineer,Data Engineer,Data Warehouse,False,0.013514,296,0.6,130,-0.586486,-0.6847,-0.488692,82,giảm
+all,AI/ML Engineer,Data Engineer,Databricks,False,0.013514,296,0.123077,130,-0.109563,-0.182943,-0.045511,20,không đủ tin
+all,AI/ML Engineer,Data Engineer,Deep Learning,False,0.543919,296,0.023077,130,0.520842,0.44252,0.597215,164,tăng
+all,AI/ML Engineer,Data Engineer,Docker,False,0.368243,296,0.123077,130,0.245166,0.129216,0.357983,125,tăng
+all,AI/ML Engineer,Data Engineer,ETL,False,0.016892,296,0.692308,130,-0.675416,-0.765976,-0.584835,95,giảm
+all,AI/ML Engineer,Data Engineer,Excel,False,0.02027,296,0.030769,130,-0.010499,-0.053685,0.024061,10,không đủ tin
+all,AI/ML Engineer,Data Engineer,FastAPI,False,0.141892,296,0.015385,130,0.126507,0.056626,0.20919,44,tăng
+all,AI/ML Engineer,Data Engineer,Fine-tuning,False,0.236486,296,0.015385,130,0.221102,0.14162,0.301944,72,tăng
+all,AI/ML Engineer,Data Engineer,Flask,False,0.111486,296,0.007692,130,0.103794,0.036502,0.183835,34,tăng
+all,AI/ML Engineer,Data Engineer,GCP,False,0.152027,296,0.361538,130,-0.209511,-0.315275,-0.114564,92,giảm
+all,AI/ML Engineer,Data Engineer,Generative AI,False,0.202703,296,0.0,130,0.202703,0.149457,0.260877,60,tăng
+all,AI/ML Engineer,Data Engineer,Git,False,0.266892,296,0.138462,130,0.12843,0.013431,0.241812,97,tăng
+all,AI/ML Engineer,Data Engineer,Google Sheets,False,0.023649,296,0.007692,130,0.015956,-0.009484,0.039276,8,không đủ tin
+all,AI/ML Engineer,Data Engineer,Hadoop,False,0.02027,296,0.376923,130,-0.356653,-0.456438,-0.266505,55,giảm
+all,AI/ML Engineer,Data Engineer,Hugging Face,False,0.125,296,0.0,130,0.125,0.07985,0.170428,37,tăng
+all,AI/ML Engineer,Data Engineer,Java,False,0.14527,296,0.346154,130,-0.200884,-0.294569,-0.109143,88,giảm
+all,AI/ML Engineer,Data Engineer,Kafka,False,0.064189,296,0.292308,130,-0.228119,-0.337492,-0.110483,57,giảm
+all,AI/ML Engineer,Data Engineer,Keras,False,0.131757,296,0.007692,130,0.124064,0.05823,0.204406,40,tăng
+all,AI/ML Engineer,Data Engineer,Kubernetes,False,0.108108,296,0.092308,130,0.0158,-0.045164,0.075642,44,chưa đủ bằng chứng
+all,AI/ML Engineer,Data Engineer,LLM,False,0.466216,296,0.007692,130,0.458524,0.377251,0.534368,139,tăng
+all,AI/ML Engineer,Data Engineer,LangChain,False,0.175676,296,0.007692,130,0.167983,0.115254,0.221892,53,tăng
+all,AI/ML Engineer,Data Engineer,Linux,False,0.074324,296,0.053846,130,0.020478,-0.029449,0.070479,29,không đủ tin
+all,AI/ML Engineer,Data Engineer,Looker,False,0.003378,296,0.023077,130,-0.019699,-0.049246,0.002952,4,không đủ tin
+all,AI/ML Engineer,Data Engineer,Looker Studio,False,0.006757,296,0.023077,130,-0.01632,-0.046416,0.008231,5,không đủ tin
+all,AI/ML Engineer,Data Engineer,MLOps,False,0.226351,296,0.046154,130,0.180198,0.093047,0.276346,73,tăng
+all,AI/ML Engineer,Data Engineer,MLflow,False,0.10473,296,0.030769,130,0.07396,-0.00106,0.159761,35,chưa đủ bằng chứng
+all,AI/ML Engineer,Data Engineer,Machine Learning,False,0.706081,296,0.246154,130,0.459927,0.338246,0.579888,241,tăng
+all,AI/ML Engineer,Data Engineer,Microservices,False,0.162162,296,0.053846,130,0.108316,0.018952,0.205065,55,tăng
+all,AI/ML Engineer,Data Engineer,MongoDB,False,0.033784,296,0.176923,130,-0.143139,-0.221689,-0.077886,33,giảm
+all,AI/ML Engineer,Data Engineer,MySQL,False,0.094595,296,0.2,130,-0.105405,-0.210061,0.005109,54,chưa đủ bằng chứng
+all,AI/ML Engineer,Data Engineer,NLP,False,0.425676,296,0.023077,130,0.402599,0.302808,0.488313,129,tăng
+all,AI/ML Engineer,Data Engineer,NoSQL,True,0.074324,296,0.246154,130,-0.17183,-0.263256,-0.086911,54,giảm
+all,AI/ML Engineer,Data Engineer,NumPy,False,0.094595,296,0.023077,130,0.071518,0.027046,0.119363,31,tăng
+all,AI/ML Engineer,Data Engineer,Oracle,False,0.010135,296,0.238462,130,-0.228326,-0.324731,-0.137785,34,giảm
+all,AI/ML Engineer,Data Engineer,Pandas,False,0.097973,296,0.053846,130,0.044127,-0.006481,0.097769,36,chưa đủ bằng chứng
+all,AI/ML Engineer,Data Engineer,PostgreSQL,False,0.094595,296,0.246154,130,-0.151559,-0.263551,-0.038617,60,giảm
+all,AI/ML Engineer,Data Engineer,Power BI,False,0.02027,296,0.246154,130,-0.225884,-0.312741,-0.151202,38,giảm
+all,AI/ML Engineer,Data Engineer,Prompt Engineering,False,0.148649,296,0.023077,130,0.125572,0.081489,0.172561,47,tăng
+all,AI/ML Engineer,Data Engineer,PyTorch,False,0.570946,296,0.007692,130,0.563254,0.482341,0.635658,170,tăng
+all,AI/ML Engineer,Data Engineer,Python,False,0.847973,296,0.8,130,0.047973,-0.044313,0.138845,355,chưa đủ bằng chứng
+all,AI/ML Engineer,Data Engineer,R,False,0.033784,296,0.084615,130,-0.050832,-0.119195,0.011267,21,không đủ tin
+all,AI/ML Engineer,Data Engineer,RAG,False,0.246622,296,0.0,130,0.246622,0.192433,0.303259,73,tăng
+all,AI/ML Engineer,Data Engineer,REST API,False,0.165541,296,0.076923,130,0.088617,-0.007605,0.18453,59,chưa đủ bằng chứng
+all,AI/ML Engineer,Data Engineer,SQL,False,0.138514,296,0.869231,130,-0.730717,-0.801551,-0.651066,154,giảm
+all,AI/ML Engineer,Data Engineer,SQL Server,False,0.027027,296,0.169231,130,-0.142204,-0.220148,-0.065548,30,giảm
+all,AI/ML Engineer,Data Engineer,Scala,False,0.010135,296,0.261538,130,-0.251403,-0.328869,-0.161214,37,giảm
+all,AI/ML Engineer,Data Engineer,Spark,False,0.033784,296,0.569231,130,-0.535447,-0.624973,-0.44029,84,giảm
+all,AI/ML Engineer,Data Engineer,Statistics,False,0.067568,296,0.046154,130,0.021414,-0.028708,0.071448,26,không đủ tin
+all,AI/ML Engineer,Data Engineer,Tableau,False,0.016892,296,0.1,130,-0.083108,-0.152465,-0.027445,18,không đủ tin
+all,AI/ML Engineer,Data Engineer,TensorFlow,False,0.550676,296,0.015385,130,0.535291,0.455219,0.609877,165,tăng
+all,AI/ML Engineer,Data Engineer,Vector Database,False,0.158784,296,0.015385,130,0.143399,0.095993,0.195964,49,tăng
+all,AI/ML Engineer,Data Engineer,dbt,False,0.0,296,0.2,130,-0.2,-0.278924,-0.120937,26,không đủ tin
+all,AI/ML Engineer,Data Engineer,scikit-learn,False,0.206081,296,0.007692,130,0.198389,0.143743,0.253678,62,tăng
+drop_A,Data Analyst,AI/ML Engineer,AI,True,0.164444,225,0.959514,247,-0.79507,-0.852527,-0.731005,274,giảm
+drop_A,Data Analyst,AI/ML Engineer,AI Agents,False,0.0,225,0.230769,247,-0.230769,-0.29539,-0.169076,57,giảm
+drop_A,Data Analyst,AI/ML Engineer,AWS,False,0.062222,225,0.194332,247,-0.13211,-0.202315,-0.063224,62,giảm
+drop_A,Data Analyst,AI/ML Engineer,Airflow,False,0.035556,225,0.012146,247,0.02341,-0.005446,0.06153,11,không đủ tin
+drop_A,Data Analyst,AI/ML Engineer,Azure,False,0.031111,225,0.174089,247,-0.142978,-0.214777,-0.082213,50,giảm
+drop_A,Data Analyst,AI/ML Engineer,BigQuery,False,0.062222,225,0.020243,247,0.041979,0.000979,0.083808,19,không đủ tin
+drop_A,Data Analyst,AI/ML Engineer,C,False,0.004444,225,0.178138,247,-0.173693,-0.276828,-0.067708,45,giảm
+drop_A,Data Analyst,AI/ML Engineer,C++,False,0.008889,225,0.259109,247,-0.25022,-0.344493,-0.153506,66,giảm
+drop_A,Data Analyst,AI/ML Engineer,CI/CD,False,0.0,225,0.125506,247,-0.125506,-0.17145,-0.08507,31,giảm
+drop_A,Data Analyst,AI/ML Engineer,Computer Vision,False,0.0,225,0.388664,247,-0.388664,-0.484651,-0.305556,96,giảm
+drop_A,Data Analyst,AI/ML Engineer,Data Lake,False,0.031111,225,0.0,247,0.031111,0.004739,0.067313,7,không đủ tin
+drop_A,Data Analyst,AI/ML Engineer,Data Modeling,False,0.151111,225,0.008097,247,0.143014,0.096489,0.19199,36,tăng
+drop_A,Data Analyst,AI/ML Engineer,Data Warehouse,False,0.257778,225,0.012146,247,0.245632,0.177504,0.307402,61,tăng
+drop_A,Data Analyst,AI/ML Engineer,Databricks,False,0.022222,225,0.016194,247,0.006028,-0.021935,0.033829,9,không đủ tin
+drop_A,Data Analyst,AI/ML Engineer,Deep Learning,False,0.04,225,0.562753,247,-0.522753,-0.606204,-0.434765,148,giảm
+drop_A,Data Analyst,AI/ML Engineer,Docker,False,0.026667,225,0.396761,247,-0.370094,-0.464839,-0.271348,104,giảm
+drop_A,Data Analyst,AI/ML Engineer,ETL,False,0.137778,225,0.012146,247,0.125632,0.077862,0.179728,34,tăng
+drop_A,Data Analyst,AI/ML Engineer,Excel,False,0.52,225,0.016194,247,0.503806,0.438388,0.570538,121,tăng
+drop_A,Data Analyst,AI/ML Engineer,FastAPI,False,0.0,225,0.161943,247,-0.161943,-0.25,-0.087548,40,giảm
+drop_A,Data Analyst,AI/ML Engineer,Fine-tuning,False,0.0,225,0.263158,247,-0.263158,-0.352128,-0.181794,65,giảm
+drop_A,Data Analyst,AI/ML Engineer,Flask,False,0.0,225,0.125506,247,-0.125506,-0.219617,-0.049463,31,giảm
+drop_A,Data Analyst,AI/ML Engineer,GCP,False,0.022222,225,0.149798,247,-0.127575,-0.187904,-0.074348,42,giảm
+drop_A,Data Analyst,AI/ML Engineer,Generative AI,False,0.004444,225,0.210526,247,-0.206082,-0.276719,-0.147971,53,giảm
+drop_A,Data Analyst,AI/ML Engineer,Git,False,0.026667,225,0.283401,247,-0.256734,-0.358429,-0.148905,76,giảm
+drop_A,Data Analyst,AI/ML Engineer,Google Sheets,False,0.106667,225,0.016194,247,0.090472,0.046105,0.139044,28,không đủ tin
+drop_A,Data Analyst,AI/ML Engineer,Hadoop,False,0.022222,225,0.016194,247,0.006028,-0.027106,0.035416,9,không đủ tin
+drop_A,Data Analyst,AI/ML Engineer,Hugging Face,False,0.0,225,0.129555,247,-0.129555,-0.181005,-0.081521,32,giảm
+drop_A,Data Analyst,AI/ML Engineer,Java,False,0.004444,225,0.157895,247,-0.15345,-0.208336,-0.102994,40,giảm
+drop_A,Data Analyst,AI/ML Engineer,Kafka,False,0.004444,225,0.068826,247,-0.064381,-0.154995,-0.005309,18,không đủ tin
+drop_A,Data Analyst,AI/ML Engineer,Keras,False,0.0,225,0.1417,247,-0.1417,-0.228834,-0.073171,35,giảm
+drop_A,Data Analyst,AI/ML Engineer,Kubernetes,False,0.004444,225,0.117409,247,-0.112964,-0.163998,-0.070053,30,giảm
+drop_A,Data Analyst,AI/ML Engineer,LLM,False,0.008889,225,0.502024,247,-0.493135,-0.577437,-0.400442,126,giảm
+drop_A,Data Analyst,AI/ML Engineer,LangChain,False,0.0,225,0.186235,247,-0.186235,-0.247792,-0.131433,46,giảm
+drop_A,Data Analyst,AI/ML Engineer,Linux,False,0.013333,225,0.068826,247,-0.055493,-0.097081,-0.020402,20,không đủ tin
+drop_A,Data Analyst,AI/ML Engineer,Looker,False,0.097778,225,0.004049,247,0.093729,0.052187,0.138889,23,không đủ tin
+drop_A,Data Analyst,AI/ML Engineer,Looker Studio,False,0.151111,225,0.008097,247,0.143014,0.091561,0.199693,36,tăng
+drop_A,Data Analyst,AI/ML Engineer,MLOps,False,0.008889,225,0.246964,247,-0.238075,-0.334857,-0.156914,63,giảm
+drop_A,Data Analyst,AI/ML Engineer,MLflow,False,0.013333,225,0.121457,247,-0.108124,-0.205424,-0.024771,33,giảm
+drop_A,Data Analyst,AI/ML Engineer,Machine Learning,False,0.164444,225,0.732794,247,-0.568349,-0.660485,-0.470096,218,giảm
+drop_A,Data Analyst,AI/ML Engineer,Microservices,False,0.0,225,0.174089,247,-0.174089,-0.269108,-0.09287,43,giảm
+drop_A,Data Analyst,AI/ML Engineer,MongoDB,False,0.013333,225,0.036437,247,-0.023104,-0.051303,0.00622,12,không đủ tin
+drop_A,Data Analyst,AI/ML Engineer,MySQL,False,0.062222,225,0.101215,247,-0.038992,-0.135753,0.045917,39,chưa đủ bằng chứng
+drop_A,Data Analyst,AI/ML Engineer,NLP,False,0.0,225,0.45749,247,-0.45749,-0.545455,-0.358077,113,giảm
+drop_A,Data Analyst,AI/ML Engineer,NoSQL,True,0.017778,225,0.072874,247,-0.055097,-0.100401,-0.016041,22,không đủ tin
+drop_A,Data Analyst,AI/ML Engineer,NumPy,False,0.057778,225,0.076923,247,-0.019145,-0.071998,0.032057,32,chưa đủ bằng chứng
+drop_A,Data Analyst,AI/ML Engineer,Oracle,False,0.128889,225,0.012146,247,0.116743,0.052086,0.184431,32,tăng
+drop_A,Data Analyst,AI/ML Engineer,Pandas,False,0.08,225,0.080972,247,-0.000972,-0.058468,0.053619,38,chưa đủ bằng chứng
+drop_A,Data Analyst,AI/ML Engineer,PostgreSQL,False,0.062222,225,0.105263,247,-0.043041,-0.136562,0.038076,40,chưa đủ bằng chứng
+drop_A,Data Analyst,AI/ML Engineer,Power BI,False,0.626667,225,0.020243,247,0.606424,0.533743,0.680624,146,tăng
+drop_A,Data Analyst,AI/ML Engineer,Prompt Engineering,False,0.0,225,0.161943,247,-0.161943,-0.210526,-0.113608,40,giảm
+drop_A,Data Analyst,AI/ML Engineer,PyTorch,False,0.017778,225,0.582996,247,-0.565218,-0.646096,-0.479462,148,giảm
+drop_A,Data Analyst,AI/ML Engineer,Python,False,0.475556,225,0.870445,247,-0.39489,-0.482468,-0.307808,322,giảm
+drop_A,Data Analyst,AI/ML Engineer,R,False,0.191111,225,0.032389,247,0.158722,0.099875,0.221431,51,tăng
+drop_A,Data Analyst,AI/ML Engineer,RAG,False,0.0,225,0.267206,247,-0.267206,-0.334748,-0.200652,66,giảm
+drop_A,Data Analyst,AI/ML Engineer,REST API,False,0.008889,225,0.174089,247,-0.1652,-0.258852,-0.083917,45,giảm
+drop_A,Data Analyst,AI/ML Engineer,SQL,False,0.72,225,0.129555,247,0.590445,0.510638,0.671274,194,tăng
+drop_A,Data Analyst,AI/ML Engineer,SQL Server,False,0.115556,225,0.02834,247,0.087215,0.03058,0.140917,33,tăng
+drop_A,Data Analyst,AI/ML Engineer,Scala,False,0.004444,225,0.012146,247,-0.007701,-0.031505,0.009052,4,không đủ tin
+drop_A,Data Analyst,AI/ML Engineer,Spark,False,0.035556,225,0.032389,247,0.003167,-0.03386,0.041133,16,không đủ tin
+drop_A,Data Analyst,AI/ML Engineer,Statistics,False,0.24,225,0.068826,247,0.171174,0.112599,0.235681,71,tăng
+drop_A,Data Analyst,AI/ML Engineer,Tableau,False,0.457778,225,0.016194,247,0.441583,0.365743,0.515772,107,tăng
+drop_A,Data Analyst,AI/ML Engineer,TensorFlow,False,0.017778,225,0.566802,247,-0.549024,-0.633437,-0.460394,144,giảm
+drop_A,Data Analyst,AI/ML Engineer,Vector Database,False,0.0,225,0.161943,247,-0.161943,-0.21792,-0.113723,40,giảm
+drop_A,Data Analyst,AI/ML Engineer,dbt,False,0.022222,225,0.0,247,0.022222,0.004149,0.046157,5,không đủ tin
+drop_A,Data Analyst,AI/ML Engineer,scikit-learn,False,0.031111,225,0.194332,247,-0.163221,-0.226603,-0.097087,55,giảm
+drop_A,Data Analyst,Data Engineer,AI,True,0.164444,225,0.317757,107,-0.153313,-0.286109,-0.032428,71,giảm
+drop_A,Data Analyst,Data Engineer,AI Agents,False,0.0,225,0.065421,107,-0.065421,-0.119722,-0.017857,7,không đủ tin
+drop_A,Data Analyst,Data Engineer,AWS,False,0.062222,225,0.495327,107,-0.433105,-0.536966,-0.327577,67,giảm
+drop_A,Data Analyst,Data Engineer,Airflow,False,0.035556,225,0.327103,107,-0.291547,-0.390834,-0.188619,43,giảm
+drop_A,Data Analyst,Data Engineer,Azure,False,0.031111,225,0.429907,107,-0.398795,-0.494702,-0.299783,53,giảm
+drop_A,Data Analyst,Data Engineer,BigQuery,False,0.062222,225,0.261682,107,-0.19946,-0.294028,-0.107345,42,giảm
+drop_A,Data Analyst,Data Engineer,C,False,0.004444,225,0.018692,107,-0.014247,-0.047853,0.00844,3,không đủ tin
+drop_A,Data Analyst,Data Engineer,C++,False,0.008889,225,0.018692,107,-0.009803,-0.042376,0.014085,4,không đủ tin
+drop_A,Data Analyst,Data Engineer,CI/CD,False,0.0,225,0.17757,107,-0.17757,-0.258103,-0.099955,19,không đủ tin
+drop_A,Data Analyst,Data Engineer,Computer Vision,False,0.0,225,0.0,107,0.0,0.0,0.0,0,không đủ tin
+drop_A,Data Analyst,Data Engineer,Data Lake,False,0.031111,225,0.373832,107,-0.342721,-0.47369,-0.224448,47,giảm
+drop_A,Data Analyst,Data Engineer,Data Modeling,False,0.151111,225,0.448598,107,-0.297487,-0.411569,-0.182756,82,giảm
+drop_A,Data Analyst,Data Engineer,Data Warehouse,False,0.257778,225,0.616822,107,-0.359045,-0.482692,-0.230177,124,giảm
+drop_A,Data Analyst,Data Engineer,Databricks,False,0.022222,225,0.130841,107,-0.108619,-0.185236,-0.039569,19,không đủ tin
+drop_A,Data Analyst,Data Engineer,Deep Learning,False,0.04,225,0.018692,107,0.021308,-0.014482,0.058044,11,không đủ tin
+drop_A,Data Analyst,Data Engineer,Docker,False,0.026667,225,0.140187,107,-0.11352,-0.190821,-0.046598,21,không đủ tin
+drop_A,Data Analyst,Data Engineer,ETL,False,0.137778,225,0.738318,107,-0.60054,-0.69159,-0.498344,110,giảm
+drop_A,Data Analyst,Data Engineer,Excel,False,0.52,225,0.018692,107,0.501308,0.425341,0.571404,119,tăng
+drop_A,Data Analyst,Data Engineer,FastAPI,False,0.0,225,0.009346,107,-0.009346,-0.031498,0.0,1,không đủ tin
+drop_A,Data Analyst,Data Engineer,Fine-tuning,False,0.0,225,0.0,107,0.0,0.0,0.0,0,không đủ tin
+drop_A,Data Analyst,Data Engineer,Flask,False,0.0,225,0.0,107,0.0,0.0,0.0,0,không đủ tin
+drop_A,Data Analyst,Data Engineer,GCP,False,0.022222,225,0.392523,107,-0.370301,-0.472947,-0.281584,47,giảm
+drop_A,Data Analyst,Data Engineer,Generative AI,False,0.004444,225,0.0,107,0.004444,0.0,0.014427,1,không đủ tin
+drop_A,Data Analyst,Data Engineer,Git,False,0.026667,225,0.149533,107,-0.122866,-0.204379,-0.047637,22,không đủ tin
+drop_A,Data Analyst,Data Engineer,Google Sheets,False,0.106667,225,0.009346,107,0.097321,0.052068,0.147296,25,không đủ tin
+drop_A,Data Analyst,Data Engineer,Hadoop,False,0.022222,225,0.373832,107,-0.35161,-0.46774,-0.2555,45,giảm
+drop_A,Data Analyst,Data Engineer,Hugging Face,False,0.0,225,0.0,107,0.0,0.0,0.0,0,không đủ tin
+drop_A,Data Analyst,Data Engineer,Java,False,0.004444,225,0.383178,107,-0.378733,-0.490386,-0.287907,42,giảm
+drop_A,Data Analyst,Data Engineer,Kafka,False,0.004444,225,0.308411,107,-0.303967,-0.403885,-0.218743,34,giảm
+drop_A,Data Analyst,Data Engineer,Keras,False,0.0,225,0.009346,107,-0.009346,-0.031932,0.0,1,không đủ tin
+drop_A,Data Analyst,Data Engineer,Kubernetes,False,0.004444,225,0.093458,107,-0.089013,-0.150113,-0.037375,11,không đủ tin
+drop_A,Data Analyst,Data Engineer,LLM,False,0.008889,225,0.009346,107,-0.000457,-0.026278,0.019242,3,không đủ tin
+drop_A,Data Analyst,Data Engineer,LangChain,False,0.0,225,0.009346,107,-0.009346,-0.031498,0.0,1,không đủ tin
+drop_A,Data Analyst,Data Engineer,Linux,False,0.013333,225,0.028037,107,-0.014704,-0.052558,0.017859,6,không đủ tin
+drop_A,Data Analyst,Data Engineer,Looker,False,0.097778,225,0.028037,107,0.06974,0.022066,0.119582,25,không đủ tin
+drop_A,Data Analyst,Data Engineer,Looker Studio,False,0.151111,225,0.028037,107,0.123074,0.065471,0.182237,37,tăng
+drop_A,Data Analyst,Data Engineer,MLOps,False,0.008889,225,0.046729,107,-0.03784,-0.086011,0.001363,7,không đủ tin
+drop_A,Data Analyst,Data Engineer,MLflow,False,0.013333,225,0.037383,107,-0.02405,-0.066086,0.01266,7,không đủ tin
+drop_A,Data Analyst,Data Engineer,Machine Learning,False,0.164444,225,0.252336,107,-0.087892,-0.188383,0.002165,64,chưa đủ bằng chứng
+drop_A,Data Analyst,Data Engineer,Microservices,False,0.0,225,0.046729,107,-0.046729,-0.103448,-0.008692,5,không đủ tin
+drop_A,Data Analyst,Data Engineer,MongoDB,False,0.013333,225,0.149533,107,-0.136199,-0.215917,-0.070657,19,không đủ tin
+drop_A,Data Analyst,Data Engineer,MySQL,False,0.062222,225,0.186916,107,-0.124694,-0.219296,-0.032598,34,giảm
+drop_A,Data Analyst,Data Engineer,NLP,False,0.0,225,0.028037,107,-0.028037,-0.063069,0.0,3,không đủ tin
+drop_A,Data Analyst,Data Engineer,NoSQL,True,0.017778,225,0.224299,107,-0.206521,-0.304427,-0.125161,28,không đủ tin
+drop_A,Data Analyst,Data Engineer,NumPy,False,0.057778,225,0.028037,107,0.02974,-0.019348,0.072042,16,không đủ tin
+drop_A,Data Analyst,Data Engineer,Oracle,False,0.128889,225,0.261682,107,-0.132793,-0.238439,-0.028508,57,giảm
+drop_A,Data Analyst,Data Engineer,Pandas,False,0.08,225,0.056075,107,0.023925,-0.034092,0.080135,24,không đủ tin
+drop_A,Data Analyst,Data Engineer,PostgreSQL,False,0.062222,225,0.233645,107,-0.171423,-0.274551,-0.07495,39,giảm
+drop_A,Data Analyst,Data Engineer,Power BI,False,0.626667,225,0.214953,107,0.411713,0.307973,0.518336,164,tăng
+drop_A,Data Analyst,Data Engineer,Prompt Engineering,False,0.0,225,0.018692,107,-0.018692,-0.056088,0.0,2,không đủ tin
+drop_A,Data Analyst,Data Engineer,PyTorch,False,0.017778,225,0.009346,107,0.008432,-0.017903,0.032924,5,không đủ tin
+drop_A,Data Analyst,Data Engineer,Python,False,0.475556,225,0.813084,107,-0.337529,-0.441724,-0.230983,194,giảm
+drop_A,Data Analyst,Data Engineer,R,False,0.191111,225,0.056075,107,0.135036,0.047713,0.219115,49,tăng
+drop_A,Data Analyst,Data Engineer,RAG,False,0.0,225,0.0,107,0.0,0.0,0.0,0,không đủ tin
+drop_A,Data Analyst,Data Engineer,REST API,False,0.008889,225,0.084112,107,-0.075223,-0.145804,-0.019387,11,không đủ tin
+drop_A,Data Analyst,Data Engineer,SQL,False,0.72,225,0.88785,107,-0.16785,-0.265538,-0.064918,257,giảm
+drop_A,Data Analyst,Data Engineer,SQL Server,False,0.115556,225,0.140187,107,-0.024631,-0.124663,0.072175,41,chưa đủ bằng chứng
+drop_A,Data Analyst,Data Engineer,Scala,False,0.004444,225,0.261682,107,-0.257238,-0.339288,-0.169959,29,không đủ tin
+drop_A,Data Analyst,Data Engineer,Spark,False,0.035556,225,0.598131,107,-0.562575,-0.666134,-0.449475,72,giảm
+drop_A,Data Analyst,Data Engineer,Statistics,False,0.24,225,0.056075,107,0.183925,0.099577,0.265608,60,tăng
+drop_A,Data Analyst,Data Engineer,Tableau,False,0.457778,225,0.084112,107,0.373666,0.287933,0.455776,112,tăng
+drop_A,Data Analyst,Data Engineer,TensorFlow,False,0.017778,225,0.018692,107,-0.000914,-0.032903,0.029921,6,không đủ tin
+drop_A,Data Analyst,Data Engineer,Vector Database,False,0.0,225,0.018692,107,-0.018692,-0.04855,0.0,2,không đủ tin
+drop_A,Data Analyst,Data Engineer,dbt,False,0.022222,225,0.233645,107,-0.211423,-0.303928,-0.120281,30,giảm
+drop_A,Data Analyst,Data Engineer,scikit-learn,False,0.031111,225,0.009346,107,0.021765,-0.008711,0.052638,8,không đủ tin
+drop_A,AI/ML Engineer,Data Engineer,AI,True,0.959514,247,0.317757,107,0.641757,0.530568,0.751281,271,tăng
+drop_A,AI/ML Engineer,Data Engineer,AI Agents,False,0.230769,247,0.065421,107,0.165349,0.075429,0.250268,64,tăng
+drop_A,AI/ML Engineer,Data Engineer,AWS,False,0.194332,247,0.495327,107,-0.300995,-0.423062,-0.188479,101,giảm
+drop_A,AI/ML Engineer,Data Engineer,Airflow,False,0.012146,247,0.327103,107,-0.314957,-0.412695,-0.216284,38,giảm
+drop_A,AI/ML Engineer,Data Engineer,Azure,False,0.174089,247,0.429907,107,-0.255817,-0.358559,-0.147517,89,giảm
+drop_A,AI/ML Engineer,Data Engineer,BigQuery,False,0.020243,247,0.261682,107,-0.241439,-0.332789,-0.146317,33,giảm
+drop_A,AI/ML Engineer,Data Engineer,C,False,0.178138,247,0.018692,107,0.159446,0.053979,0.268297,46,tăng
+drop_A,AI/ML Engineer,Data Engineer,C++,False,0.259109,247,0.018692,107,0.240418,0.140778,0.332844,66,tăng
+drop_A,AI/ML Engineer,Data Engineer,CI/CD,False,0.125506,247,0.17757,107,-0.052064,-0.142611,0.042175,50,chưa đủ bằng chứng
+drop_A,AI/ML Engineer,Data Engineer,Computer Vision,False,0.388664,247,0.0,107,0.388664,0.305556,0.484651,96,tăng
+drop_A,AI/ML Engineer,Data Engineer,Data Lake,False,0.0,247,0.373832,107,-0.373832,-0.491469,-0.259961,40,giảm
+drop_A,AI/ML Engineer,Data Engineer,Data Modeling,False,0.008097,247,0.448598,107,-0.440501,-0.543671,-0.330185,50,giảm
+drop_A,AI/ML Engineer,Data Engineer,Data Warehouse,False,0.012146,247,0.616822,107,-0.604677,-0.707964,-0.49589,69,giảm
+drop_A,AI/ML Engineer,Data Engineer,Databricks,False,0.016194,247,0.130841,107,-0.114647,-0.199222,-0.044674,18,không đủ tin
+drop_A,AI/ML Engineer,Data Engineer,Deep Learning,False,0.562753,247,0.018692,107,0.544061,0.457502,0.626138,141,tăng
+drop_A,AI/ML Engineer,Data Engineer,Docker,False,0.396761,247,0.140187,107,0.256574,0.11888,0.376706,113,tăng
+drop_A,AI/ML Engineer,Data Engineer,ETL,False,0.012146,247,0.738318,107,-0.726172,-0.813481,-0.628448,82,giảm
+drop_A,AI/ML Engineer,Data Engineer,Excel,False,0.016194,247,0.018692,107,-0.002497,-0.035666,0.026316,6,không đủ tin
+drop_A,AI/ML Engineer,Data Engineer,FastAPI,False,0.161943,247,0.009346,107,0.152598,0.072421,0.246162,41,tăng
+drop_A,AI/ML Engineer,Data Engineer,Fine-tuning,False,0.263158,247,0.0,107,0.263158,0.181794,0.352128,65,tăng
+drop_A,AI/ML Engineer,Data Engineer,Flask,False,0.125506,247,0.0,107,0.125506,0.049463,0.219617,31,tăng
+drop_A,AI/ML Engineer,Data Engineer,GCP,False,0.149798,247,0.392523,107,-0.242726,-0.358612,-0.142705,79,giảm
+drop_A,AI/ML Engineer,Data Engineer,Generative AI,False,0.210526,247,0.0,107,0.210526,0.151506,0.278227,52,tăng
+drop_A,AI/ML Engineer,Data Engineer,Git,False,0.283401,247,0.149533,107,0.133868,-0.007389,0.261748,86,chưa đủ bằng chứng
+drop_A,AI/ML Engineer,Data Engineer,Google Sheets,False,0.016194,247,0.009346,107,0.006849,-0.021753,0.029417,5,không đủ tin
+drop_A,AI/ML Engineer,Data Engineer,Hadoop,False,0.016194,247,0.373832,107,-0.357637,-0.473606,-0.260466,44,giảm
+drop_A,AI/ML Engineer,Data Engineer,Hugging Face,False,0.129555,247,0.0,107,0.129555,0.081521,0.181005,32,tăng
+drop_A,AI/ML Engineer,Data Engineer,Java,False,0.157895,247,0.383178,107,-0.225283,-0.334722,-0.129976,80,giảm
+drop_A,AI/ML Engineer,Data Engineer,Kafka,False,0.068826,247,0.308411,107,-0.239585,-0.360361,-0.106102,50,giảm
+drop_A,AI/ML Engineer,Data Engineer,Keras,False,0.1417,247,0.009346,107,0.132355,0.060146,0.223588,36,tăng
+drop_A,AI/ML Engineer,Data Engineer,Kubernetes,False,0.117409,247,0.093458,107,0.023951,-0.04504,0.088615,39,chưa đủ bằng chứng
+drop_A,AI/ML Engineer,Data Engineer,LLM,False,0.502024,247,0.009346,107,0.492678,0.401046,0.577543,125,tăng
+drop_A,AI/ML Engineer,Data Engineer,LangChain,False,0.186235,247,0.009346,107,0.176889,0.119543,0.239855,47,tăng
+drop_A,AI/ML Engineer,Data Engineer,Linux,False,0.068826,247,0.028037,107,0.040789,-0.006362,0.086426,20,không đủ tin
+drop_A,AI/ML Engineer,Data Engineer,Looker,False,0.004049,247,0.028037,107,-0.023989,-0.0635,0.003139,4,không đủ tin
+drop_A,AI/ML Engineer,Data Engineer,Looker Studio,False,0.008097,247,0.028037,107,-0.01994,-0.058254,0.009514,5,không đủ tin
+drop_A,AI/ML Engineer,Data Engineer,MLOps,False,0.246964,247,0.046729,107,0.200235,0.101611,0.303747,66,tăng
+drop_A,AI/ML Engineer,Data Engineer,MLflow,False,0.121457,247,0.037383,107,0.084074,-0.009042,0.184781,34,chưa đủ bằng chứng
+drop_A,AI/ML Engineer,Data Engineer,Machine Learning,False,0.732794,247,0.252336,107,0.480457,0.35714,0.592319,208,tăng
+drop_A,AI/ML Engineer,Data Engineer,Microservices,False,0.174089,247,0.046729,107,0.12736,0.026654,0.233347,48,tăng
+drop_A,AI/ML Engineer,Data Engineer,MongoDB,False,0.036437,247,0.149533,107,-0.113095,-0.19795,-0.038117,25,không đủ tin
+drop_A,AI/ML Engineer,Data Engineer,MySQL,False,0.101215,247,0.186916,107,-0.085701,-0.201661,0.029515,45,chưa đủ bằng chứng
+drop_A,AI/ML Engineer,Data Engineer,NLP,False,0.45749,247,0.028037,107,0.429452,0.314424,0.524988,116,tăng
+drop_A,AI/ML Engineer,Data Engineer,NoSQL,True,0.072874,247,0.224299,107,-0.151425,-0.251736,-0.06154,42,giảm
+drop_A,AI/ML Engineer,Data Engineer,NumPy,False,0.076923,247,0.028037,107,0.048886,-7e-06,0.099573,22,không đủ tin
+drop_A,AI/ML Engineer,Data Engineer,Oracle,False,0.012146,247,0.261682,107,-0.249536,-0.354414,-0.150158,31,giảm
+drop_A,AI/ML Engineer,Data Engineer,Pandas,False,0.080972,247,0.056075,107,0.024897,-0.035921,0.083743,26,không đủ tin
+drop_A,AI/ML Engineer,Data Engineer,PostgreSQL,False,0.105263,247,0.233645,107,-0.128382,-0.250467,-0.004768,51,giảm
+drop_A,AI/ML Engineer,Data Engineer,Power BI,False,0.020243,247,0.214953,107,-0.19471,-0.283314,-0.115082,28,không đủ tin
+drop_A,AI/ML Engineer,Data Engineer,Prompt Engineering,False,0.161943,247,0.018692,107,0.143252,0.092831,0.195326,42,tăng
+drop_A,AI/ML Engineer,Data Engineer,PyTorch,False,0.582996,247,0.009346,107,0.57365,0.486346,0.655173,145,tăng
+drop_A,AI/ML Engineer,Data Engineer,Python,False,0.870445,247,0.813084,107,0.057361,-0.042862,0.158046,302,chưa đủ bằng chứng
+drop_A,AI/ML Engineer,Data Engineer,R,False,0.032389,247,0.056075,107,-0.023686,-0.093681,0.035533,14,không đủ tin
+drop_A,AI/ML Engineer,Data Engineer,RAG,False,0.267206,247,0.0,107,0.267206,0.200652,0.334748,66,tăng
+drop_A,AI/ML Engineer,Data Engineer,REST API,False,0.174089,247,0.084112,107,0.089977,-0.028298,0.198758,52,chưa đủ bằng chứng
+drop_A,AI/ML Engineer,Data Engineer,SQL,False,0.129555,247,0.88785,107,-0.758296,-0.833576,-0.678592,127,giảm
+drop_A,AI/ML Engineer,Data Engineer,SQL Server,False,0.02834,247,0.140187,107,-0.111847,-0.194929,-0.031471,22,không đủ tin
+drop_A,AI/ML Engineer,Data Engineer,Scala,False,0.012146,247,0.261682,107,-0.249536,-0.333565,-0.157473,31,giảm
+drop_A,AI/ML Engineer,Data Engineer,Spark,False,0.032389,247,0.598131,107,-0.565742,-0.669113,-0.460257,72,giảm
+drop_A,AI/ML Engineer,Data Engineer,Statistics,False,0.068826,247,0.056075,107,0.012751,-0.047445,0.069308,23,không đủ tin
+drop_A,AI/ML Engineer,Data Engineer,Tableau,False,0.016194,247,0.084112,107,-0.067918,-0.129745,-0.012312,13,không đủ tin
+drop_A,AI/ML Engineer,Data Engineer,TensorFlow,False,0.566802,247,0.018692,107,0.54811,0.455998,0.635981,142,tăng
+drop_A,AI/ML Engineer,Data Engineer,Vector Database,False,0.161943,247,0.018692,107,0.143252,0.088682,0.200853,42,tăng
+drop_A,AI/ML Engineer,Data Engineer,dbt,False,0.0,247,0.233645,107,-0.233645,-0.327799,-0.142857,25,không đủ tin
+drop_A,AI/ML Engineer,Data Engineer,scikit-learn,False,0.194332,247,0.009346,107,0.184986,0.125446,0.246513,49,tăng
+drop_B,Data Analyst,AI/ML Engineer,AI,True,0.141379,290,0.952218,293,-0.810839,-0.86092,-0.756246,320,giảm
+drop_B,Data Analyst,AI/ML Engineer,AI Agents,False,0.0,290,0.194539,293,-0.194539,-0.249098,-0.140826,57,giảm
+drop_B,Data Analyst,AI/ML Engineer,AWS,False,0.055172,290,0.187713,293,-0.132541,-0.196964,-0.075368,71,giảm
+drop_B,Data Analyst,AI/ML Engineer,Airflow,False,0.027586,290,0.013652,293,0.013934,-0.009439,0.045227,12,không đủ tin
+drop_B,Data Analyst,AI/ML Engineer,Azure,False,0.031034,290,0.167235,293,-0.136201,-0.196756,-0.085403,58,giảm
+drop_B,Data Analyst,AI/ML Engineer,BigQuery,False,0.068966,290,0.017065,293,0.051901,0.013075,0.090032,25,không đủ tin
+drop_B,Data Analyst,AI/ML Engineer,C,False,0.003448,290,0.16041,293,-0.156961,-0.247873,-0.063694,48,giảm
+drop_B,Data Analyst,AI/ML Engineer,C++,False,0.003448,290,0.25256,293,-0.249111,-0.337074,-0.163344,75,giảm
+drop_B,Data Analyst,AI/ML Engineer,CI/CD,False,0.0,290,0.122867,293,-0.122867,-0.164524,-0.0855,36,giảm
+drop_B,Data Analyst,AI/ML Engineer,Computer Vision,False,0.0,290,0.375427,293,-0.375427,-0.458223,-0.304291,110,giảm
+drop_B,Data Analyst,AI/ML Engineer,Data Lake,False,0.024138,290,0.003413,293,0.020725,-0.000261,0.050804,8,không đủ tin
+drop_B,Data Analyst,AI/ML Engineer,Data Modeling,False,0.127586,290,0.006826,293,0.12076,0.083039,0.162628,39,tăng
+drop_B,Data Analyst,AI/ML Engineer,Data Warehouse,False,0.203448,290,0.013652,293,0.189796,0.134025,0.244349,63,tăng
+drop_B,Data Analyst,AI/ML Engineer,Databricks,False,0.017241,290,0.013652,293,0.00359,-0.019681,0.026064,9,không đủ tin
+drop_B,Data Analyst,AI/ML Engineer,Deep Learning,False,0.031034,290,0.549488,293,-0.518454,-0.595655,-0.440868,170,giảm
+drop_B,Data Analyst,AI/ML Engineer,Docker,False,0.02069,290,0.365188,293,-0.344498,-0.431043,-0.255441,113,giảm
+drop_B,Data Analyst,AI/ML Engineer,ETL,False,0.110345,290,0.017065,293,0.09328,0.055548,0.137281,37,tăng
+drop_B,Data Analyst,AI/ML Engineer,Excel,False,0.548276,290,0.020478,293,0.527798,0.466853,0.58953,165,tăng
+drop_B,Data Analyst,AI/ML Engineer,FastAPI,False,0.0,290,0.143345,293,-0.143345,-0.224229,-0.077777,42,giảm
+drop_B,Data Analyst,AI/ML Engineer,Fine-tuning,False,0.0,290,0.238908,293,-0.238908,-0.31543,-0.170447,70,giảm
+drop_B,Data Analyst,AI/ML Engineer,Flask,False,0.0,290,0.112628,293,-0.112628,-0.191973,-0.047609,33,giảm
+drop_B,Data Analyst,AI/ML Engineer,GCP,False,0.017241,290,0.153584,293,-0.136342,-0.189222,-0.089582,50,giảm
+drop_B,Data Analyst,AI/ML Engineer,Generative AI,False,0.003448,290,0.204778,293,-0.20133,-0.261984,-0.145899,61,giảm
+drop_B,Data Analyst,AI/ML Engineer,Git,False,0.02069,290,0.266212,293,-0.245522,-0.335566,-0.155631,84,giảm
+drop_B,Data Analyst,AI/ML Engineer,Google Sheets,False,0.082759,290,0.023891,293,0.058868,0.020098,0.10096,31,tăng
+drop_B,Data Analyst,AI/ML Engineer,Hadoop,False,0.017241,290,0.020478,293,-0.003236,-0.03646,0.023035,11,không đủ tin
+drop_B,Data Analyst,AI/ML Engineer,Hugging Face,False,0.0,290,0.12628,293,-0.12628,-0.172758,-0.081067,37,giảm
+drop_B,Data Analyst,AI/ML Engineer,Java,False,0.006897,290,0.143345,293,-0.136448,-0.185701,-0.091349,44,giảm
+drop_B,Data Analyst,AI/ML Engineer,Kafka,False,0.003448,290,0.064846,293,-0.061398,-0.145004,-0.007041,20,không đủ tin
+drop_B,Data Analyst,AI/ML Engineer,Keras,False,0.0,290,0.133106,293,-0.133106,-0.214085,-0.06774,39,giảm
+drop_B,Data Analyst,AI/ML Engineer,Kubernetes,False,0.003448,290,0.109215,293,-0.105767,-0.150446,-0.06883,33,giảm
+drop_B,Data Analyst,AI/ML Engineer,LLM,False,0.006897,290,0.47099,293,-0.464093,-0.542119,-0.383802,140,giảm
+drop_B,Data Analyst,AI/ML Engineer,LangChain,False,0.0,290,0.174061,293,-0.174061,-0.226489,-0.124084,51,giảm
+drop_B,Data Analyst,AI/ML Engineer,Linux,False,0.010345,290,0.071672,293,-0.061328,-0.098648,-0.02872,24,không đủ tin
+drop_B,Data Analyst,AI/ML Engineer,Looker,False,0.07931,290,0.003413,293,0.075897,0.041678,0.112901,24,không đủ tin
+drop_B,Data Analyst,AI/ML Engineer,Looker Studio,False,0.12069,290,0.006826,293,0.113864,0.072033,0.159823,37,tăng
+drop_B,Data Analyst,AI/ML Engineer,MLOps,False,0.006897,290,0.228669,293,-0.221772,-0.310497,-0.148442,69,giảm
+drop_B,Data Analyst,AI/ML Engineer,MLflow,False,0.010345,290,0.105802,293,-0.095457,-0.178155,-0.027244,34,giảm
+drop_B,Data Analyst,AI/ML Engineer,Machine Learning,False,0.144828,290,0.713311,293,-0.568483,-0.656342,-0.485138,251,giảm
+drop_B,Data Analyst,AI/ML Engineer,Microservices,False,0.0,290,0.163823,293,-0.163823,-0.247497,-0.0942,48,giảm
+drop_B,Data Analyst,AI/ML Engineer,MongoDB,False,0.017241,290,0.030717,293,-0.013475,-0.039709,0.013346,14,không đủ tin
+drop_B,Data Analyst,AI/ML Engineer,MySQL,False,0.055172,290,0.09215,293,-0.036978,-0.130386,0.035795,43,chưa đủ bằng chứng
+drop_B,Data Analyst,AI/ML Engineer,NLP,False,0.0,290,0.430034,293,-0.430034,-0.510845,-0.344128,126,giảm
+drop_B,Data Analyst,AI/ML Engineer,NoSQL,True,0.02069,290,0.075085,293,-0.054396,-0.098473,-0.014074,28,không đủ tin
+drop_B,Data Analyst,AI/ML Engineer,NumPy,False,0.051724,290,0.09215,293,-0.040426,-0.088201,0.006227,42,chưa đủ bằng chứng
+drop_B,Data Analyst,AI/ML Engineer,Oracle,False,0.1,290,0.006826,293,0.093174,0.044008,0.148692,31,tăng
+drop_B,Data Analyst,AI/ML Engineer,Pandas,False,0.068966,290,0.095563,293,-0.026598,-0.075885,0.022722,48,chưa đủ bằng chứng
+drop_B,Data Analyst,AI/ML Engineer,PostgreSQL,False,0.051724,290,0.095563,293,-0.043839,-0.130725,0.028549,43,chưa đủ bằng chứng
+drop_B,Data Analyst,AI/ML Engineer,Power BI,False,0.593103,290,0.020478,293,0.572626,0.506857,0.639964,178,tăng
+drop_B,Data Analyst,AI/ML Engineer,Prompt Engineering,False,0.0,290,0.150171,293,-0.150171,-0.19368,-0.110367,44,giảm
+drop_B,Data Analyst,AI/ML Engineer,PyTorch,False,0.013793,290,0.573379,293,-0.559586,-0.634086,-0.48183,172,giảm
+drop_B,Data Analyst,AI/ML Engineer,Python,False,0.437931,290,0.846416,293,-0.408485,-0.491684,-0.325186,375,giảm
+drop_B,Data Analyst,AI/ML Engineer,R,False,0.172414,290,0.03413,293,0.138284,0.088893,0.188607,60,tăng
+drop_B,Data Analyst,AI/ML Engineer,RAG,False,0.0,290,0.245734,293,-0.245734,-0.303338,-0.19174,72,giảm
+drop_B,Data Analyst,AI/ML Engineer,REST API,False,0.006897,290,0.16041,293,-0.153513,-0.236258,-0.083903,49,giảm
+drop_B,Data Analyst,AI/ML Engineer,SQL,False,0.662069,290,0.136519,293,0.52555,0.451365,0.601626,232,tăng
+drop_B,Data Analyst,AI/ML Engineer,SQL Server,False,0.093103,290,0.027304,293,0.0658,0.019976,0.113021,35,tăng
+drop_B,Data Analyst,AI/ML Engineer,Scala,False,0.003448,290,0.010239,293,-0.006791,-0.026413,0.006827,4,không đủ tin
+drop_B,Data Analyst,AI/ML Engineer,Spark,False,0.031034,290,0.03413,293,-0.003095,-0.037772,0.02881,19,không đủ tin
+drop_B,Data Analyst,AI/ML Engineer,Statistics,False,0.206897,290,0.068259,293,0.138637,0.084244,0.195303,80,tăng
+drop_B,Data Analyst,AI/ML Engineer,Tableau,False,0.4,290,0.017065,293,0.382935,0.316031,0.452891,121,tăng
+drop_B,Data Analyst,AI/ML Engineer,TensorFlow,False,0.013793,290,0.552901,293,-0.539108,-0.612417,-0.460851,166,giảm
+drop_B,Data Analyst,AI/ML Engineer,Vector Database,False,0.0,290,0.156997,293,-0.156997,-0.205577,-0.112955,46,giảm
+drop_B,Data Analyst,AI/ML Engineer,dbt,False,0.024138,290,0.0,293,0.024138,0.006917,0.045287,7,không đủ tin
+drop_B,Data Analyst,AI/ML Engineer,scikit-learn,False,0.024138,290,0.208191,293,-0.184053,-0.241973,-0.124276,68,giảm
+drop_B,Data Analyst,Data Engineer,AI,True,0.141379,290,0.284615,130,-0.143236,-0.249624,-0.044069,78,giảm
+drop_B,Data Analyst,Data Engineer,AI Agents,False,0.0,290,0.053846,130,-0.053846,-0.101455,-0.014493,7,không đủ tin
+drop_B,Data Analyst,Data Engineer,AWS,False,0.055172,290,0.446154,130,-0.390981,-0.486835,-0.297287,74,giảm
+drop_B,Data Analyst,Data Engineer,Airflow,False,0.027586,290,0.330769,130,-0.303183,-0.398563,-0.211728,51,giảm
+drop_B,Data Analyst,Data Engineer,Azure,False,0.031034,290,0.4,130,-0.368966,-0.46373,-0.277079,61,giảm
+drop_B,Data Analyst,Data Engineer,BigQuery,False,0.068966,290,0.223077,130,-0.154111,-0.247363,-0.066912,49,giảm
+drop_B,Data Analyst,Data Engineer,C,False,0.003448,290,0.015385,130,-0.011936,-0.039277,0.006521,3,không đủ tin
+drop_B,Data Analyst,Data Engineer,C++,False,0.003448,290,0.015385,130,-0.011936,-0.039138,0.006803,3,không đủ tin
+drop_B,Data Analyst,Data Engineer,CI/CD,False,0.0,290,0.153846,130,-0.153846,-0.223159,-0.085267,20,không đủ tin
+drop_B,Data Analyst,Data Engineer,Computer Vision,False,0.0,290,0.0,130,0.0,0.0,0.0,0,không đủ tin
+drop_B,Data Analyst,Data Engineer,Data Lake,False,0.024138,290,0.361538,130,-0.337401,-0.453233,-0.222977,54,giảm
+drop_B,Data Analyst,Data Engineer,Data Modeling,False,0.127586,290,0.415385,130,-0.287798,-0.39133,-0.190748,91,giảm
+drop_B,Data Analyst,Data Engineer,Data Warehouse,False,0.203448,290,0.6,130,-0.396552,-0.506271,-0.284518,137,giảm
+drop_B,Data Analyst,Data Engineer,Databricks,False,0.017241,290,0.123077,130,-0.105836,-0.176288,-0.042027,21,không đủ tin
+drop_B,Data Analyst,Data Engineer,Deep Learning,False,0.031034,290,0.023077,130,0.007958,-0.026984,0.03972,12,không đủ tin
+drop_B,Data Analyst,Data Engineer,Docker,False,0.02069,290,0.123077,130,-0.102387,-0.165956,-0.04559,22,không đủ tin
+drop_B,Data Analyst,Data Engineer,ETL,False,0.110345,290,0.692308,130,-0.581963,-0.67096,-0.489215,122,giảm
+drop_B,Data Analyst,Data Engineer,Excel,False,0.548276,290,0.030769,130,0.517507,0.444656,0.582161,163,tăng
+drop_B,Data Analyst,Data Engineer,FastAPI,False,0.0,290,0.015385,130,-0.015385,-0.041667,0.0,2,không đủ tin
+drop_B,Data Analyst,Data Engineer,Fine-tuning,False,0.0,290,0.015385,130,-0.015385,-0.052185,0.0,2,không đủ tin
+drop_B,Data Analyst,Data Engineer,Flask,False,0.0,290,0.007692,130,-0.007692,-0.026316,0.0,1,không đủ tin
+drop_B,Data Analyst,Data Engineer,GCP,False,0.017241,290,0.361538,130,-0.344297,-0.434673,-0.259511,52,giảm
+drop_B,Data Analyst,Data Engineer,Generative AI,False,0.003448,290,0.0,130,0.003448,0.0,0.011321,1,không đủ tin
+drop_B,Data Analyst,Data Engineer,Git,False,0.02069,290,0.138462,130,-0.117772,-0.190609,-0.055679,24,không đủ tin
+drop_B,Data Analyst,Data Engineer,Google Sheets,False,0.082759,290,0.007692,130,0.075066,0.038548,0.115865,25,không đủ tin
+drop_B,Data Analyst,Data Engineer,Hadoop,False,0.017241,290,0.376923,130,-0.359682,-0.462096,-0.270505,54,giảm
+drop_B,Data Analyst,Data Engineer,Hugging Face,False,0.0,290,0.0,130,0.0,0.0,0.0,0,không đủ tin
+drop_B,Data Analyst,Data Engineer,Java,False,0.006897,290,0.346154,130,-0.339257,-0.433319,-0.255038,47,giảm
+drop_B,Data Analyst,Data Engineer,Kafka,False,0.003448,290,0.292308,130,-0.288859,-0.376472,-0.208363,39,giảm
+drop_B,Data Analyst,Data Engineer,Keras,False,0.0,290,0.007692,130,-0.007692,-0.02632,0.0,1,không đủ tin
+drop_B,Data Analyst,Data Engineer,Kubernetes,False,0.003448,290,0.092308,130,-0.088859,-0.145968,-0.040414,13,không đủ tin
+drop_B,Data Analyst,Data Engineer,LLM,False,0.006897,290,0.007692,130,-0.000796,-0.020412,0.014931,3,không đủ tin
+drop_B,Data Analyst,Data Engineer,LangChain,False,0.0,290,0.007692,130,-0.007692,-0.025868,0.0,1,không đủ tin
+drop_B,Data Analyst,Data Engineer,Linux,False,0.010345,290,0.053846,130,-0.043501,-0.091271,-0.001922,10,không đủ tin
+drop_B,Data Analyst,Data Engineer,Looker,False,0.07931,290,0.023077,130,0.056233,0.017408,0.096596,26,không đủ tin
+drop_B,Data Analyst,Data Engineer,Looker Studio,False,0.12069,290,0.023077,130,0.097613,0.04958,0.147085,38,tăng
+drop_B,Data Analyst,Data Engineer,MLOps,False,0.006897,290,0.046154,130,-0.039257,-0.083484,0.00043,8,không đủ tin
+drop_B,Data Analyst,Data Engineer,MLflow,False,0.010345,290,0.030769,130,-0.020424,-0.055099,0.009773,7,không đủ tin
+drop_B,Data Analyst,Data Engineer,Machine Learning,False,0.144828,290,0.246154,130,-0.101326,-0.196163,-0.01036,74,giảm
+drop_B,Data Analyst,Data Engineer,Microservices,False,0.0,290,0.053846,130,-0.053846,-0.1057,-0.01302,7,không đủ tin
+drop_B,Data Analyst,Data Engineer,MongoDB,False,0.017241,290,0.176923,130,-0.159682,-0.230175,-0.098444,28,không đủ tin
+drop_B,Data Analyst,Data Engineer,MySQL,False,0.055172,290,0.2,130,-0.144828,-0.22191,-0.069329,42,giảm
+drop_B,Data Analyst,Data Engineer,NLP,False,0.0,290,0.023077,130,-0.023077,-0.052643,0.0,3,không đủ tin
+drop_B,Data Analyst,Data Engineer,NoSQL,True,0.02069,290,0.246154,130,-0.225464,-0.31391,-0.151229,38,giảm
+drop_B,Data Analyst,Data Engineer,NumPy,False,0.051724,290,0.023077,130,0.028647,-0.011808,0.065252,18,không đủ tin
+drop_B,Data Analyst,Data Engineer,Oracle,False,0.1,290,0.238462,130,-0.138462,-0.229582,-0.047581,60,giảm
+drop_B,Data Analyst,Data Engineer,Pandas,False,0.068966,290,0.053846,130,0.015119,-0.035354,0.064651,27,không đủ tin
+drop_B,Data Analyst,Data Engineer,PostgreSQL,False,0.051724,290,0.246154,130,-0.19443,-0.292449,-0.113521,47,giảm
+drop_B,Data Analyst,Data Engineer,Power BI,False,0.593103,290,0.246154,130,0.34695,0.244571,0.445088,204,tăng
+drop_B,Data Analyst,Data Engineer,Prompt Engineering,False,0.0,290,0.023077,130,-0.023077,-0.058346,0.0,3,không đủ tin
+drop_B,Data Analyst,Data Engineer,PyTorch,False,0.013793,290,0.007692,130,0.006101,-0.014821,0.025633,5,không đủ tin
+drop_B,Data Analyst,Data Engineer,Python,False,0.437931,290,0.8,130,-0.362069,-0.449252,-0.259142,231,giảm
+drop_B,Data Analyst,Data Engineer,R,False,0.172414,290,0.084615,130,0.087798,0.002435,0.160572,61,tăng
+drop_B,Data Analyst,Data Engineer,RAG,False,0.0,290,0.0,130,0.0,0.0,0.0,0,không đủ tin
+drop_B,Data Analyst,Data Engineer,REST API,False,0.006897,290,0.076923,130,-0.070027,-0.128878,-0.024792,12,không đủ tin
+drop_B,Data Analyst,Data Engineer,SQL,False,0.662069,290,0.869231,130,-0.207162,-0.295508,-0.113558,305,giảm
+drop_B,Data Analyst,Data Engineer,SQL Server,False,0.093103,290,0.169231,130,-0.076127,-0.167898,0.015143,49,chưa đủ bằng chứng
+drop_B,Data Analyst,Data Engineer,Scala,False,0.003448,290,0.261538,130,-0.25809,-0.333333,-0.169005,35,giảm
+drop_B,Data Analyst,Data Engineer,Spark,False,0.031034,290,0.569231,130,-0.538196,-0.630306,-0.43937,83,giảm
+drop_B,Data Analyst,Data Engineer,Statistics,False,0.206897,290,0.046154,130,0.160743,0.091221,0.22946,66,tăng
+drop_B,Data Analyst,Data Engineer,Tableau,False,0.4,290,0.1,130,0.3,0.211734,0.379564,129,tăng
+drop_B,Data Analyst,Data Engineer,TensorFlow,False,0.013793,290,0.015385,130,-0.001592,-0.028488,0.023185,6,không đủ tin
+drop_B,Data Analyst,Data Engineer,Vector Database,False,0.0,290,0.015385,130,-0.015385,-0.041239,0.0,2,không đủ tin
+drop_B,Data Analyst,Data Engineer,dbt,False,0.024138,290,0.2,130,-0.175862,-0.256484,-0.097048,33,giảm
+drop_B,Data Analyst,Data Engineer,scikit-learn,False,0.024138,290,0.007692,130,0.016446,-0.007263,0.041365,8,không đủ tin
+drop_B,AI/ML Engineer,Data Engineer,AI,True,0.952218,293,0.284615,130,0.667603,0.570189,0.760547,316,tăng
+drop_B,AI/ML Engineer,Data Engineer,AI Agents,False,0.194539,293,0.053846,130,0.140693,0.066876,0.209976,64,tăng
+drop_B,AI/ML Engineer,Data Engineer,AWS,False,0.187713,293,0.446154,130,-0.258441,-0.373207,-0.148262,113,giảm
+drop_B,AI/ML Engineer,Data Engineer,Airflow,False,0.013652,293,0.330769,130,-0.317117,-0.414318,-0.228004,47,giảm
+drop_B,AI/ML Engineer,Data Engineer,Azure,False,0.167235,293,0.4,130,-0.232765,-0.325201,-0.129411,101,giảm
+drop_B,AI/ML Engineer,Data Engineer,BigQuery,False,0.017065,293,0.223077,130,-0.206012,-0.289847,-0.122123,34,giảm
+drop_B,AI/ML Engineer,Data Engineer,C,False,0.16041,293,0.015385,130,0.145025,0.053441,0.242539,49,tăng
+drop_B,AI/ML Engineer,Data Engineer,C++,False,0.25256,293,0.015385,130,0.237175,0.147876,0.323446,76,tăng
+drop_B,AI/ML Engineer,Data Engineer,CI/CD,False,0.122867,293,0.153846,130,-0.030979,-0.112957,0.049786,56,chưa đủ bằng chứng
+drop_B,AI/ML Engineer,Data Engineer,Computer Vision,False,0.375427,293,0.0,130,0.375427,0.304291,0.458223,110,tăng
+drop_B,AI/ML Engineer,Data Engineer,Data Lake,False,0.003413,293,0.361538,130,-0.358125,-0.468757,-0.252764,48,giảm
+drop_B,AI/ML Engineer,Data Engineer,Data Modeling,False,0.006826,293,0.415385,130,-0.408559,-0.504138,-0.317869,56,giảm
+drop_B,AI/ML Engineer,Data Engineer,Data Warehouse,False,0.013652,293,0.6,130,-0.586348,-0.684467,-0.488572,82,giảm
+drop_B,AI/ML Engineer,Data Engineer,Databricks,False,0.013652,293,0.123077,130,-0.109425,-0.182914,-0.045409,20,không đủ tin
+drop_B,AI/ML Engineer,Data Engineer,Deep Learning,False,0.549488,293,0.023077,130,0.526411,0.448256,0.604889,164,tăng
+drop_B,AI/ML Engineer,Data Engineer,Docker,False,0.365188,293,0.123077,130,0.242111,0.126178,0.354711,123,tăng
+drop_B,AI/ML Engineer,Data Engineer,ETL,False,0.017065,293,0.692308,130,-0.675243,-0.765602,-0.584654,95,giảm
+drop_B,AI/ML Engineer,Data Engineer,Excel,False,0.020478,293,0.030769,130,-0.010291,-0.053426,0.024439,10,không đủ tin
+drop_B,AI/ML Engineer,Data Engineer,FastAPI,False,0.143345,293,0.015385,130,0.12796,0.057491,0.21342,44,tăng
+drop_B,AI/ML Engineer,Data Engineer,Fine-tuning,False,0.238908,293,0.015385,130,0.223523,0.143615,0.304627,72,tăng
+drop_B,AI/ML Engineer,Data Engineer,Flask,False,0.112628,293,0.007692,130,0.104936,0.03712,0.186748,34,tăng
+drop_B,AI/ML Engineer,Data Engineer,GCP,False,0.153584,293,0.361538,130,-0.207955,-0.313866,-0.112772,92,giảm
+drop_B,AI/ML Engineer,Data Engineer,Generative AI,False,0.204778,293,0.0,130,0.204778,0.150531,0.263523,60,tăng
+drop_B,AI/ML Engineer,Data Engineer,Git,False,0.266212,293,0.138462,130,0.12775,0.0122,0.239519,96,tăng
+drop_B,AI/ML Engineer,Data Engineer,Google Sheets,False,0.023891,293,0.007692,130,0.016198,-0.00937,0.039498,8,không đủ tin
+drop_B,AI/ML Engineer,Data Engineer,Hadoop,False,0.020478,293,0.376923,130,-0.356445,-0.456383,-0.266324,55,giảm
+drop_B,AI/ML Engineer,Data Engineer,Hugging Face,False,0.12628,293,0.0,130,0.12628,0.081067,0.172758,37,tăng
+drop_B,AI/ML Engineer,Data Engineer,Java,False,0.143345,293,0.346154,130,-0.202809,-0.298094,-0.11096,87,giảm
+drop_B,AI/ML Engineer,Data Engineer,Kafka,False,0.064846,293,0.292308,130,-0.227461,-0.337413,-0.109581,57,giảm
+drop_B,AI/ML Engineer,Data Engineer,Keras,False,0.133106,293,0.007692,130,0.125413,0.059519,0.206012,40,tăng
+drop_B,AI/ML Engineer,Data Engineer,Kubernetes,False,0.109215,293,0.092308,130,0.016907,-0.044093,0.076869,44,chưa đủ bằng chứng
+drop_B,AI/ML Engineer,Data Engineer,LLM,False,0.47099,293,0.007692,130,0.463297,0.381449,0.541889,139,tăng
+drop_B,AI/ML Engineer,Data Engineer,LangChain,False,0.174061,293,0.007692,130,0.166369,0.114818,0.22113,52,tăng
+drop_B,AI/ML Engineer,Data Engineer,Linux,False,0.071672,293,0.053846,130,0.017826,-0.032005,0.06718,28,không đủ tin
+drop_B,AI/ML Engineer,Data Engineer,Looker,False,0.003413,293,0.023077,130,-0.019664,-0.049206,0.002977,4,không đủ tin
+drop_B,AI/ML Engineer,Data Engineer,Looker Studio,False,0.006826,293,0.023077,130,-0.016251,-0.046394,0.008281,5,không đủ tin
+drop_B,AI/ML Engineer,Data Engineer,MLOps,False,0.228669,293,0.046154,130,0.182515,0.094575,0.279991,73,tăng
+drop_B,AI/ML Engineer,Data Engineer,MLflow,False,0.105802,293,0.030769,130,0.075033,-0.000955,0.161217,35,chưa đủ bằng chứng
+drop_B,AI/ML Engineer,Data Engineer,Machine Learning,False,0.713311,293,0.246154,130,0.467157,0.343081,0.589157,241,tăng
+drop_B,AI/ML Engineer,Data Engineer,Microservices,False,0.163823,293,0.053846,130,0.109976,0.019002,0.208308,55,tăng
+drop_B,AI/ML Engineer,Data Engineer,MongoDB,False,0.030717,293,0.176923,130,-0.146206,-0.224712,-0.078236,32,giảm
+drop_B,AI/ML Engineer,Data Engineer,MySQL,False,0.09215,293,0.2,130,-0.10785,-0.212726,0.002201,53,chưa đủ bằng chứng
+drop_B,AI/ML Engineer,Data Engineer,NLP,False,0.430034,293,0.023077,130,0.406957,0.307907,0.494519,129,tăng
+drop_B,AI/ML Engineer,Data Engineer,NoSQL,True,0.075085,293,0.246154,130,-0.171069,-0.262829,-0.086195,54,giảm
+drop_B,AI/ML Engineer,Data Engineer,NumPy,False,0.09215,293,0.023077,130,0.069073,0.025271,0.11565,30,tăng
+drop_B,AI/ML Engineer,Data Engineer,Oracle,False,0.006826,293,0.238462,130,-0.231636,-0.330067,-0.140489,33,giảm
+drop_B,AI/ML Engineer,Data Engineer,Pandas,False,0.095563,293,0.053846,130,0.041717,-0.008394,0.094234,35,chưa đủ bằng chứng
+drop_B,AI/ML Engineer,Data Engineer,PostgreSQL,False,0.095563,293,0.246154,130,-0.150591,-0.26252,-0.036199,60,giảm
+drop_B,AI/ML Engineer,Data Engineer,Power BI,False,0.020478,293,0.246154,130,-0.225676,-0.312616,-0.150996,38,giảm
+drop_B,AI/ML Engineer,Data Engineer,Prompt Engineering,False,0.150171,293,0.023077,130,0.127094,0.082207,0.173803,47,tăng
+drop_B,AI/ML Engineer,Data Engineer,PyTorch,False,0.573379,293,0.007692,130,0.565687,0.484112,0.639073,169,tăng
+drop_B,AI/ML Engineer,Data Engineer,Python,False,0.846416,293,0.8,130,0.046416,-0.046525,0.138146,352,chưa đủ bằng chứng
+drop_B,AI/ML Engineer,Data Engineer,R,False,0.03413,293,0.084615,130,-0.050486,-0.118773,0.011844,21,không đủ tin
+drop_B,AI/ML Engineer,Data Engineer,RAG,False,0.245734,293,0.0,130,0.245734,0.19174,0.303338,72,tăng
+drop_B,AI/ML Engineer,Data Engineer,REST API,False,0.16041,293,0.076923,130,0.083486,-0.010808,0.181168,57,chưa đủ bằng chứng
+drop_B,AI/ML Engineer,Data Engineer,SQL,False,0.136519,293,0.869231,130,-0.732712,-0.803513,-0.652638,153,giảm
+drop_B,AI/ML Engineer,Data Engineer,SQL Server,False,0.027304,293,0.169231,130,-0.141927,-0.219904,-0.065436,30,giảm
+drop_B,AI/ML Engineer,Data Engineer,Scala,False,0.010239,293,0.261538,130,-0.2513,-0.328866,-0.160975,37,giảm
+drop_B,AI/ML Engineer,Data Engineer,Spark,False,0.03413,293,0.569231,130,-0.535101,-0.624481,-0.440167,84,giảm
+drop_B,AI/ML Engineer,Data Engineer,Statistics,False,0.068259,293,0.046154,130,0.022106,-0.028352,0.072729,26,không đủ tin
+drop_B,AI/ML Engineer,Data Engineer,Tableau,False,0.017065,293,0.1,130,-0.082935,-0.152169,-0.02673,18,không đủ tin
+drop_B,AI/ML Engineer,Data Engineer,TensorFlow,False,0.552901,293,0.015385,130,0.537516,0.45613,0.612315,164,tăng
+drop_B,AI/ML Engineer,Data Engineer,Vector Database,False,0.156997,293,0.015385,130,0.141612,0.093168,0.19388,48,tăng
+drop_B,AI/ML Engineer,Data Engineer,dbt,False,0.0,293,0.2,130,-0.2,-0.278924,-0.120937,26,không đủ tin
+drop_B,AI/ML Engineer,Data Engineer,scikit-learn,False,0.208191,293,0.007692,130,0.200499,0.145831,0.25624,62,tăng
+drop_C,Data Analyst,AI/ML Engineer,AI,True,0.054795,73,0.923077,52,-0.868282,-0.958904,-0.764107,52,giảm
+drop_C,Data Analyst,AI/ML Engineer,AI Agents,False,0.0,73,0.076923,52,-0.076923,-0.15,-0.017529,4,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,AWS,False,0.027397,73,0.134615,52,-0.107218,-0.232558,-0.010479,9,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Airflow,False,0.0,73,0.019231,52,-0.019231,-0.060015,0.0,1,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Azure,False,0.027397,73,0.115385,52,-0.087987,-0.2,0.001536,8,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,BigQuery,False,0.082192,73,0.0,52,0.082192,0.018166,0.140635,6,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,C,False,0.0,73,0.057692,52,-0.057692,-0.133333,0.0,3,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,C++,False,0.013699,73,0.192308,52,-0.178609,-0.30004,-0.053083,11,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,CI/CD,False,0.0,73,0.096154,52,-0.096154,-0.196429,-0.017241,5,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Computer Vision,False,0.0,73,0.269231,52,-0.269231,-0.383333,-0.15212,14,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Data Lake,False,0.0,73,0.019231,52,-0.019231,-0.06383,0.0,1,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Data Modeling,False,0.041096,73,0.0,52,0.041096,0.0,0.095238,3,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Data Warehouse,False,0.041096,73,0.019231,52,0.021865,-0.039227,0.100546,4,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Databricks,False,0.0,73,0.0,52,0.0,0.0,0.0,0,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Deep Learning,False,0.0,73,0.423077,52,-0.423077,-0.555601,-0.295341,22,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Docker,False,0.0,73,0.25,52,-0.25,-0.384694,-0.130415,13,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,ETL,False,0.013699,73,0.038462,52,-0.024763,-0.083359,0.030315,3,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Excel,False,0.60274,73,0.038462,52,0.564278,0.403942,0.693179,46,tăng
+drop_C,Data Analyst,AI/ML Engineer,FastAPI,False,0.0,73,0.038462,52,-0.038462,-0.096169,0.0,2,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Fine-tuning,False,0.0,73,0.096154,52,-0.096154,-0.205924,-0.017536,5,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Flask,False,0.0,73,0.038462,52,-0.038462,-0.104167,0.0,2,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,GCP,False,0.0,73,0.153846,52,-0.153846,-0.264785,-0.057103,8,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Generative AI,False,0.0,73,0.153846,52,-0.153846,-0.275,-0.052632,8,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Git,False,0.0,73,0.192308,52,-0.192308,-0.311176,-0.089259,10,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Google Sheets,False,0.027397,73,0.057692,52,-0.030295,-0.114723,0.045459,5,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Hadoop,False,0.0,73,0.038462,52,-0.038462,-0.12003,0.0,2,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Hugging Face,False,0.0,73,0.096154,52,-0.096154,-0.186083,-0.01851,5,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Java,False,0.013699,73,0.096154,52,-0.082455,-0.170251,-0.000329,6,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Kafka,False,0.0,73,0.038462,52,-0.038462,-0.095238,0.0,2,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Keras,False,0.0,73,0.076923,52,-0.076923,-0.173077,0.0,4,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Kubernetes,False,0.0,73,0.057692,52,-0.057692,-0.133333,0.0,3,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,LLM,False,0.0,73,0.269231,52,-0.269231,-0.4,-0.142857,14,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,LangChain,False,0.0,73,0.134615,52,-0.134615,-0.237308,-0.043455,7,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Linux,False,0.0,73,0.115385,52,-0.115385,-0.209333,-0.037736,6,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Looker,False,0.013699,73,0.0,52,0.013699,0.0,0.04918,1,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Looker Studio,False,0.013699,73,0.0,52,0.013699,0.0,0.048796,1,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,MLOps,False,0.0,73,0.115385,52,-0.115385,-0.222222,-0.031688,6,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,MLflow,False,0.0,73,0.019231,52,-0.019231,-0.060015,0.0,1,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Machine Learning,False,0.068493,73,0.538462,52,-0.469968,-0.621893,-0.338136,33,giảm
+drop_C,Data Analyst,AI/ML Engineer,Microservices,False,0.0,73,0.096154,52,-0.096154,-0.196429,-0.019608,5,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,MongoDB,False,0.027397,73,0.038462,52,-0.011064,-0.088722,0.048427,4,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,MySQL,False,0.027397,73,0.076923,52,-0.049526,-0.142857,0.025658,6,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,NLP,False,0.0,73,0.25,52,-0.25,-0.367374,-0.136364,13,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,NoSQL,True,0.027397,73,0.076923,52,-0.049526,-0.16336,0.040892,6,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,NumPy,False,0.027397,73,0.192308,52,-0.16491,-0.295054,-0.052856,12,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Oracle,False,0.027397,73,0.019231,52,0.008166,-0.050847,0.082269,3,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Pandas,False,0.027397,73,0.192308,52,-0.16491,-0.294224,-0.056295,12,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,PostgreSQL,False,0.041096,73,0.038462,52,0.002634,-0.080041,0.072494,5,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Power BI,False,0.452055,73,0.019231,52,0.432824,0.269358,0.580298,34,tăng
+drop_C,Data Analyst,AI/ML Engineer,Prompt Engineering,False,0.0,73,0.076923,52,-0.076923,-0.157895,-0.017536,4,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,PyTorch,False,0.0,73,0.5,52,-0.5,-0.63267,-0.357103,26,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Python,False,0.328767,73,0.75,52,-0.421233,-0.625126,-0.240638,63,giảm
+drop_C,Data Analyst,AI/ML Engineer,R,False,0.09589,73,0.038462,52,0.057429,-0.030709,0.133338,9,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,RAG,False,0.0,73,0.153846,52,-0.153846,-0.250083,-0.052632,8,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,REST API,False,0.0,73,0.153846,52,-0.153846,-0.26087,-0.053548,8,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,SQL,False,0.465753,73,0.192308,52,0.273446,0.049742,0.466614,44,tăng
+drop_C,Data Analyst,AI/ML Engineer,SQL Server,False,0.013699,73,0.019231,52,-0.005532,-0.06,0.031587,2,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Scala,False,0.0,73,0.0,52,0.0,0.0,0.0,0,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Spark,False,0.013699,73,0.038462,52,-0.024763,-0.107173,0.040554,3,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Statistics,False,0.109589,73,0.057692,52,0.051897,-0.052465,0.153231,11,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Tableau,False,0.205479,73,0.019231,52,0.186249,0.068603,0.289865,16,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,TensorFlow,False,0.0,73,0.461538,52,-0.461538,-0.596855,-0.319437,24,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,Vector Database,False,0.0,73,0.153846,52,-0.153846,-0.272727,-0.064499,8,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,dbt,False,0.027397,73,0.0,52,0.027397,0.0,0.075508,2,không đủ tin
+drop_C,Data Analyst,AI/ML Engineer,scikit-learn,False,0.0,73,0.25,52,-0.25,-0.383365,-0.12963,13,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,AI,True,0.104348,115,0.950413,121,-0.846065,-0.913899,-0.766212,127,giảm
+only_2025,Data Analyst,AI/ML Engineer,AI Agents,False,0.0,115,0.090909,121,-0.090909,-0.145173,-0.046147,11,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,AWS,False,0.052174,115,0.181818,121,-0.129644,-0.220755,-0.047165,28,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Airflow,False,0.034783,115,0.016529,121,0.018254,-0.025174,0.077418,6,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Azure,False,0.017391,115,0.157025,121,-0.139633,-0.222726,-0.073649,21,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,BigQuery,False,0.095652,115,0.008264,121,0.087388,0.028482,0.151654,12,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,C,False,0.0,115,0.066116,121,-0.066116,-0.116279,-0.025413,8,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,C++,False,0.0,115,0.231405,121,-0.231405,-0.321436,-0.153817,28,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,CI/CD,False,0.0,115,0.107438,121,-0.107438,-0.169821,-0.05356,13,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Computer Vision,False,0.0,115,0.347107,121,-0.347107,-0.43609,-0.265482,42,giảm
+only_2025,Data Analyst,AI/ML Engineer,Data Lake,False,0.008696,115,0.008264,121,0.000431,-0.02439,0.024799,2,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Data Modeling,False,0.086957,115,0.008264,121,0.078692,0.028617,0.130934,11,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Data Warehouse,False,0.156522,115,0.008264,121,0.148257,0.075548,0.230111,19,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Databricks,False,0.0,115,0.008264,121,-0.008264,-0.027279,0.0,1,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Deep Learning,False,0.008696,115,0.644628,121,-0.635932,-0.721739,-0.549112,79,giảm
+only_2025,Data Analyst,AI/ML Engineer,Docker,False,0.0,115,0.280992,121,-0.280992,-0.366094,-0.201613,34,giảm
+only_2025,Data Analyst,AI/ML Engineer,ETL,False,0.069565,115,0.016529,121,0.053036,-0.001522,0.12404,10,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Excel,False,0.643478,115,0.016529,121,0.626949,0.519036,0.723779,76,tăng
+only_2025,Data Analyst,AI/ML Engineer,FastAPI,False,0.0,115,0.07438,121,-0.07438,-0.122957,-0.030286,9,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Fine-tuning,False,0.0,115,0.157025,121,-0.157025,-0.238462,-0.090909,19,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Flask,False,0.0,115,0.049587,121,-0.049587,-0.092311,-0.015379,6,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,GCP,False,0.017391,115,0.165289,121,-0.147898,-0.223947,-0.079378,22,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Generative AI,False,0.0,115,0.214876,121,-0.214876,-0.299089,-0.141588,26,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Git,False,0.008696,115,0.214876,121,-0.20618,-0.285316,-0.124715,27,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Google Sheets,False,0.052174,115,0.033058,121,0.019116,-0.030845,0.076272,10,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Hadoop,False,0.026087,115,0.016529,121,0.009558,-0.034203,0.053032,5,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Hugging Face,False,0.0,115,0.132231,121,-0.132231,-0.193564,-0.072056,16,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Java,False,0.0,115,0.198347,121,-0.198347,-0.276209,-0.13221,24,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Kafka,False,0.0,115,0.041322,121,-0.041322,-0.08,-0.007937,5,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Keras,False,0.0,115,0.123967,121,-0.123967,-0.189394,-0.061947,15,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Kubernetes,False,0.0,115,0.140496,121,-0.140496,-0.213118,-0.082554,17,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,LLM,False,0.008696,115,0.446281,121,-0.437585,-0.539363,-0.347653,55,giảm
+only_2025,Data Analyst,AI/ML Engineer,LangChain,False,0.0,115,0.132231,121,-0.132231,-0.198284,-0.074051,16,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Linux,False,0.008696,115,0.07438,121,-0.065685,-0.118997,-0.020343,10,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Looker,False,0.069565,115,0.008264,121,0.061301,0.009173,0.12595,9,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Looker Studio,False,0.069565,115,0.0,121,0.069565,0.02827,0.120402,8,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,MLOps,False,0.0,115,0.173554,121,-0.173554,-0.252668,-0.10524,21,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,MLflow,False,0.0,115,0.033058,121,-0.033058,-0.068391,-0.007808,4,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Machine Learning,False,0.113043,115,0.760331,121,-0.647287,-0.751063,-0.552674,105,giảm
+only_2025,Data Analyst,AI/ML Engineer,Microservices,False,0.0,115,0.082645,121,-0.082645,-0.137955,-0.03702,10,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,MongoDB,False,0.008696,115,0.041322,121,-0.032627,-0.075476,0.004685,6,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,MySQL,False,0.078261,115,0.066116,121,0.012145,-0.068483,0.087072,17,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,NLP,False,0.0,115,0.454545,121,-0.454545,-0.541294,-0.366858,55,giảm
+only_2025,Data Analyst,AI/ML Engineer,NoSQL,True,0.043478,115,0.066116,121,-0.022637,-0.086614,0.041752,13,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,NumPy,False,0.017391,115,0.132231,121,-0.11484,-0.185951,-0.047502,18,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Oracle,False,0.06087,115,0.008264,121,0.052605,0.002091,0.120912,8,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Pandas,False,0.017391,115,0.140496,121,-0.123105,-0.199866,-0.056331,19,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,PostgreSQL,False,0.069565,115,0.057851,121,0.011714,-0.061052,0.088236,15,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Power BI,False,0.556522,115,0.024793,121,0.531728,0.41303,0.638197,67,tăng
+only_2025,Data Analyst,AI/ML Engineer,Prompt Engineering,False,0.0,115,0.099174,121,-0.099174,-0.157081,-0.05,12,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,PyTorch,False,0.008696,115,0.603306,121,-0.59461,-0.679152,-0.507075,74,giảm
+only_2025,Data Analyst,AI/ML Engineer,Python,False,0.443478,115,0.867769,121,-0.42429,-0.548408,-0.31137,156,giảm
+only_2025,Data Analyst,AI/ML Engineer,R,False,0.191304,115,0.049587,121,0.141718,0.066566,0.22082,28,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,RAG,False,0.0,115,0.173554,121,-0.173554,-0.245769,-0.103175,21,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,REST API,False,0.0,115,0.090909,121,-0.090909,-0.154583,-0.039585,11,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,SQL,False,0.652174,115,0.173554,121,0.47862,0.340008,0.599324,96,tăng
+only_2025,Data Analyst,AI/ML Engineer,SQL Server,False,0.069565,115,0.033058,121,0.036507,-0.023049,0.105706,12,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Scala,False,0.0,115,0.016529,121,-0.016529,-0.044643,0.0,2,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Spark,False,0.026087,115,0.033058,121,-0.006971,-0.060165,0.038801,7,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Statistics,False,0.173913,115,0.07438,121,0.099533,0.016429,0.184319,29,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,Tableau,False,0.33913,115,0.024793,121,0.314337,0.215883,0.414401,42,tăng
+only_2025,Data Analyst,AI/ML Engineer,TensorFlow,False,0.008696,115,0.586777,121,-0.578081,-0.663935,-0.490467,72,giảm
+only_2025,Data Analyst,AI/ML Engineer,Vector Database,False,0.0,115,0.132231,121,-0.132231,-0.202153,-0.071415,16,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,dbt,False,0.043478,115,0.0,121,0.043478,0.007811,0.093777,5,không đủ tin
+only_2025,Data Analyst,AI/ML Engineer,scikit-learn,False,0.0,115,0.297521,121,-0.297521,-0.38598,-0.217742,36,giảm
+only_2025,Data Analyst,Data Engineer,AI,True,0.104348,115,0.171875,64,-0.067527,-0.186783,0.042079,23,không đủ tin
+only_2025,Data Analyst,Data Engineer,AI Agents,False,0.0,115,0.015625,64,-0.015625,-0.054571,0.0,1,không đủ tin
+only_2025,Data Analyst,Data Engineer,AWS,False,0.052174,115,0.4375,64,-0.385326,-0.542018,-0.258505,34,giảm
+only_2025,Data Analyst,Data Engineer,Airflow,False,0.034783,115,0.328125,64,-0.293342,-0.421064,-0.158903,25,không đủ tin
+only_2025,Data Analyst,Data Engineer,Azure,False,0.017391,115,0.375,64,-0.357609,-0.500015,-0.238392,26,không đủ tin
+only_2025,Data Analyst,Data Engineer,BigQuery,False,0.095652,115,0.171875,64,-0.076223,-0.201169,0.034494,22,không đủ tin
+only_2025,Data Analyst,Data Engineer,C,False,0.0,115,0.0,64,0.0,0.0,0.0,0,không đủ tin
+only_2025,Data Analyst,Data Engineer,C++,False,0.0,115,0.03125,64,-0.03125,-0.083333,0.0,2,không đủ tin
+only_2025,Data Analyst,Data Engineer,CI/CD,False,0.0,115,0.046875,64,-0.046875,-0.111111,0.0,3,không đủ tin
+only_2025,Data Analyst,Data Engineer,Computer Vision,False,0.0,115,0.0,64,0.0,0.0,0.0,0,không đủ tin
+only_2025,Data Analyst,Data Engineer,Data Lake,False,0.008696,115,0.265625,64,-0.256929,-0.400088,-0.141137,18,không đủ tin
+only_2025,Data Analyst,Data Engineer,Data Modeling,False,0.086957,115,0.34375,64,-0.256793,-0.379553,-0.124902,32,giảm
+only_2025,Data Analyst,Data Engineer,Data Warehouse,False,0.156522,115,0.65625,64,-0.499728,-0.630089,-0.364635,60,giảm
+only_2025,Data Analyst,Data Engineer,Databricks,False,0.0,115,0.046875,64,-0.046875,-0.125,0.0,3,không đủ tin
+only_2025,Data Analyst,Data Engineer,Deep Learning,False,0.008696,115,0.015625,64,-0.006929,-0.050029,0.022901,2,không đủ tin
+only_2025,Data Analyst,Data Engineer,Docker,False,0.0,115,0.109375,64,-0.109375,-0.19404,-0.034454,7,không đủ tin
+only_2025,Data Analyst,Data Engineer,ETL,False,0.069565,115,0.78125,64,-0.711685,-0.840162,-0.590019,58,giảm
+only_2025,Data Analyst,Data Engineer,Excel,False,0.643478,115,0.03125,64,0.612228,0.486123,0.722003,76,tăng
+only_2025,Data Analyst,Data Engineer,FastAPI,False,0.0,115,0.03125,64,-0.03125,-0.080645,0.0,2,không đủ tin
+only_2025,Data Analyst,Data Engineer,Fine-tuning,False,0.0,115,0.03125,64,-0.03125,-0.105263,0.0,2,không đủ tin
+only_2025,Data Analyst,Data Engineer,Flask,False,0.0,115,0.015625,64,-0.015625,-0.054545,0.0,1,không đủ tin
+only_2025,Data Analyst,Data Engineer,GCP,False,0.017391,115,0.375,64,-0.357609,-0.49574,-0.249763,26,không đủ tin
+only_2025,Data Analyst,Data Engineer,Generative AI,False,0.0,115,0.0,64,0.0,0.0,0.0,0,không đủ tin
+only_2025,Data Analyst,Data Engineer,Git,False,0.008696,115,0.09375,64,-0.085054,-0.167412,-0.026328,7,không đủ tin
+only_2025,Data Analyst,Data Engineer,Google Sheets,False,0.052174,115,0.015625,64,0.036549,-0.014248,0.091856,7,không đủ tin
+only_2025,Data Analyst,Data Engineer,Hadoop,False,0.026087,115,0.515625,64,-0.489538,-0.62298,-0.36537,36,giảm
+only_2025,Data Analyst,Data Engineer,Hugging Face,False,0.0,115,0.0,64,0.0,0.0,0.0,0,không đủ tin
+only_2025,Data Analyst,Data Engineer,Java,False,0.0,115,0.5,64,-0.5,-0.636364,-0.37253,32,giảm
+only_2025,Data Analyst,Data Engineer,Kafka,False,0.0,115,0.21875,64,-0.21875,-0.328483,-0.111111,14,không đủ tin
+only_2025,Data Analyst,Data Engineer,Keras,False,0.0,115,0.0,64,0.0,0.0,0.0,0,không đủ tin
+only_2025,Data Analyst,Data Engineer,Kubernetes,False,0.0,115,0.09375,64,-0.09375,-0.174603,-0.020388,6,không đủ tin
+only_2025,Data Analyst,Data Engineer,LLM,False,0.008696,115,0.0,64,0.008696,0.0,0.030936,1,không đủ tin
+only_2025,Data Analyst,Data Engineer,LangChain,False,0.0,115,0.015625,64,-0.015625,-0.054571,0.0,1,không đủ tin
+only_2025,Data Analyst,Data Engineer,Linux,False,0.008696,115,0.0625,64,-0.053804,-0.122731,0.010104,5,không đủ tin
+only_2025,Data Analyst,Data Engineer,Looker,False,0.069565,115,0.03125,64,0.038315,-0.035677,0.110015,10,không đủ tin
+only_2025,Data Analyst,Data Engineer,Looker Studio,False,0.069565,115,0.015625,64,0.05394,-0.001126,0.108915,9,không đủ tin
+only_2025,Data Analyst,Data Engineer,MLOps,False,0.0,115,0.0625,64,-0.0625,-0.131586,0.0,4,không đủ tin
+only_2025,Data Analyst,Data Engineer,MLflow,False,0.0,115,0.015625,64,-0.015625,-0.054571,0.0,1,không đủ tin
+only_2025,Data Analyst,Data Engineer,Machine Learning,False,0.113043,115,0.234375,64,-0.121332,-0.257207,0.013155,28,không đủ tin
+only_2025,Data Analyst,Data Engineer,Microservices,False,0.0,115,0.046875,64,-0.046875,-0.109921,0.0,3,không đủ tin
+only_2025,Data Analyst,Data Engineer,MongoDB,False,0.008696,115,0.234375,64,-0.225679,-0.33116,-0.120329,16,không đủ tin
+only_2025,Data Analyst,Data Engineer,MySQL,False,0.078261,115,0.265625,64,-0.187364,-0.311085,-0.071265,26,không đủ tin
+only_2025,Data Analyst,Data Engineer,NLP,False,0.0,115,0.015625,64,-0.015625,-0.054571,0.0,1,không đủ tin
+only_2025,Data Analyst,Data Engineer,NoSQL,True,0.043478,115,0.296875,64,-0.253397,-0.388811,-0.139973,24,không đủ tin
+only_2025,Data Analyst,Data Engineer,NumPy,False,0.017391,115,0.03125,64,-0.013859,-0.071043,0.030309,4,không đủ tin
+only_2025,Data Analyst,Data Engineer,Oracle,False,0.06087,115,0.265625,64,-0.204755,-0.337627,-0.063707,24,không đủ tin
+only_2025,Data Analyst,Data Engineer,Pandas,False,0.017391,115,0.046875,64,-0.029484,-0.098384,0.020844,5,không đủ tin
+only_2025,Data Analyst,Data Engineer,PostgreSQL,False,0.069565,115,0.3125,64,-0.242935,-0.400385,-0.109684,28,không đủ tin
+only_2025,Data Analyst,Data Engineer,Power BI,False,0.556522,115,0.296875,64,0.259647,0.107273,0.410224,83,tăng
+only_2025,Data Analyst,Data Engineer,Prompt Engineering,False,0.0,115,0.015625,64,-0.015625,-0.055575,0.0,1,không đủ tin
+only_2025,Data Analyst,Data Engineer,PyTorch,False,0.008696,115,0.015625,64,-0.006929,-0.047415,0.025036,2,không đủ tin
+only_2025,Data Analyst,Data Engineer,Python,False,0.443478,115,0.8125,64,-0.369022,-0.50786,-0.215434,103,giảm
+only_2025,Data Analyst,Data Engineer,R,False,0.191304,115,0.09375,64,0.097554,-0.023297,0.207537,28,không đủ tin
+only_2025,Data Analyst,Data Engineer,RAG,False,0.0,115,0.0,64,0.0,0.0,0.0,0,không đủ tin
+only_2025,Data Analyst,Data Engineer,REST API,False,0.0,115,0.046875,64,-0.046875,-0.102041,0.0,3,không đủ tin
+only_2025,Data Analyst,Data Engineer,SQL,False,0.652174,115,0.921875,64,-0.269701,-0.391404,-0.162622,134,giảm
+only_2025,Data Analyst,Data Engineer,SQL Server,False,0.069565,115,0.21875,64,-0.149185,-0.269505,-0.024979,22,không đủ tin
+only_2025,Data Analyst,Data Engineer,Scala,False,0.0,115,0.296875,64,-0.296875,-0.412714,-0.181781,19,không đủ tin
+only_2025,Data Analyst,Data Engineer,Spark,False,0.026087,115,0.625,64,-0.598913,-0.725095,-0.472865,43,giảm
+only_2025,Data Analyst,Data Engineer,Statistics,False,0.173913,115,0.015625,64,0.158288,0.090545,0.23141,21,không đủ tin
+only_2025,Data Analyst,Data Engineer,Tableau,False,0.33913,115,0.125,64,0.21413,0.066407,0.348655,47,tăng
+only_2025,Data Analyst,Data Engineer,TensorFlow,False,0.008696,115,0.015625,64,-0.006929,-0.047415,0.025036,2,không đủ tin
+only_2025,Data Analyst,Data Engineer,Vector Database,False,0.0,115,0.015625,64,-0.015625,-0.054571,0.0,1,không đủ tin
+only_2025,Data Analyst,Data Engineer,dbt,False,0.043478,115,0.140625,64,-0.097147,-0.201926,-0.015275,14,không đủ tin
+only_2025,Data Analyst,Data Engineer,scikit-learn,False,0.0,115,0.0,64,0.0,0.0,0.0,0,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,AI,True,0.950413,121,0.171875,64,0.778538,0.67105,0.875669,126,tăng
+only_2025,AI/ML Engineer,Data Engineer,AI Agents,False,0.090909,121,0.015625,64,0.075284,0.016376,0.132756,12,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,AWS,False,0.181818,121,0.4375,64,-0.255682,-0.40697,-0.114904,50,giảm
+only_2025,AI/ML Engineer,Data Engineer,Airflow,False,0.016529,121,0.328125,64,-0.311596,-0.43762,-0.181635,23,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Azure,False,0.157025,121,0.375,64,-0.217975,-0.358398,-0.081013,43,giảm
+only_2025,AI/ML Engineer,Data Engineer,BigQuery,False,0.008264,121,0.171875,64,-0.163611,-0.277093,-0.064412,12,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,C,False,0.066116,121,0.0,64,0.066116,0.025413,0.116279,8,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,C++,False,0.231405,121,0.03125,64,0.200155,0.107769,0.297373,30,tăng
+only_2025,AI/ML Engineer,Data Engineer,CI/CD,False,0.107438,121,0.046875,64,0.060563,-0.018708,0.138707,16,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Computer Vision,False,0.347107,121,0.0,64,0.347107,0.265482,0.43609,42,tăng
+only_2025,AI/ML Engineer,Data Engineer,Data Lake,False,0.008264,121,0.265625,64,-0.257361,-0.394971,-0.143842,18,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Data Modeling,False,0.008264,121,0.34375,64,-0.335486,-0.463037,-0.216165,23,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Data Warehouse,False,0.008264,121,0.65625,64,-0.647986,-0.767975,-0.526316,43,giảm
+only_2025,AI/ML Engineer,Data Engineer,Databricks,False,0.008264,121,0.046875,64,-0.038611,-0.118995,0.016953,4,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Deep Learning,False,0.644628,121,0.015625,64,0.629003,0.537797,0.721739,79,tăng
+only_2025,AI/ML Engineer,Data Engineer,Docker,False,0.280992,121,0.109375,64,0.171617,0.05999,0.296736,41,tăng
+only_2025,AI/ML Engineer,Data Engineer,ETL,False,0.016529,121,0.78125,64,-0.764721,-0.892241,-0.629693,52,giảm
+only_2025,AI/ML Engineer,Data Engineer,Excel,False,0.016529,121,0.03125,64,-0.014721,-0.093754,0.033621,4,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,FastAPI,False,0.07438,121,0.03125,64,0.04313,-0.019558,0.104585,11,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Fine-tuning,False,0.157025,121,0.03125,64,0.125775,0.026808,0.220008,21,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Flask,False,0.049587,121,0.015625,64,0.033962,-0.020109,0.084619,7,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,GCP,False,0.165289,121,0.375,64,-0.209711,-0.353063,-0.078074,44,giảm
+only_2025,AI/ML Engineer,Data Engineer,Generative AI,False,0.214876,121,0.0,64,0.214876,0.141588,0.299089,26,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Git,False,0.214876,121,0.09375,64,0.121126,0.01651,0.218678,32,tăng
+only_2025,AI/ML Engineer,Data Engineer,Google Sheets,False,0.033058,121,0.015625,64,0.017433,-0.030777,0.059335,5,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Hadoop,False,0.016529,121,0.515625,64,-0.499096,-0.631579,-0.377239,35,giảm
+only_2025,AI/ML Engineer,Data Engineer,Hugging Face,False,0.132231,121,0.0,64,0.132231,0.072056,0.193564,16,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Java,False,0.198347,121,0.5,64,-0.301653,-0.451093,-0.158134,56,giảm
+only_2025,AI/ML Engineer,Data Engineer,Kafka,False,0.041322,121,0.21875,64,-0.177428,-0.295091,-0.060309,19,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Keras,False,0.123967,121,0.0,64,0.123967,0.061947,0.189394,15,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Kubernetes,False,0.140496,121,0.09375,64,0.046746,-0.049173,0.149135,23,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,LLM,False,0.446281,121,0.0,64,0.446281,0.357129,0.546232,54,tăng
+only_2025,AI/ML Engineer,Data Engineer,LangChain,False,0.132231,121,0.015625,64,0.116606,0.050901,0.192676,17,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Linux,False,0.07438,121,0.0625,64,0.01188,-0.061619,0.09032,13,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Looker,False,0.008264,121,0.03125,64,-0.022986,-0.076936,0.016532,3,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Looker Studio,False,0.0,121,0.015625,64,-0.015625,-0.05,0.0,1,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,MLOps,False,0.173554,121,0.0625,64,0.111054,0.01044,0.209163,25,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,MLflow,False,0.033058,121,0.015625,64,0.017433,-0.027623,0.060932,5,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Machine Learning,False,0.760331,121,0.234375,64,0.525956,0.367835,0.687879,107,tăng
+only_2025,AI/ML Engineer,Data Engineer,Microservices,False,0.082645,121,0.046875,64,0.03577,-0.048078,0.119762,13,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,MongoDB,False,0.041322,121,0.234375,64,-0.193053,-0.30713,-0.084333,20,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,MySQL,False,0.066116,121,0.265625,64,-0.199509,-0.323005,-0.085243,25,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,NLP,False,0.454545,121,0.015625,64,0.43892,0.342802,0.529442,56,tăng
+only_2025,AI/ML Engineer,Data Engineer,NoSQL,True,0.066116,121,0.296875,64,-0.230759,-0.361616,-0.10981,27,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,NumPy,False,0.132231,121,0.03125,64,0.100981,0.024774,0.174956,18,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Oracle,False,0.008264,121,0.265625,64,-0.257361,-0.380117,-0.128194,18,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Pandas,False,0.140496,121,0.046875,64,0.093621,0.01421,0.169484,20,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,PostgreSQL,False,0.057851,121,0.3125,64,-0.254649,-0.405958,-0.120128,27,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Power BI,False,0.024793,121,0.296875,64,-0.272082,-0.392858,-0.158269,22,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Prompt Engineering,False,0.099174,121,0.015625,64,0.083549,0.02387,0.145394,13,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,PyTorch,False,0.603306,121,0.015625,64,0.587681,0.495405,0.678328,74,tăng
+only_2025,AI/ML Engineer,Data Engineer,Python,False,0.867769,121,0.8125,64,0.055269,-0.058397,0.18785,157,chưa đủ bằng chứng
+only_2025,AI/ML Engineer,Data Engineer,R,False,0.049587,121,0.09375,64,-0.044163,-0.143001,0.04375,12,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,RAG,False,0.173554,121,0.0,64,0.173554,0.103175,0.245769,21,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,REST API,False,0.090909,121,0.046875,64,0.044034,-0.032529,0.122142,14,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,SQL,False,0.173554,121,0.921875,64,-0.748321,-0.83705,-0.639833,80,giảm
+only_2025,AI/ML Engineer,Data Engineer,SQL Server,False,0.033058,121,0.21875,64,-0.185692,-0.300614,-0.076553,18,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Scala,False,0.016529,121,0.296875,64,-0.280346,-0.404447,-0.159777,21,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Spark,False,0.033058,121,0.625,64,-0.591942,-0.723771,-0.47119,44,giảm
+only_2025,AI/ML Engineer,Data Engineer,Statistics,False,0.07438,121,0.015625,64,0.058755,0.001951,0.117669,10,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,Tableau,False,0.024793,121,0.125,64,-0.100207,-0.208239,-0.010496,11,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,TensorFlow,False,0.586777,121,0.015625,64,0.571152,0.478719,0.660625,72,tăng
+only_2025,AI/ML Engineer,Data Engineer,Vector Database,False,0.132231,121,0.015625,64,0.116606,0.049234,0.194696,17,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,dbt,False,0.0,121,0.140625,64,-0.140625,-0.246169,-0.059701,9,không đủ tin
+only_2025,AI/ML Engineer,Data Engineer,scikit-learn,False,0.297521,121,0.0,64,0.297521,0.217742,0.38598,36,tăng
+only_2026,Data Analyst,AI/ML Engineer,AI,True,0.162011,179,0.954286,175,-0.792275,-0.855557,-0.725651,196,giảm
+only_2026,Data Analyst,AI/ML Engineer,AI Agents,False,0.0,179,0.274286,175,-0.274286,-0.354339,-0.187909,48,giảm
+only_2026,Data Analyst,AI/ML Engineer,AWS,False,0.055866,179,0.188571,175,-0.132706,-0.216526,-0.053366,43,giảm
+only_2026,Data Analyst,AI/ML Engineer,Airflow,False,0.022346,179,0.011429,175,0.010918,-0.015475,0.03945,6,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,Azure,False,0.039106,179,0.171429,175,-0.132322,-0.215031,-0.060782,37,giảm
+only_2026,Data Analyst,AI/ML Engineer,BigQuery,False,0.050279,179,0.022857,175,0.027422,-0.016435,0.070685,13,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,C,False,0.005587,179,0.222857,175,-0.217271,-0.355792,-0.069187,40,giảm
+only_2026,Data Analyst,AI/ML Engineer,C++,False,0.011173,179,0.262857,175,-0.251684,-0.376797,-0.118497,48,giảm
+only_2026,Data Analyst,AI/ML Engineer,CI/CD,False,0.0,179,0.131429,175,-0.131429,-0.194331,-0.080738,23,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,Computer Vision,False,0.0,179,0.388571,175,-0.388571,-0.509329,-0.279452,68,giảm
+only_2026,Data Analyst,AI/ML Engineer,Data Lake,False,0.03352,179,0.0,175,0.03352,0.005882,0.06746,6,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,Data Modeling,False,0.150838,179,0.005714,175,0.145124,0.091494,0.203858,28,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,Data Warehouse,False,0.234637,179,0.017143,175,0.217494,0.145968,0.29039,45,tăng
+only_2026,Data Analyst,AI/ML Engineer,Databricks,False,0.027933,179,0.017143,175,0.01079,-0.024495,0.046659,8,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,Deep Learning,False,0.044693,179,0.474286,175,-0.429593,-0.540019,-0.320232,91,giảm
+only_2026,Data Analyst,AI/ML Engineer,Docker,False,0.03352,179,0.428571,175,-0.395052,-0.513292,-0.260135,81,giảm
+only_2026,Data Analyst,AI/ML Engineer,ETL,False,0.134078,179,0.017143,175,0.116935,0.062623,0.175973,27,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,Excel,False,0.480447,179,0.022857,175,0.45759,0.372783,0.534052,90,tăng
+only_2026,Data Analyst,AI/ML Engineer,FastAPI,False,0.0,179,0.188571,175,-0.188571,-0.306982,-0.087203,33,giảm
+only_2026,Data Analyst,AI/ML Engineer,Fine-tuning,False,0.0,179,0.291429,175,-0.291429,-0.407634,-0.186564,51,giảm
+only_2026,Data Analyst,AI/ML Engineer,Flask,False,0.0,179,0.154286,175,-0.154286,-0.275745,-0.048776,27,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,GCP,False,0.01676,179,0.142857,175,-0.126097,-0.194296,-0.065682,28,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,Generative AI,False,0.005587,179,0.194286,175,-0.188699,-0.27592,-0.113944,35,giảm
+only_2026,Data Analyst,AI/ML Engineer,Git,False,0.027933,179,0.302857,175,-0.274924,-0.405945,-0.13061,58,giảm
+only_2026,Data Analyst,AI/ML Engineer,Google Sheets,False,0.106145,179,0.017143,175,0.089002,0.037491,0.145277,22,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,Hadoop,False,0.011173,179,0.022857,175,-0.011684,-0.056548,0.019886,6,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,Hugging Face,False,0.0,179,0.12,175,-0.12,-0.183209,-0.061607,21,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,Java,False,0.011173,179,0.108571,175,-0.097398,-0.154758,-0.048361,21,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,Kafka,False,0.005587,179,0.08,175,-0.074413,-0.192535,0.002174,15,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,Keras,False,0.0,179,0.137143,175,-0.137143,-0.25237,-0.051278,24,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,Kubernetes,False,0.005587,179,0.085714,175,-0.080128,-0.131948,-0.036399,16,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,LLM,False,0.005587,179,0.48,175,-0.474413,-0.587928,-0.356881,85,giảm
+only_2026,Data Analyst,AI/ML Engineer,LangChain,False,0.0,179,0.205714,175,-0.205714,-0.283251,-0.134608,36,giảm
+only_2026,Data Analyst,AI/ML Engineer,Linux,False,0.011173,179,0.074286,175,-0.063113,-0.112484,-0.022382,15,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,Looker,False,0.083799,179,0.0,175,0.083799,0.044576,0.131324,15,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,Looker Studio,False,0.150838,179,0.011429,175,0.139409,0.081537,0.199293,29,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,MLOps,False,0.011173,179,0.262857,175,-0.251684,-0.375692,-0.135096,48,giảm
+only_2026,Data Analyst,AI/ML Engineer,MLflow,False,0.01676,179,0.154286,175,-0.137526,-0.262385,-0.024193,30,giảm
+only_2026,Data Analyst,AI/ML Engineer,Machine Learning,False,0.162011,179,0.668571,175,-0.50656,-0.61912,-0.386304,146,giảm
+only_2026,Data Analyst,AI/ML Engineer,Microservices,False,0.0,179,0.217143,175,-0.217143,-0.351074,-0.105218,38,giảm
+only_2026,Data Analyst,AI/ML Engineer,MongoDB,False,0.022346,179,0.028571,175,-0.006225,-0.039028,0.027179,9,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,MySQL,False,0.039106,179,0.114286,175,-0.07518,-0.196325,0.02249,27,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,NLP,False,0.0,179,0.405714,175,-0.405714,-0.526063,-0.275825,71,giảm
+only_2026,Data Analyst,AI/ML Engineer,NoSQL,True,0.005587,179,0.08,175,-0.074413,-0.129264,-0.025714,15,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,NumPy,False,0.072626,179,0.068571,175,0.004054,-0.057931,0.0617,25,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,Oracle,False,0.128492,179,0.011429,175,0.117063,0.044969,0.192852,25,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,Pandas,False,0.100559,179,0.068571,175,0.031987,-0.036972,0.095837,30,chưa đủ bằng chứng
+only_2026,Data Analyst,AI/ML Engineer,PostgreSQL,False,0.044693,179,0.12,175,-0.075307,-0.197059,0.017082,29,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,Power BI,False,0.608939,179,0.017143,175,0.591796,0.509863,0.677198,112,tăng
+only_2026,Data Analyst,AI/ML Engineer,Prompt Engineering,False,0.0,179,0.182857,175,-0.182857,-0.243111,-0.121787,32,giảm
+only_2026,Data Analyst,AI/ML Engineer,PyTorch,False,0.01676,179,0.548571,175,-0.531812,-0.635829,-0.410602,99,giảm
+only_2026,Data Analyst,AI/ML Engineer,Python,False,0.435754,179,0.834286,175,-0.398532,-0.510185,-0.291055,224,giảm
+only_2026,Data Analyst,AI/ML Engineer,R,False,0.156425,179,0.022857,175,0.133567,0.07221,0.195136,32,tăng
+only_2026,Data Analyst,AI/ML Engineer,RAG,False,0.0,179,0.297143,175,-0.297143,-0.389545,-0.213437,52,giảm
+only_2026,Data Analyst,AI/ML Engineer,REST API,False,0.011173,179,0.217143,175,-0.20597,-0.326456,-0.095236,40,giảm
+only_2026,Data Analyst,AI/ML Engineer,SQL,False,0.664804,179,0.114286,175,0.550519,0.450629,0.642762,139,tăng
+only_2026,Data Analyst,AI/ML Engineer,SQL Server,False,0.106145,179,0.022857,175,0.083288,0.021928,0.14104,23,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,Scala,False,0.005587,179,0.005714,175,-0.000128,-0.017444,0.016575,2,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,Spark,False,0.03352,179,0.034286,175,-0.000766,-0.043454,0.042171,12,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,Statistics,False,0.22905,179,0.062857,175,0.166193,0.097935,0.24226,52,tăng
+only_2026,Data Analyst,AI/ML Engineer,Tableau,False,0.435754,179,0.011429,175,0.424326,0.335418,0.507422,80,tăng
+only_2026,Data Analyst,AI/ML Engineer,TensorFlow,False,0.01676,179,0.525714,175,-0.508955,-0.618191,-0.378563,95,giảm
+only_2026,Data Analyst,AI/ML Engineer,Vector Database,False,0.0,179,0.177143,175,-0.177143,-0.251684,-0.113633,31,giảm
+only_2026,Data Analyst,AI/ML Engineer,dbt,False,0.011173,179,0.0,175,0.011173,0.0,0.028575,2,không đủ tin
+only_2026,Data Analyst,AI/ML Engineer,scikit-learn,False,0.039106,179,0.142857,175,-0.103751,-0.177533,-0.032679,32,giảm
+only_2026,Data Analyst,Data Engineer,AI,True,0.162011,179,0.393939,66,-0.231928,-0.401148,-0.068438,55,giảm
+only_2026,Data Analyst,Data Engineer,AI Agents,False,0.0,179,0.090909,66,-0.090909,-0.169245,-0.017234,6,không đủ tin
+only_2026,Data Analyst,Data Engineer,AWS,False,0.055866,179,0.454545,66,-0.39868,-0.528029,-0.278083,40,giảm
+only_2026,Data Analyst,Data Engineer,Airflow,False,0.022346,179,0.333333,66,-0.310987,-0.447293,-0.177955,26,không đủ tin
+only_2026,Data Analyst,Data Engineer,Azure,False,0.039106,179,0.424242,66,-0.385136,-0.518927,-0.252109,35,giảm
+only_2026,Data Analyst,Data Engineer,BigQuery,False,0.050279,179,0.272727,66,-0.222448,-0.343447,-0.105866,27,không đủ tin
+only_2026,Data Analyst,Data Engineer,C,False,0.005587,179,0.030303,66,-0.024716,-0.078786,0.010418,3,không đủ tin
+only_2026,Data Analyst,Data Engineer,C++,False,0.011173,179,0.0,66,0.011173,0.0,0.02907,2,không đủ tin
+only_2026,Data Analyst,Data Engineer,CI/CD,False,0.0,179,0.257576,66,-0.257576,-0.380024,-0.148121,17,không đủ tin
+only_2026,Data Analyst,Data Engineer,Computer Vision,False,0.0,179,0.0,66,0.0,0.0,0.0,0,không đủ tin
+only_2026,Data Analyst,Data Engineer,Data Lake,False,0.03352,179,0.454545,66,-0.421026,-0.572557,-0.264565,36,giảm
+only_2026,Data Analyst,Data Engineer,Data Modeling,False,0.150838,179,0.484848,66,-0.33401,-0.478487,-0.189367,59,giảm
+only_2026,Data Analyst,Data Engineer,Data Warehouse,False,0.234637,179,0.545455,66,-0.310818,-0.473295,-0.126755,78,giảm
+only_2026,Data Analyst,Data Engineer,Databricks,False,0.027933,179,0.19697,66,-0.169037,-0.28288,-0.061296,18,không đủ tin
+only_2026,Data Analyst,Data Engineer,Deep Learning,False,0.044693,179,0.030303,66,0.01439,-0.039359,0.063891,10,không đủ tin
+only_2026,Data Analyst,Data Engineer,Docker,False,0.03352,179,0.136364,66,-0.102844,-0.218997,-0.018548,15,không đủ tin
+only_2026,Data Analyst,Data Engineer,ETL,False,0.134078,179,0.606061,66,-0.471982,-0.597605,-0.33109,64,giảm
+only_2026,Data Analyst,Data Engineer,Excel,False,0.480447,179,0.030303,66,0.450144,0.357505,0.535372,88,tăng
+only_2026,Data Analyst,Data Engineer,FastAPI,False,0.0,179,0.0,66,0.0,0.0,0.0,0,không đủ tin
+only_2026,Data Analyst,Data Engineer,Fine-tuning,False,0.0,179,0.0,66,0.0,0.0,0.0,0,không đủ tin
+only_2026,Data Analyst,Data Engineer,Flask,False,0.0,179,0.0,66,0.0,0.0,0.0,0,không đủ tin
+only_2026,Data Analyst,Data Engineer,GCP,False,0.01676,179,0.348485,66,-0.331725,-0.464562,-0.217624,26,không đủ tin
+only_2026,Data Analyst,Data Engineer,Generative AI,False,0.005587,179,0.0,66,0.005587,0.0,0.018405,1,không đủ tin
+only_2026,Data Analyst,Data Engineer,Git,False,0.027933,179,0.181818,66,-0.153885,-0.275948,-0.051389,17,không đủ tin
+only_2026,Data Analyst,Data Engineer,Google Sheets,False,0.106145,179,0.0,66,0.106145,0.058195,0.16,19,không đủ tin
+only_2026,Data Analyst,Data Engineer,Hadoop,False,0.011173,179,0.242424,66,-0.231251,-0.372663,-0.121108,18,không đủ tin
+only_2026,Data Analyst,Data Engineer,Hugging Face,False,0.0,179,0.0,66,0.0,0.0,0.0,0,không đủ tin
+only_2026,Data Analyst,Data Engineer,Java,False,0.011173,179,0.19697,66,-0.185797,-0.301887,-0.07779,15,không đủ tin
+only_2026,Data Analyst,Data Engineer,Kafka,False,0.005587,179,0.363636,66,-0.35805,-0.500023,-0.244285,25,không đủ tin
+only_2026,Data Analyst,Data Engineer,Keras,False,0.0,179,0.015152,66,-0.015152,-0.052649,0.0,1,không đủ tin
+only_2026,Data Analyst,Data Engineer,Kubernetes,False,0.005587,179,0.090909,66,-0.085322,-0.168862,-0.028517,7,không đủ tin
+only_2026,Data Analyst,Data Engineer,LLM,False,0.005587,179,0.015152,66,-0.009565,-0.048141,0.016396,2,không đủ tin
+only_2026,Data Analyst,Data Engineer,LangChain,False,0.0,179,0.0,66,0.0,0.0,0.0,0,không đủ tin
+only_2026,Data Analyst,Data Engineer,Linux,False,0.011173,179,0.045455,66,-0.034281,-0.093804,0.014474,5,không đủ tin
+only_2026,Data Analyst,Data Engineer,Looker,False,0.083799,179,0.015152,66,0.068647,0.012432,0.121553,16,không đủ tin
+only_2026,Data Analyst,Data Engineer,Looker Studio,False,0.150838,179,0.030303,66,0.120535,0.051929,0.188457,29,không đủ tin
+only_2026,Data Analyst,Data Engineer,MLOps,False,0.011173,179,0.030303,66,-0.01913,-0.072727,0.020315,4,không đủ tin
+only_2026,Data Analyst,Data Engineer,MLflow,False,0.01676,179,0.045455,66,-0.028695,-0.092553,0.019985,6,không đủ tin
+only_2026,Data Analyst,Data Engineer,Machine Learning,False,0.162011,179,0.257576,66,-0.095565,-0.220841,0.010638,46,chưa đủ bằng chứng
+only_2026,Data Analyst,Data Engineer,Microservices,False,0.0,179,0.060606,66,-0.060606,-0.149272,0.0,4,không đủ tin
+only_2026,Data Analyst,Data Engineer,MongoDB,False,0.022346,179,0.121212,66,-0.098866,-0.201835,-0.015514,12,không đủ tin
+only_2026,Data Analyst,Data Engineer,MySQL,False,0.039106,179,0.136364,66,-0.097257,-0.19985,-0.001646,16,không đủ tin
+only_2026,Data Analyst,Data Engineer,NLP,False,0.0,179,0.030303,66,-0.030303,-0.081973,0.0,2,không đủ tin
+only_2026,Data Analyst,Data Engineer,NoSQL,True,0.005587,179,0.19697,66,-0.191383,-0.301813,-0.092394,14,không đủ tin
+only_2026,Data Analyst,Data Engineer,NumPy,False,0.072626,179,0.015152,66,0.057474,0.006663,0.106154,14,không đủ tin
+only_2026,Data Analyst,Data Engineer,Oracle,False,0.128492,179,0.212121,66,-0.08363,-0.219535,0.038617,37,chưa đủ bằng chứng
+only_2026,Data Analyst,Data Engineer,Pandas,False,0.100559,179,0.060606,66,0.039953,-0.036684,0.11139,22,không đủ tin
+only_2026,Data Analyst,Data Engineer,PostgreSQL,False,0.044693,179,0.181818,66,-0.137125,-0.257084,-0.03721,20,không đủ tin
+only_2026,Data Analyst,Data Engineer,Power BI,False,0.608939,179,0.19697,66,0.411969,0.279404,0.536952,122,tăng
+only_2026,Data Analyst,Data Engineer,Prompt Engineering,False,0.0,179,0.030303,66,-0.030303,-0.085714,0.0,2,không đủ tin
+only_2026,Data Analyst,Data Engineer,PyTorch,False,0.01676,179,0.0,66,0.01676,0.0,0.039117,3,không đủ tin
+only_2026,Data Analyst,Data Engineer,Python,False,0.435754,179,0.787879,66,-0.352125,-0.473834,-0.221737,130,giảm
+only_2026,Data Analyst,Data Engineer,R,False,0.156425,179,0.075758,66,0.080667,-0.040297,0.178083,33,chưa đủ bằng chứng
+only_2026,Data Analyst,Data Engineer,RAG,False,0.0,179,0.0,66,0.0,0.0,0.0,0,không đủ tin
+only_2026,Data Analyst,Data Engineer,REST API,False,0.011173,179,0.106061,66,-0.094887,-0.20084,-0.018511,9,không đủ tin
+only_2026,Data Analyst,Data Engineer,SQL,False,0.664804,179,0.818182,66,-0.153377,-0.28761,-0.005433,173,giảm
+only_2026,Data Analyst,Data Engineer,SQL Server,False,0.106145,179,0.121212,66,-0.015067,-0.142704,0.093624,27,không đủ tin
+only_2026,Data Analyst,Data Engineer,Scala,False,0.005587,179,0.227273,66,-0.221686,-0.322048,-0.115698,16,không đủ tin
+only_2026,Data Analyst,Data Engineer,Spark,False,0.03352,179,0.515152,66,-0.481632,-0.615407,-0.327731,40,giảm
+only_2026,Data Analyst,Data Engineer,Statistics,False,0.22905,179,0.075758,66,0.153293,0.03173,0.264874,46,tăng
+only_2026,Data Analyst,Data Engineer,Tableau,False,0.435754,179,0.075758,66,0.359997,0.249024,0.458584,83,tăng
+only_2026,Data Analyst,Data Engineer,TensorFlow,False,0.01676,179,0.015152,66,0.001608,-0.03638,0.032976,4,không đủ tin
+only_2026,Data Analyst,Data Engineer,Vector Database,False,0.0,179,0.015152,66,-0.015152,-0.051747,0.0,1,không đủ tin
+only_2026,Data Analyst,Data Engineer,dbt,False,0.011173,179,0.257576,66,-0.246403,-0.366091,-0.122391,19,không đủ tin
+only_2026,Data Analyst,Data Engineer,scikit-learn,False,0.039106,179,0.015152,66,0.023955,-0.02273,0.06587,8,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,AI,True,0.954286,175,0.393939,66,0.560346,0.3915,0.72013,193,tăng
+only_2026,AI/ML Engineer,Data Engineer,AI Agents,False,0.274286,175,0.090909,66,0.183377,0.064707,0.294751,54,tăng
+only_2026,AI/ML Engineer,Data Engineer,AWS,False,0.188571,175,0.454545,66,-0.265974,-0.428087,-0.128581,63,giảm
+only_2026,AI/ML Engineer,Data Engineer,Airflow,False,0.011429,175,0.333333,66,-0.321905,-0.458187,-0.192516,24,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,Azure,False,0.171429,175,0.424242,66,-0.252814,-0.386741,-0.107042,58,giảm
+only_2026,AI/ML Engineer,Data Engineer,BigQuery,False,0.022857,175,0.272727,66,-0.24987,-0.372483,-0.130695,22,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,C,False,0.222857,175,0.030303,66,0.192554,0.045819,0.336545,41,tăng
+only_2026,AI/ML Engineer,Data Engineer,C++,False,0.262857,175,0.0,66,0.262857,0.131544,0.382918,46,tăng
+only_2026,AI/ML Engineer,Data Engineer,CI/CD,False,0.131429,175,0.257576,66,-0.126147,-0.261239,-0.004311,40,giảm
+only_2026,AI/ML Engineer,Data Engineer,Computer Vision,False,0.388571,175,0.0,66,0.388571,0.279452,0.509329,68,tăng
+only_2026,AI/ML Engineer,Data Engineer,Data Lake,False,0.0,175,0.454545,66,-0.454545,-0.602954,-0.295058,30,giảm
+only_2026,AI/ML Engineer,Data Engineer,Data Modeling,False,0.005714,175,0.484848,66,-0.479134,-0.621307,-0.343023,33,giảm
+only_2026,AI/ML Engineer,Data Engineer,Data Warehouse,False,0.017143,175,0.545455,66,-0.528312,-0.6691,-0.369945,39,giảm
+only_2026,AI/ML Engineer,Data Engineer,Databricks,False,0.017143,175,0.19697,66,-0.179827,-0.301675,-0.071562,16,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,Deep Learning,False,0.474286,175,0.030303,66,0.443983,0.331037,0.559074,85,tăng
+only_2026,AI/ML Engineer,Data Engineer,Docker,False,0.428571,175,0.136364,66,0.292208,0.107947,0.439132,84,tăng
+only_2026,AI/ML Engineer,Data Engineer,ETL,False,0.017143,175,0.606061,66,-0.588918,-0.71667,-0.443393,43,giảm
+only_2026,AI/ML Engineer,Data Engineer,Excel,False,0.022857,175,0.030303,66,-0.007446,-0.061034,0.035723,6,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,FastAPI,False,0.188571,175,0.0,66,0.188571,0.087203,0.306982,33,tăng
+only_2026,AI/ML Engineer,Data Engineer,Fine-tuning,False,0.291429,175,0.0,66,0.291429,0.186564,0.407634,51,tăng
+only_2026,AI/ML Engineer,Data Engineer,Flask,False,0.154286,175,0.0,66,0.154286,0.048776,0.275745,27,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,GCP,False,0.142857,175,0.348485,66,-0.205628,-0.340387,-0.076592,48,giảm
+only_2026,AI/ML Engineer,Data Engineer,Generative AI,False,0.194286,175,0.0,66,0.194286,0.124224,0.281261,34,tăng
+only_2026,AI/ML Engineer,Data Engineer,Git,False,0.302857,175,0.181818,66,0.121039,-0.083271,0.288251,65,chưa đủ bằng chứng
+only_2026,AI/ML Engineer,Data Engineer,Google Sheets,False,0.017143,175,0.0,66,0.017143,0.0,0.040006,3,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,Hadoop,False,0.022857,175,0.242424,66,-0.219567,-0.355582,-0.114731,20,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,Hugging Face,False,0.12,175,0.0,66,0.12,0.061607,0.183209,21,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,Java,False,0.108571,175,0.19697,66,-0.088398,-0.20753,0.023141,32,chưa đủ bằng chứng
+only_2026,AI/ML Engineer,Data Engineer,Kafka,False,0.08,175,0.363636,66,-0.283636,-0.447743,-0.113328,38,giảm
+only_2026,AI/ML Engineer,Data Engineer,Keras,False,0.137143,175,0.015152,66,0.121991,0.027751,0.24681,25,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,Kubernetes,False,0.085714,175,0.090909,66,-0.005195,-0.09148,0.068467,21,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,LLM,False,0.48,175,0.015152,66,0.464848,0.345111,0.575183,85,tăng
+only_2026,AI/ML Engineer,Data Engineer,LangChain,False,0.205714,175,0.0,66,0.205714,0.134608,0.283251,36,tăng
+only_2026,AI/ML Engineer,Data Engineer,Linux,False,0.074286,175,0.045455,66,0.028831,-0.043079,0.092608,16,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,Looker,False,0.0,175,0.015152,66,-0.015152,-0.053583,0.0,1,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,Looker Studio,False,0.011429,175,0.030303,66,-0.018874,-0.071042,0.018617,4,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,MLOps,False,0.262857,175,0.030303,66,0.232554,0.107337,0.368083,48,tăng
+only_2026,AI/ML Engineer,Data Engineer,MLflow,False,0.154286,175,0.045455,66,0.108831,-0.020464,0.246338,30,chưa đủ bằng chứng
+only_2026,AI/ML Engineer,Data Engineer,Machine Learning,False,0.668571,175,0.257576,66,0.410996,0.250186,0.569379,134,tăng
+only_2026,AI/ML Engineer,Data Engineer,Microservices,False,0.217143,175,0.060606,66,0.156537,0.017942,0.302266,42,tăng
+only_2026,AI/ML Engineer,Data Engineer,MongoDB,False,0.028571,175,0.121212,66,-0.092641,-0.204078,-0.000898,13,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,MySQL,False,0.114286,175,0.136364,66,-0.022078,-0.174555,0.127183,29,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,NLP,False,0.405714,175,0.030303,66,0.375411,0.226705,0.504822,73,tăng
+only_2026,AI/ML Engineer,Data Engineer,NoSQL,True,0.08,175,0.19697,66,-0.11697,-0.231838,-0.011142,27,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,NumPy,False,0.068571,175,0.015152,66,0.05342,0.001821,0.109477,13,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,Oracle,False,0.011429,175,0.212121,66,-0.200693,-0.338189,-0.078128,16,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,Pandas,False,0.068571,175,0.060606,66,0.007965,-0.062925,0.07312,16,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,PostgreSQL,False,0.12,175,0.181818,66,-0.061818,-0.222661,0.088381,33,chưa đủ bằng chứng
+only_2026,AI/ML Engineer,Data Engineer,Power BI,False,0.017143,175,0.19697,66,-0.179827,-0.282912,-0.081075,16,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,Prompt Engineering,False,0.182857,175,0.030303,66,0.152554,0.086663,0.225009,34,tăng
+only_2026,AI/ML Engineer,Data Engineer,PyTorch,False,0.548571,175,0.0,66,0.548571,0.435537,0.648123,96,tăng
+only_2026,AI/ML Engineer,Data Engineer,Python,False,0.834286,175,0.787879,66,0.046407,-0.088959,0.194675,198,chưa đủ bằng chứng
+only_2026,AI/ML Engineer,Data Engineer,R,False,0.022857,175,0.075758,66,-0.0529,-0.153381,0.027411,9,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,RAG,False,0.297143,175,0.0,66,0.297143,0.213437,0.389545,52,tăng
+only_2026,AI/ML Engineer,Data Engineer,REST API,False,0.217143,175,0.106061,66,0.111082,-0.05408,0.250048,45,chưa đủ bằng chứng
+only_2026,AI/ML Engineer,Data Engineer,SQL,False,0.114286,175,0.818182,66,-0.703896,-0.810133,-0.585549,74,giảm
+only_2026,AI/ML Engineer,Data Engineer,SQL Server,False,0.022857,175,0.121212,66,-0.098355,-0.20756,-0.000487,12,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,Scala,False,0.005714,175,0.227273,66,-0.221558,-0.320772,-0.115263,16,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,Spark,False,0.034286,175,0.515152,66,-0.480866,-0.614805,-0.332718,40,giảm
+only_2026,AI/ML Engineer,Data Engineer,Statistics,False,0.062857,175,0.075758,66,-0.0129,-0.101986,0.063257,16,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,Tableau,False,0.011429,175,0.075758,66,-0.064329,-0.154537,0.001176,7,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,TensorFlow,False,0.525714,175,0.015152,66,0.510563,0.384134,0.6202,93,tăng
+only_2026,AI/ML Engineer,Data Engineer,Vector Database,False,0.177143,175,0.015152,66,0.161991,0.092898,0.239445,32,tăng
+only_2026,AI/ML Engineer,Data Engineer,dbt,False,0.0,175,0.257576,66,-0.257576,-0.377082,-0.13155,17,không đủ tin
+only_2026,AI/ML Engineer,Data Engineer,scikit-learn,False,0.142857,175,0.015152,66,0.127706,0.061797,0.195005,26,không đủ tin
+one_per_company_title,Data Analyst,AI/ML Engineer,AI,True,0.140288,278,0.94964,278,-0.809353,-0.861207,-0.755421,303,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,AI Agents,False,0.0,278,0.208633,278,-0.208633,-0.26298,-0.15415,58,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,AWS,False,0.057554,278,0.18705,278,-0.129496,-0.196794,-0.072002,68,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,Airflow,False,0.028777,278,0.014388,278,0.014388,-0.010228,0.046481,12,không đủ tin
+one_per_company_title,Data Analyst,AI/ML Engineer,Azure,False,0.032374,278,0.169065,278,-0.136691,-0.199343,-0.084577,56,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,BigQuery,False,0.064748,278,0.017986,278,0.046763,0.009146,0.084311,23,không đủ tin
+one_per_company_title,Data Analyst,AI/ML Engineer,C,False,0.0,278,0.133094,278,-0.133094,-0.211881,-0.064391,37,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,C++,False,0.003597,278,0.233813,278,-0.230216,-0.307697,-0.155986,66,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,CI/CD,False,0.0,278,0.129496,278,-0.129496,-0.172891,-0.090909,36,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,Computer Vision,False,0.0,278,0.348921,278,-0.348921,-0.420877,-0.285714,97,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,Data Lake,False,0.02518,278,0.003597,278,0.021583,-0.000328,0.053193,8,không đủ tin
+one_per_company_title,Data Analyst,AI/ML Engineer,Data Modeling,False,0.125899,278,0.007194,278,0.118705,0.079962,0.161247,37,tăng
+one_per_company_title,Data Analyst,AI/ML Engineer,Data Warehouse,False,0.205036,278,0.014388,278,0.190647,0.135018,0.245569,61,tăng
+one_per_company_title,Data Analyst,AI/ML Engineer,Databricks,False,0.017986,278,0.014388,278,0.003597,-0.020515,0.027075,9,không đủ tin
+one_per_company_title,Data Analyst,AI/ML Engineer,Deep Learning,False,0.028777,278,0.517986,278,-0.489209,-0.560205,-0.412425,152,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,Docker,False,0.021583,278,0.348921,278,-0.327338,-0.407072,-0.250881,103,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,ETL,False,0.115108,278,0.017986,278,0.097122,0.057502,0.142396,37,tăng
+one_per_company_title,Data Analyst,AI/ML Engineer,Excel,False,0.546763,278,0.021583,278,0.52518,0.460818,0.59079,158,tăng
+one_per_company_title,Data Analyst,AI/ML Engineer,FastAPI,False,0.0,278,0.122302,278,-0.122302,-0.175711,-0.075496,34,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,Fine-tuning,False,0.0,278,0.230216,278,-0.230216,-0.301641,-0.165287,64,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,Flask,False,0.0,278,0.089928,278,-0.089928,-0.139474,-0.045293,25,không đủ tin
+one_per_company_title,Data Analyst,AI/ML Engineer,GCP,False,0.017986,278,0.154676,278,-0.136691,-0.190002,-0.088483,48,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,Generative AI,False,0.003597,278,0.205036,278,-0.201439,-0.261923,-0.147353,58,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,Git,False,0.021583,278,0.241007,278,-0.219424,-0.300526,-0.142358,73,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,Google Sheets,False,0.089928,278,0.02518,278,0.064748,0.023764,0.110982,32,tăng
+one_per_company_title,Data Analyst,AI/ML Engineer,Hadoop,False,0.017986,278,0.021583,278,-0.003597,-0.038652,0.023979,11,không đủ tin
+one_per_company_title,Data Analyst,AI/ML Engineer,Hugging Face,False,0.0,278,0.133094,278,-0.133094,-0.181185,-0.086952,37,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,Java,False,0.003597,278,0.151079,278,-0.147482,-0.197392,-0.10256,43,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,Kafka,False,0.003597,278,0.061151,278,-0.057554,-0.131043,-0.0076,18,không đủ tin
+one_per_company_title,Data Analyst,AI/ML Engineer,Keras,False,0.0,278,0.133094,278,-0.133094,-0.2088,-0.070583,37,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,Kubernetes,False,0.003597,278,0.111511,278,-0.107914,-0.152186,-0.069285,32,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,LLM,False,0.007194,278,0.471223,278,-0.464029,-0.535141,-0.39167,133,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,LangChain,False,0.0,278,0.183453,278,-0.183453,-0.235762,-0.134046,51,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,Linux,False,0.010791,278,0.079137,278,-0.068345,-0.107966,-0.034382,25,không đủ tin
+one_per_company_title,Data Analyst,AI/ML Engineer,Looker,False,0.079137,278,0.003597,278,0.07554,0.041806,0.111926,23,không đủ tin
+one_per_company_title,Data Analyst,AI/ML Engineer,Looker Studio,False,0.122302,278,0.007194,278,0.115108,0.072778,0.15995,36,tăng
+one_per_company_title,Data Analyst,AI/ML Engineer,MLOps,False,0.007194,278,0.201439,278,-0.194245,-0.263792,-0.136081,58,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,MLflow,False,0.010791,278,0.079137,278,-0.068345,-0.121913,-0.023415,25,không đủ tin
+one_per_company_title,Data Analyst,AI/ML Engineer,Machine Learning,False,0.136691,278,0.694245,278,-0.557554,-0.638234,-0.478488,231,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,Microservices,False,0.0,278,0.140288,278,-0.140288,-0.201453,-0.088232,39,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,MongoDB,False,0.017986,278,0.035971,278,-0.017986,-0.046171,0.011185,15,không đủ tin
+one_per_company_title,Data Analyst,AI/ML Engineer,MySQL,False,0.053957,278,0.093525,278,-0.039568,-0.125357,0.03069,41,chưa đủ bằng chứng
+one_per_company_title,Data Analyst,AI/ML Engineer,NLP,False,0.0,278,0.399281,278,-0.399281,-0.474087,-0.32244,111,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,NoSQL,True,0.017986,278,0.079137,278,-0.061151,-0.104765,-0.022406,27,không đủ tin
+one_per_company_title,Data Analyst,AI/ML Engineer,NumPy,False,0.053957,278,0.100719,278,-0.046763,-0.09672,0.003182,43,chưa đủ bằng chứng
+one_per_company_title,Data Analyst,AI/ML Engineer,Oracle,False,0.089928,278,0.010791,278,0.079137,0.036547,0.127519,28,không đủ tin
+one_per_company_title,Data Analyst,AI/ML Engineer,Pandas,False,0.071942,278,0.104317,278,-0.032374,-0.0837,0.019859,49,chưa đủ bằng chứng
+one_per_company_title,Data Analyst,AI/ML Engineer,PostgreSQL,False,0.05036,278,0.093525,278,-0.043165,-0.124756,0.024706,40,chưa đủ bằng chứng
+one_per_company_title,Data Analyst,AI/ML Engineer,Power BI,False,0.589928,278,0.021583,278,0.568345,0.502989,0.637337,170,tăng
+one_per_company_title,Data Analyst,AI/ML Engineer,Prompt Engineering,False,0.0,278,0.154676,278,-0.154676,-0.19728,-0.114093,43,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,PyTorch,False,0.014388,278,0.546763,278,-0.532374,-0.60269,-0.46144,156,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,Python,False,0.442446,278,0.838129,278,-0.395683,-0.475921,-0.31725,356,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,R,False,0.169065,278,0.032374,278,0.136691,0.089151,0.187445,56,tăng
+one_per_company_title,Data Analyst,AI/ML Engineer,RAG,False,0.0,278,0.251799,278,-0.251799,-0.307394,-0.197268,70,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,REST API,False,0.007194,278,0.147482,278,-0.140288,-0.202129,-0.08365,43,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,SQL,False,0.647482,278,0.143885,278,0.503597,0.432267,0.579667,220,tăng
+one_per_company_title,Data Analyst,AI/ML Engineer,SQL Server,False,0.089928,278,0.028777,278,0.061151,0.017815,0.107295,33,tăng
+one_per_company_title,Data Analyst,AI/ML Engineer,Scala,False,0.0,278,0.010791,278,-0.010791,-0.029749,0.0,3,không đủ tin
+one_per_company_title,Data Analyst,AI/ML Engineer,Spark,False,0.032374,278,0.032374,278,0.0,-0.035451,0.033834,18,không đủ tin
+one_per_company_title,Data Analyst,AI/ML Engineer,Statistics,False,0.205036,278,0.068345,278,0.136691,0.081904,0.19498,76,tăng
+one_per_company_title,Data Analyst,AI/ML Engineer,Tableau,False,0.388489,278,0.017986,278,0.370504,0.308077,0.437213,113,tăng
+one_per_company_title,Data Analyst,AI/ML Engineer,TensorFlow,False,0.014388,278,0.52518,278,-0.510791,-0.584062,-0.437697,150,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,Vector Database,False,0.0,278,0.158273,278,-0.158273,-0.208187,-0.113636,44,giảm
+one_per_company_title,Data Analyst,AI/ML Engineer,dbt,False,0.02518,278,0.0,278,0.02518,0.007168,0.046937,7,không đủ tin
+one_per_company_title,Data Analyst,AI/ML Engineer,scikit-learn,False,0.02518,278,0.208633,278,-0.183453,-0.24142,-0.124966,65,giảm
+one_per_company_title,Data Analyst,Data Engineer,AI,True,0.140288,278,0.292683,123,-0.152395,-0.256145,-0.05083,75,giảm
+one_per_company_title,Data Analyst,Data Engineer,AI Agents,False,0.0,278,0.056911,123,-0.056911,-0.107143,-0.015152,7,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,AWS,False,0.057554,278,0.439024,123,-0.38147,-0.481054,-0.283196,70,giảm
+one_per_company_title,Data Analyst,Data Engineer,Airflow,False,0.028777,278,0.333333,123,-0.304556,-0.396211,-0.208407,49,giảm
+one_per_company_title,Data Analyst,Data Engineer,Azure,False,0.032374,278,0.390244,123,-0.35787,-0.458709,-0.261802,57,giảm
+one_per_company_title,Data Analyst,Data Engineer,BigQuery,False,0.064748,278,0.219512,123,-0.154764,-0.24251,-0.070406,45,giảm
+one_per_company_title,Data Analyst,Data Engineer,C,False,0.0,278,0.01626,123,-0.01626,-0.042865,0.0,2,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,C++,False,0.003597,278,0.01626,123,-0.012663,-0.040657,0.006828,3,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,CI/CD,False,0.0,278,0.162602,123,-0.162602,-0.235294,-0.090889,20,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,Computer Vision,False,0.0,278,0.0,123,0.0,0.0,0.0,0,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,Data Lake,False,0.02518,278,0.373984,123,-0.348804,-0.459985,-0.234883,53,giảm
+one_per_company_title,Data Analyst,Data Engineer,Data Modeling,False,0.125899,278,0.422764,123,-0.296865,-0.396827,-0.196749,87,giảm
+one_per_company_title,Data Analyst,Data Engineer,Data Warehouse,False,0.205036,278,0.601626,123,-0.39659,-0.507332,-0.28846,131,giảm
+one_per_company_title,Data Analyst,Data Engineer,Databricks,False,0.017986,278,0.113821,123,-0.095836,-0.16198,-0.039676,19,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,Deep Learning,False,0.028777,278,0.02439,123,0.004387,-0.033499,0.035941,11,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,Docker,False,0.021583,278,0.130081,123,-0.108499,-0.173398,-0.047887,22,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,ETL,False,0.115108,278,0.674797,123,-0.559689,-0.653058,-0.470387,115,giảm
+one_per_company_title,Data Analyst,Data Engineer,Excel,False,0.546763,278,0.03252,123,0.514242,0.439478,0.580606,156,tăng
+one_per_company_title,Data Analyst,Data Engineer,FastAPI,False,0.0,278,0.01626,123,-0.01626,-0.043497,0.0,2,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,Fine-tuning,False,0.0,278,0.01626,123,-0.01626,-0.055182,0.0,2,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,Flask,False,0.0,278,0.00813,123,-0.00813,-0.027027,0.0,1,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,GCP,False,0.017986,278,0.365854,123,-0.347868,-0.437479,-0.264173,50,giảm
+one_per_company_title,Data Analyst,Data Engineer,Generative AI,False,0.003597,278,0.0,123,0.003597,0.0,0.01159,1,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,Git,False,0.021583,278,0.146341,123,-0.124759,-0.200052,-0.06058,24,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,Google Sheets,False,0.089928,278,0.00813,123,0.081798,0.043734,0.125011,26,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,Hadoop,False,0.017986,278,0.373984,123,-0.355998,-0.454498,-0.269786,51,giảm
+one_per_company_title,Data Analyst,Data Engineer,Hugging Face,False,0.0,278,0.0,123,0.0,0.0,0.0,0,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,Java,False,0.003597,278,0.325203,123,-0.321606,-0.421056,-0.235377,41,giảm
+one_per_company_title,Data Analyst,Data Engineer,Kafka,False,0.003597,278,0.300813,123,-0.297216,-0.385368,-0.213855,38,giảm
+one_per_company_title,Data Analyst,Data Engineer,Keras,False,0.0,278,0.00813,123,-0.00813,-0.028044,0.0,1,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,Kubernetes,False,0.003597,278,0.097561,123,-0.093964,-0.151366,-0.043471,13,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,LLM,False,0.007194,278,0.00813,123,-0.000936,-0.021595,0.015693,3,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,LangChain,False,0.0,278,0.00813,123,-0.00813,-0.027279,0.0,1,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,Linux,False,0.010791,278,0.056911,123,-0.046119,-0.094509,-0.002658,10,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,Looker,False,0.079137,278,0.02439,123,0.054746,0.01542,0.096064,25,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,Looker Studio,False,0.122302,278,0.02439,123,0.097912,0.04966,0.147233,37,tăng
+one_per_company_title,Data Analyst,Data Engineer,MLOps,False,0.007194,278,0.04878,123,-0.041586,-0.08872,-0.000284,8,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,MLflow,False,0.010791,278,0.03252,123,-0.021729,-0.058256,0.010038,7,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,Machine Learning,False,0.136691,278,0.235772,123,-0.099082,-0.195059,-0.007697,67,giảm
+one_per_company_title,Data Analyst,Data Engineer,Microservices,False,0.0,278,0.056911,123,-0.056911,-0.111111,-0.013742,7,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,MongoDB,False,0.017986,278,0.186992,123,-0.169006,-0.24119,-0.104007,28,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,MySQL,False,0.053957,278,0.203252,123,-0.149295,-0.229616,-0.070306,40,giảm
+one_per_company_title,Data Analyst,Data Engineer,NLP,False,0.0,278,0.02439,123,-0.02439,-0.055556,0.0,3,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,NoSQL,True,0.017986,278,0.243902,123,-0.225917,-0.316627,-0.151249,35,giảm
+one_per_company_title,Data Analyst,Data Engineer,NumPy,False,0.053957,278,0.02439,123,0.029567,-0.013072,0.068035,18,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,Oracle,False,0.089928,278,0.235772,123,-0.145844,-0.241701,-0.050255,54,giảm
+one_per_company_title,Data Analyst,Data Engineer,Pandas,False,0.071942,278,0.056911,123,0.015032,-0.037225,0.065959,27,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,PostgreSQL,False,0.05036,278,0.243902,123,-0.193543,-0.293659,-0.114365,44,giảm
+one_per_company_title,Data Analyst,Data Engineer,Power BI,False,0.589928,278,0.243902,123,0.346026,0.247761,0.442357,194,tăng
+one_per_company_title,Data Analyst,Data Engineer,Prompt Engineering,False,0.0,278,0.02439,123,-0.02439,-0.062511,0.0,3,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,PyTorch,False,0.014388,278,0.00813,123,0.006258,-0.01576,0.026727,5,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,Python,False,0.442446,278,0.788618,123,-0.346172,-0.436605,-0.24155,220,giảm
+one_per_company_title,Data Analyst,Data Engineer,R,False,0.169065,278,0.089431,123,0.079634,-0.009572,0.160947,58,chưa đủ bằng chứng
+one_per_company_title,Data Analyst,Data Engineer,RAG,False,0.0,278,0.0,123,0.0,0.0,0.0,0,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,REST API,False,0.007194,278,0.081301,123,-0.074107,-0.135971,-0.026108,12,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,SQL,False,0.647482,278,0.861789,123,-0.214307,-0.302623,-0.122334,286,giảm
+one_per_company_title,Data Analyst,Data Engineer,SQL Server,False,0.089928,278,0.178862,123,-0.088934,-0.180922,0.004618,47,chưa đủ bằng chứng
+one_per_company_title,Data Analyst,Data Engineer,Scala,False,0.0,278,0.252033,123,-0.252033,-0.327294,-0.169639,31,giảm
+one_per_company_title,Data Analyst,Data Engineer,Spark,False,0.032374,278,0.552846,123,-0.520471,-0.612106,-0.422464,77,giảm
+one_per_company_title,Data Analyst,Data Engineer,Statistics,False,0.205036,278,0.04878,123,0.156255,0.087195,0.227688,63,tăng
+one_per_company_title,Data Analyst,Data Engineer,Tableau,False,0.388489,278,0.097561,123,0.290928,0.203662,0.367664,120,tăng
+one_per_company_title,Data Analyst,Data Engineer,TensorFlow,False,0.014388,278,0.01626,123,-0.001872,-0.02967,0.024292,6,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,Vector Database,False,0.0,278,0.01626,123,-0.01626,-0.043486,0.0,2,không đủ tin
+one_per_company_title,Data Analyst,Data Engineer,dbt,False,0.02518,278,0.195122,123,-0.169942,-0.248452,-0.096526,31,giảm
+one_per_company_title,Data Analyst,Data Engineer,scikit-learn,False,0.02518,278,0.00813,123,0.01705,-0.008089,0.043483,8,không đủ tin
+one_per_company_title,AI/ML Engineer,Data Engineer,AI,True,0.94964,278,0.292683,123,0.656957,0.562791,0.753642,300,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,AI Agents,False,0.208633,278,0.056911,123,0.151723,0.075843,0.223132,65,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,AWS,False,0.18705,278,0.439024,123,-0.251974,-0.366392,-0.14295,106,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,Airflow,False,0.014388,278,0.333333,123,-0.318945,-0.410249,-0.226966,45,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,Azure,False,0.169065,278,0.390244,123,-0.221179,-0.316681,-0.120308,95,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,BigQuery,False,0.017986,278,0.219512,123,-0.201527,-0.281993,-0.115807,32,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,C,False,0.133094,278,0.01626,123,0.116833,0.048671,0.199209,39,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,C++,False,0.233813,278,0.01626,123,0.217553,0.138972,0.297085,67,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,CI/CD,False,0.129496,278,0.162602,123,-0.033105,-0.12121,0.050006,56,chưa đủ bằng chứng
+one_per_company_title,AI/ML Engineer,Data Engineer,Computer Vision,False,0.348921,278,0.0,123,0.348921,0.285714,0.420877,97,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,Data Lake,False,0.003597,278,0.373984,123,-0.370387,-0.478376,-0.262267,47,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,Data Modeling,False,0.007194,278,0.422764,123,-0.41557,-0.507054,-0.326843,54,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,Data Warehouse,False,0.014388,278,0.601626,123,-0.587238,-0.686687,-0.488653,78,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,Databricks,False,0.014388,278,0.113821,123,-0.099433,-0.168069,-0.043903,18,không đủ tin
+one_per_company_title,AI/ML Engineer,Data Engineer,Deep Learning,False,0.517986,278,0.02439,123,0.493595,0.417977,0.569534,147,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,Docker,False,0.348921,278,0.130081,123,0.21884,0.111218,0.322117,113,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,ETL,False,0.017986,278,0.674797,123,-0.656811,-0.751377,-0.567182,88,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,Excel,False,0.021583,278,0.03252,123,-0.010938,-0.057015,0.025698,10,không đủ tin
+one_per_company_title,AI/ML Engineer,Data Engineer,FastAPI,False,0.122302,278,0.01626,123,0.106042,0.052854,0.165608,36,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,Fine-tuning,False,0.230216,278,0.01626,123,0.213956,0.138671,0.293194,66,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,Flask,False,0.089928,278,0.00813,123,0.081798,0.032608,0.133553,26,không đủ tin
+one_per_company_title,AI/ML Engineer,Data Engineer,GCP,False,0.154676,278,0.365854,123,-0.211177,-0.314869,-0.114802,88,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,Generative AI,False,0.205036,278,0.0,123,0.205036,0.152006,0.264321,57,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,Git,False,0.241007,278,0.146341,123,0.094666,-0.010148,0.198153,85,chưa đủ bằng chứng
+one_per_company_title,AI/ML Engineer,Data Engineer,Google Sheets,False,0.02518,278,0.00813,123,0.01705,-0.010154,0.041315,8,không đủ tin
+one_per_company_title,AI/ML Engineer,Data Engineer,Hadoop,False,0.021583,278,0.373984,123,-0.352401,-0.453768,-0.263341,52,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,Hugging Face,False,0.133094,278,0.0,123,0.133094,0.086952,0.181185,37,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,Java,False,0.151079,278,0.325203,123,-0.174124,-0.27285,-0.081477,82,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,Kafka,False,0.061151,278,0.300813,123,-0.239662,-0.345488,-0.122929,54,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,Keras,False,0.133094,278,0.00813,123,0.124963,0.061695,0.201581,38,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,Kubernetes,False,0.111511,278,0.097561,123,0.01395,-0.051459,0.078121,43,chưa đủ bằng chứng
+one_per_company_title,AI/ML Engineer,Data Engineer,LLM,False,0.471223,278,0.00813,123,0.463093,0.385667,0.535372,132,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,LangChain,False,0.183453,278,0.00813,123,0.175323,0.122306,0.228988,52,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,Linux,False,0.079137,278,0.056911,123,0.022226,-0.030247,0.075555,29,không đủ tin
+one_per_company_title,AI/ML Engineer,Data Engineer,Looker,False,0.003597,278,0.02439,123,-0.020793,-0.053515,0.003207,4,không đủ tin
+one_per_company_title,AI/ML Engineer,Data Engineer,Looker Studio,False,0.007194,278,0.02439,123,-0.017196,-0.049191,0.008934,5,không đủ tin
+one_per_company_title,AI/ML Engineer,Data Engineer,MLOps,False,0.201439,278,0.04878,123,0.152658,0.073491,0.235021,62,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,MLflow,False,0.079137,278,0.03252,123,0.046616,-0.010637,0.105978,26,không đủ tin
+one_per_company_title,AI/ML Engineer,Data Engineer,Machine Learning,False,0.694245,278,0.235772,123,0.458472,0.336479,0.570864,222,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,Microservices,False,0.140288,278,0.056911,123,0.083377,0.006178,0.160229,46,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,MongoDB,False,0.035971,278,0.186992,123,-0.151021,-0.229817,-0.080837,33,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,MySQL,False,0.093525,278,0.203252,123,-0.109727,-0.213806,-0.003696,51,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,NLP,False,0.399281,278,0.02439,123,0.37489,0.286053,0.455272,114,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,NoSQL,True,0.079137,278,0.243902,123,-0.164766,-0.257787,-0.07854,52,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,NumPy,False,0.100719,278,0.02439,123,0.076329,0.029403,0.127117,31,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,Oracle,False,0.010791,278,0.235772,123,-0.224981,-0.32195,-0.137666,32,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,Pandas,False,0.104317,278,0.056911,123,0.047406,-0.005613,0.103374,36,chưa đủ bằng chứng
+one_per_company_title,AI/ML Engineer,Data Engineer,PostgreSQL,False,0.093525,278,0.243902,123,-0.150377,-0.256471,-0.044174,56,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,Power BI,False,0.021583,278,0.243902,123,-0.22232,-0.3039,-0.148553,36,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,Prompt Engineering,False,0.154676,278,0.02439,123,0.130286,0.08108,0.182164,46,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,PyTorch,False,0.546763,278,0.00813,123,0.538633,0.464799,0.611857,153,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,Python,False,0.838129,278,0.788618,123,0.049512,-0.044736,0.142948,330,chưa đủ bằng chứng
+one_per_company_title,AI/ML Engineer,Data Engineer,R,False,0.032374,278,0.089431,123,-0.057057,-0.128738,0.00498,20,không đủ tin
+one_per_company_title,AI/ML Engineer,Data Engineer,RAG,False,0.251799,278,0.0,123,0.251799,0.197268,0.307394,70,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,REST API,False,0.147482,278,0.081301,123,0.066181,-0.017976,0.148154,51,chưa đủ bằng chứng
+one_per_company_title,AI/ML Engineer,Data Engineer,SQL,False,0.143885,278,0.861789,123,-0.717904,-0.794614,-0.63615,146,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,SQL Server,False,0.028777,278,0.178862,123,-0.150085,-0.228031,-0.071351,30,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,Scala,False,0.010791,278,0.252033,123,-0.241241,-0.319511,-0.157005,34,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,Spark,False,0.032374,278,0.552846,123,-0.520471,-0.616225,-0.426008,77,giảm
+one_per_company_title,AI/ML Engineer,Data Engineer,Statistics,False,0.068345,278,0.04878,123,0.019565,-0.032921,0.07091,25,không đủ tin
+one_per_company_title,AI/ML Engineer,Data Engineer,Tableau,False,0.017986,278,0.097561,123,-0.079575,-0.147191,-0.025223,17,không đủ tin
+one_per_company_title,AI/ML Engineer,Data Engineer,TensorFlow,False,0.52518,278,0.01626,123,0.50892,0.432987,0.581228,148,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,Vector Database,False,0.158273,278,0.01626,123,0.142013,0.093853,0.194341,46,tăng
+one_per_company_title,AI/ML Engineer,Data Engineer,dbt,False,0.0,278,0.195122,123,-0.195122,-0.273355,-0.117636,24,không đủ tin
+one_per_company_title,AI/ML Engineer,Data Engineer,scikit-learn,False,0.208633,278,0.00813,123,0.200503,0.145477,0.255827,59,tăng

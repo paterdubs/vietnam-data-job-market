@@ -1,0 +1,22 @@
+scenario,breakdown,item_a,item_b,median_a,n_a,median_b,n_b,difference,ci_low,ci_high,verdict
+all,role,AI/ML Engineer,Data Analyst,24.494897,195,17.320508,184,7.174389,3.892695,12.679734,tăng
+all,role,Data Engineer,Data Analyst,24.494897,74,17.320508,184,7.174389,4.634203,9.482463,tăng
+all,role,AI/ML Engineer,Data Engineer,24.494897,195,24.494897,74,0.0,-3.281694,5.505103,chưa đủ bằng chứng
+all,source_group,C,A,24.494897,348,17.320508,145,7.174389,5.129981,11.080027,tăng
+drop_A,role,AI/ML Engineer,Data Analyst,30.0,148,18.439089,123,11.560911,5.129981,17.995098,tăng
+drop_A,role,Data Engineer,Data Analyst,24.494897,51,18.439089,123,6.055809,3.879369,17.536342,tăng
+drop_A,role,AI/ML Engineer,Data Engineer,30.0,148,24.494897,51,5.505103,-8.809671,10.505103,chưa đủ bằng chứng
+drop_B,role,AI/ML Engineer,Data Analyst,24.494897,192,17.320508,179,7.174389,3.892695,13.357287,tăng
+drop_B,role,Data Engineer,Data Analyst,24.494897,74,17.320508,179,7.174389,4.637524,9.197839,tăng
+drop_B,role,AI/ML Engineer,Data Engineer,24.494897,192,24.494897,74,0.0,-3.281694,6.138173,chưa đủ bằng chứng
+drop_B,source_group,C,A,24.494897,348,17.320508,145,7.174389,5.129981,11.080027,tăng
+drop_C,role,AI/ML Engineer,Data Analyst,17.320508,50,14.996998,66,2.32351,-2.591065,5.948509,chưa đủ bằng chứng
+only_2025,role,AI/ML Engineer,Data Analyst,21.213203,81,16.112567,86,5.100636,0.0,9.197839,chưa đủ bằng chứng
+only_2025,role,Data Engineer,Data Analyst,23.2379,45,16.112567,86,7.125333,3.892695,10.861482,tăng
+only_2025,role,AI/ML Engineer,Data Engineer,21.213203,81,23.2379,45,-2.024697,-7.174389,1.26106,chưa đủ bằng chứng
+only_2025,source_group,C,A,24.494897,89,17.320508,143,7.174389,1.191015,10.352762,tăng
+only_2026,role,AI/ML Engineer,Data Analyst,32.311388,114,18.867665,98,13.443724,5.381109,19.96891,tăng
+one_per_company_title,role,AI/ML Engineer,Data Analyst,24.494897,189,17.320508,176,7.174389,3.892695,12.679492,tăng
+one_per_company_title,role,Data Engineer,Data Analyst,24.494897,68,17.320508,176,7.174389,5.040172,9.725587,tăng
+one_per_company_title,role,AI/ML Engineer,Data Engineer,24.494897,189,24.494897,68,0.0,-3.281694,5.505103,chưa đủ bằng chứng
+one_per_company_title,source_group,C,A,24.494897,328,17.320508,140,7.174389,5.129981,10.963763,tăng
