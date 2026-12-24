@@ -1,0 +1,33 @@
+{
+  "current": {
+    "entry_gap": "Entry-level share, Data/AI minus all postings, 2025-2026",
+    "role_order": "Data/AI roles ordered by number of postings, 2025-2026",
+    "role_salary_order": "Data/AI roles ordered by median salary (roles with 30+ salaries)",
+    "top_skills": "Five most mentioned skills of Data/AI postings, 2025-2026"
+  },
+  "rule": "A difference has a direction only when its 95% interval (companies resampled) does not contain zero and both sides have 30+ postings. A ranking is compared with the one of all groups pooled: same order, same items in another order, or other items. Salary by experience is judged on whether the medians ever fall.",
+  "scenarios": {
+    "current": [
+      "all",
+      "drop_A",
+      "drop_B",
+      "drop_C"
+    ],
+    "trend": [
+      "all",
+      "drop_A",
+      "drop_B",
+      "drop_C",
+      "only_A"
+    ]
+  },
+  "trend": {
+    "disclosure": "Share of postings with a readable salary, 2025 minus 2022",
+    "entry_field": "Share of entry-level postings by the experience field, 2025 minus 2022",
+    "entry_text": "Share of entry-level postings after reading the text, 2025 minus 2022",
+    "salary_by_experience": "Median salary does not fall from one experience band to the next, 2022-2025",
+    "salary_nominal": "Median monthly salary, nominal, 2025 minus 2022",
+    "salary_real": "Median monthly salary in 2022 prices, 2025 minus 2022",
+    "top_provinces": "Five provinces with the most postings (weighted), 2022-2025"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "bootstrap_replicates": 2000,
+  "clusters": 109558,
+  "job_level_wordings": {
+    "A": 8,
+    "B": 7,
+    "C": 61
+  },
+  "overlap_of_a_and_b_2022": {
+    "b_companies": 8652,
+    "b_companies_also_in_a": 5945,
+    "b_company_titles": 19328,
+    "b_company_titles_also_in_a": 3091,
+    "postings_in_both": 1
+  },
+  "rate_unit": 10000,
+  "resampling_unit": "company; a posting without a company is its own unit",
+  "seed": 20261224
+}
