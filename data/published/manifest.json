@@ -342,6 +342,24 @@
       }
     },
     {
+      "file": "roles_entry_one_year.csv",
+      "pages": "1, 2",
+      "rows": 3,
+      "one_row_is": "một nhóm vị trí: tin ghi '1 năm' nhưng nhận người mới",
+      "source": "reports/results/c_entry_one_year.csv",
+      "period": "2025-2026, mọi nhóm nguồn",
+      "columns": {
+        "group": "nhóm của dòng (vị trí; với bảng kinh nghiệm là nhóm số năm)",
+        "count": "số tin thỏa điều kiện (tin nhiều tỉnh tính theo trọng số)",
+        "n": "cỡ mẫu (mẫu số) của dòng",
+        "share": "tỷ lệ (0-1)",
+        "wilson_low": "cận dưới khoảng Wilson 95%",
+        "wilson_high": "cận trên khoảng Wilson 95%",
+        "company_low": "cận dưới khoảng 95% lấy mẫu lại theo công ty",
+        "company_high": "cận trên khoảng 95% lấy mẫu lại theo công ty"
+      }
+    },
+    {
       "file": "skills_by_role.csv",
       "pages": "3, 2",
       "rows": 325,

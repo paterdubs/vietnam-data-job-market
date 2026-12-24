@@ -31,6 +31,7 @@ Không có nội dung tin, tiêu đề, tên công ty, địa chỉ hay thông t
 | `roles_salary_contrast.csv` | 2 | 4 |
 | `roles_salary_disclosure.csv` | 2 | 13 |
 | `roles_entry.csv` | 2 | 5 |
+| `roles_entry_one_year.csv` | 1, 2 | 3 |
 | `skills_by_role.csv` | 3, 2 | 325 |
 | `skills_contrast.csv` | 3, 2 | 195 |
 | `skills_pairs.csv` | 3 | 381 |
@@ -349,6 +350,22 @@ Nguồn: `reports/results/c_entry_by_role.csv`.
 | `company_high` | cận trên khoảng 95% lấy mẫu lại theo công ty |
 | `role_share_of_entry` | phần của vị trí trong tin Data/AI cho người mới (0-1) |
 | `role_share_of_all` | phần của vị trí trong mọi tin Data/AI (0-1) |
+
+## roles_entry_one_year.csv
+
+Mỗi dòng là một nhóm vị trí: tin ghi '1 năm' nhưng nhận người mới. Thời kỳ: 2025-2026, mọi nhóm nguồn.
+Nguồn: `reports/results/c_entry_one_year.csv`.
+
+| Cột | Ý nghĩa |
+|---|---|
+| `group` | nhóm của dòng (vị trí; với bảng kinh nghiệm là nhóm số năm) |
+| `count` | số tin thỏa điều kiện (tin nhiều tỉnh tính theo trọng số) |
+| `n` | cỡ mẫu (mẫu số) của dòng |
+| `share` | tỷ lệ (0-1) |
+| `wilson_low` | cận dưới khoảng Wilson 95% |
+| `wilson_high` | cận trên khoảng Wilson 95% |
+| `company_low` | cận dưới khoảng 95% lấy mẫu lại theo công ty |
+| `company_high` | cận trên khoảng 95% lấy mẫu lại theo công ty |
 
 ## skills_by_role.csv
 

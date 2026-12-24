@@ -129,6 +129,10 @@ TABLES: tuple[Table, ...] = (
           "group=role count n share wilson_low wilson_high company_low company_high "
           "role_share_of_entry role_share_of_all",
           _ALL),
+    Table("roles_entry_one_year.csv", "c_entry_one_year.csv", "1, 2", CURRENT,
+          "một nhóm vị trí: tin ghi '1 năm' nhưng nhận người mới",
+          "group=role count n share wilson_low wilson_high company_low company_high",
+          _ALL),
     # Page 3
     Table("skills_by_role.csv", "c_skills_by_role.csv", "3, 2", CURRENT,
           "một nhóm vị trí × một kỹ năng",

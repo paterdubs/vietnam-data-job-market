@@ -169,6 +169,20 @@ def test_a_posting_with_two_signs_counts_in_neither_only_column():
     assert totals["title", "only"] == 0
 
 
+def test_the_one_year_table_counts_only_postings_asking_for_one_year():
+    frame = postings(
+        ["Data Analyst"] * 40 + ["BI"] * 35,
+        experience_band=["1 năm"] * 31 + ["2 năm"] * 9 + ["1 năm"] * 29 + ["2 năm"] * 6,
+        is_entry_level=[True] * 5 + [False] * 26 + [True] * 9 + [False] * 35,
+    )
+
+    rows = entry.one_year_rows(frame, cc.resamples(frame))
+    found = {r["group"]: (r["count"], r["n"]) for r in rows if r["scenario"] == "all"}
+
+    # BI has 29 such postings: too few for a row of its own, but still part of the total.
+    assert found == {ALL: (5, 60), "Data Analyst": (5, 31)}
+
+
 # --- The notes against the saved results --------------------------------------
 
 

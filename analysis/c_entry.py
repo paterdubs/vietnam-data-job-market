@@ -10,6 +10,7 @@ from analysis import c_common as cc
 from analysis import common
 from vnjobs import config
 
+ONE_YEAR = "1 năm"
 COMPONENTS = (
     ("experience_field", "entry_from_experience"),
     ("title", "entry_from_title"),
@@ -64,6 +65,15 @@ def role_rows(postings: pd.DataFrame, weights: np.ndarray) -> list[dict]:
                 }
             )
     return rows
+
+
+def one_year_rows(postings: pd.DataFrame, weights: np.ndarray) -> list[dict]:
+    """Newcomer share among the postings that ask for one year of experience.
+
+    The market-wide figure for such postings comes mostly from one source and every industry,
+    so it must not be read as the figure for Data/AI.
+    """
+    return role_rows(postings[postings.experience_band == ONE_YEAR], weights)
 
 
 def skill_rows(
@@ -133,6 +143,7 @@ def main() -> None:
     weights = cc.resamples(postings)
     common.write_csv(out / "c_entry_components.csv", component_rows(postings, weights))
     common.write_csv(out / "c_entry_by_role.csv", role_rows(postings, weights))
+    common.write_csv(out / "c_entry_one_year.csv", one_year_rows(postings, weights))
     common.write_csv(out / "c_entry_skills.csv", skill_rows(postings, skills, names, weights))
     print(f"wrote c_entry_* to {out}")
 

@@ -477,7 +477,7 @@ def test_the_export_command_uses_the_folders_of_the_run(
     monkeypatch.setattr(train, "default_model_dir", lambda: model_dir)
 
     assert cli.main(["export"]) == 0
-    assert "export: 44 files" in capsys.readouterr().out
+    assert f"export: {len(export.tables.published_files())} files" in capsys.readouterr().out
     assert (tmp_path / "published" / export.tables.MANIFEST_FILE).is_file()
 
 

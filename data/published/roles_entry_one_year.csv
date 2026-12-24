@@ -1,0 +1,4 @@
+group,count,n,share,wilson_low,wilson_high,company_low,company_high
+Tất cả Data/AI,22.0,152,0.144737,0.097565,0.209423,0.082192,0.214615
+Data Analyst,8.0,58,0.137931,0.071585,0.249259,0.056597,0.232627
+AI/ML Engineer,10.0,54,0.185185,0.103827,0.308359,0.084746,0.298289
