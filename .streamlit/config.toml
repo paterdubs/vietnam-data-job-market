@@ -1,0 +1,26 @@
+[browser]
+gatherUsageStats = false
+
+[client]
+# Visitors never see a traceback; details still go to the server log.
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+# One light look, so chart colours and contrast are the ones that were checked.
+# Fonts are the ones Streamlit ships, so nothing is fetched from another site.
+[theme]
+base = "light"
+primaryColor = "#1f4e9c"
+backgroundColor = "#fbfaf7"
+secondaryBackgroundColor = "#f1eee6"
+textColor = "#141311"
+linkColor = "#1f4e9c"
+borderColor = "#d3cdbf"
+font = "sans-serif"
+headingFont = "serif"
+headingFontSizes = ["1.85rem", "1.4rem", "1.2rem", "1.05rem"]
+headingFontWeights = [700, 700, 600, 600]
+baseRadius = "4px"
+paddingTop = "2.75rem"
+paddingBottom = "2rem"
+chartCategoricalColors = ["#1f5fbf", "#b04e16", "#0a7b5c"]
