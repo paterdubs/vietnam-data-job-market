@@ -1,0 +1,150 @@
+{"id": 121, "decision": "accepted", "role": "BI", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T11:58:47+07:00"}
+{"id": 373, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Database Administrator", "reviewed_at": "2026-12-24T11:59:02+07:00"}
+{"id": 824, "decision": "accepted", "role": "AI/ML Engineer", "blind": true, "first_choice": "AI/ML Engineer", "reviewed_at": "2026-12-24T11:59:05+07:00"}
+{"id": 1061, "decision": "accepted", "role": "AI/ML Engineer", "blind": true, "first_choice": "Data Scientist", "reviewed_at": "2026-12-24T11:59:16+07:00"}
+{"id": 1500, "decision": "accepted", "role": "Data Engineer", "blind": true, "first_choice": "Data Engineer", "reviewed_at": "2026-12-24T11:59:23+07:00"}
+{"id": 1511, "decision": "accepted", "role": "Data Analyst", "blind": true, "first_choice": "BI", "reviewed_at": "2026-12-24T11:59:31+07:00"}
+{"id": 1512, "decision": "accepted", "role": "Data Analyst", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T11:59:33+07:00"}
+{"id": 1692, "decision": "accepted", "role": "AI/ML Engineer", "blind": true, "first_choice": "AI/ML Engineer", "reviewed_at": "2026-12-24T11:59:38+07:00"}
+{"id": 1833, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "BI", "reviewed_at": "2026-12-24T11:59:48+07:00"}
+{"id": 2742, "decision": "accepted", "role": "Data Analyst", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T11:59:51+07:00"}
+{"id": 4527, "decision": "accepted", "role": "Data Engineer", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T11:59:58+07:00"}
+{"id": 4622, "decision": "accepted", "role": "AI/ML Engineer", "blind": true, "first_choice": "AI/ML Engineer", "reviewed_at": "2026-12-24T12:00:03+07:00"}
+{"id": 4638, "decision": "accepted", "role": "AI/ML Engineer", "blind": true, "first_choice": "AI/ML Engineer", "reviewed_at": "2026-12-24T12:00:05+07:00"}
+{"id": 4658, "decision": "accepted", "role": "Data Engineer", "blind": true, "first_choice": "AI/ML Engineer", "reviewed_at": "2026-12-24T12:00:09+07:00"}
+{"id": 4669, "decision": "accepted", "role": "AI/ML Engineer", "blind": true, "first_choice": "AI/ML Engineer", "reviewed_at": "2026-12-24T12:00:11+07:00"}
+{"id": 4696, "decision": "accepted", "role": "AI/ML Engineer", "blind": true, "first_choice": "AI/ML Engineer", "reviewed_at": "2026-12-24T12:00:13+07:00"}
+{"id": 4720, "decision": "accepted", "role": "AI/ML Engineer", "blind": true, "first_choice": "AI/ML Engineer", "reviewed_at": "2026-12-24T12:00:14+07:00"}
+{"id": 5454, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:00:18+07:00"}
+{"id": 5589, "decision": "accepted", "role": "Data Engineer", "blind": true, "first_choice": "Data Engineer", "reviewed_at": "2026-12-24T12:00:22+07:00"}
+{"id": 7131, "decision": "accepted", "role": "Data Analyst", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T12:00:24+07:00"}
+{"id": 7141, "decision": "accepted", "role": "BI", "blind": true, "first_choice": "BI", "reviewed_at": "2026-12-24T12:00:26+07:00"}
+{"id": 7178, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Data Scientist", "reviewed_at": "2026-12-24T12:00:33+07:00"}
+{"id": 7188, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T12:00:37+07:00"}
+{"id": 7977, "decision": "edited", "role": "Data Analyst", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T12:00:42+07:00"}
+{"id": 8831, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:00:47+07:00"}
+{"id": 8864, "decision": "accepted", "role": "Data Scientist", "blind": true, "first_choice": "Data Scientist", "reviewed_at": "2026-12-24T12:00:50+07:00"}
+{"id": 8899, "decision": "accepted", "role": "Data Scientist", "blind": true, "first_choice": "Data Scientist", "reviewed_at": "2026-12-24T12:00:55+07:00"}
+{"id": 8911, "decision": "accepted", "role": "Data Scientist", "blind": true, "first_choice": "Data Scientist", "reviewed_at": "2026-12-24T12:00:58+07:00"}
+{"id": 8915, "decision": "accepted", "role": "Data Scientist", "blind": true, "first_choice": "Data Scientist", "reviewed_at": "2026-12-24T12:01:01+07:00"}
+{"id": 8920, "decision": "accepted", "role": "Data Scientist", "blind": true, "first_choice": "Data Scientist", "reviewed_at": "2026-12-24T12:01:02+07:00"}
+{"id": 8990, "decision": "edited", "role": "BI", "blind": true, "first_choice": "BI", "reviewed_at": "2026-12-24T12:01:07+07:00"}
+{"id": 8997, "decision": "edited", "role": "BI", "blind": true, "first_choice": "BI", "reviewed_at": "2026-12-24T12:01:11+07:00"}
+{"id": 9007, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "BI", "reviewed_at": "2026-12-24T12:01:22+07:00"}
+{"id": 13248, "decision": "accepted", "role": "Data Analyst", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T12:01:28+07:00"}
+{"id": 13350, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:01:31+07:00"}
+{"id": 16387, "decision": "accepted", "role": "Data Engineer", "blind": true, "first_choice": "Data Scientist", "reviewed_at": "2026-12-24T12:01:36+07:00"}
+{"id": 16755, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:01:39+07:00"}
+{"id": 24233, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:01:41+07:00"}
+{"id": 27969, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:01:43+07:00"}
+{"id": 34813, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:01:44+07:00"}
+{"id": 37619, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:01:46+07:00"}
+{"id": 38767, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:01:47+07:00"}
+{"id": 40450, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:01:48+07:00"}
+{"id": 42364, "decision": "accepted", "role": "Data Analyst", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T12:01:50+07:00"}
+{"id": 43013, "decision": "accepted", "role": "Database Administrator", "blind": true, "first_choice": "Data Engineer", "reviewed_at": "2026-12-24T12:01:56+07:00"}
+{"id": 43220, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Data Engineer", "reviewed_at": "2026-12-24T12:02:01+07:00"}
+{"id": 44918, "decision": "accepted", "role": "Database Administrator", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:02:06+07:00"}
+{"id": 45761, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:02:08+07:00"}
+{"id": 46581, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:02:09+07:00"}
+{"id": 50227, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:02:11+07:00"}
+{"id": 52610, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:03:27+07:00"}
+{"id": 62667, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:03:28+07:00"}
+{"id": 63696, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:03:31+07:00"}
+{"id": 69312, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:03:32+07:00"}
+{"id": 87578, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:03:33+07:00"}
+{"id": 93192, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:03:35+07:00"}
+{"id": 96214, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:03:37+07:00"}
+{"id": 101335, "decision": "accepted", "role": "AI/ML Engineer", "blind": true, "first_choice": "AI/ML Engineer", "reviewed_at": "2026-12-24T12:03:39+07:00"}
+{"id": 116265, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:03:40+07:00"}
+{"id": 118215, "decision": "accepted", "role": "Database Administrator", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:03:45+07:00"}
+{"id": 120083, "decision": "accepted", "role": "Database Administrator", "blind": true, "first_choice": "Database Administrator", "reviewed_at": "2026-12-24T12:03:46+07:00"}
+{"id": 122545, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Database Administrator", "reviewed_at": "2026-12-24T12:03:49+07:00"}
+{"id": 133694, "decision": "accepted", "role": "Data Analyst", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T12:03:53+07:00"}
+{"id": 134367, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:03:54+07:00"}
+{"id": 137273, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:03:56+07:00"}
+{"id": 139844, "decision": "accepted", "role": "Data Analyst", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:03:58+07:00"}
+{"id": 151812, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:04:00+07:00"}
+{"id": 159986, "decision": "accepted", "role": "Data Analyst", "blind": true, "first_choice": "BI", "reviewed_at": "2026-12-24T12:04:04+07:00"}
+{"id": 161027, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:04:07+07:00"}
+{"id": 166377, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:04:08+07:00"}
+{"id": 169757, "decision": "accepted", "role": "BI", "blind": true, "first_choice": "BI", "reviewed_at": "2026-12-24T12:04:10+07:00"}
+{"id": 172432, "decision": "accepted", "role": "Data Engineer", "blind": true, "first_choice": "Data Engineer", "reviewed_at": "2026-12-24T12:04:15+07:00"}
+{"id": 174513, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:04:16+07:00"}
+{"id": 179482, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:04:17+07:00"}
+{"id": 187888, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:04:18+07:00"}
+{"id": 207082, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:04:19+07:00"}
+{"id": 209029, "decision": "accepted", "role": "BI", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:04:22+07:00"}
+{"id": 221309, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:04:25+07:00"}
+{"id": 232327, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:04:26+07:00"}
+{"id": 233852, "decision": "accepted", "role": "BI", "blind": true, "first_choice": "BI", "reviewed_at": "2026-12-24T12:04:27+07:00"}
+{"id": 258163, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:04:29+07:00"}
+{"id": 261025, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:04:31+07:00"}
+{"id": 265750, "decision": "accepted", "role": "Data Scientist", "blind": true, "first_choice": "Data Scientist", "reviewed_at": "2026-12-24T12:04:33+07:00"}
+{"id": 266843, "decision": "accepted", "role": "Data Analyst", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T12:04:38+07:00"}
+{"id": 274768, "decision": "accepted", "role": "Data Engineer", "blind": true, "first_choice": "Data Engineer", "reviewed_at": "2026-12-24T12:04:40+07:00"}
+{"id": 284765, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:04:42+07:00"}
+{"id": 285513, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:04:46+07:00"}
+{"id": 287530, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:04:48+07:00"}
+{"id": 311300, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:04:49+07:00"}
+{"id": 323863, "decision": "accepted", "role": "AI/ML Engineer", "blind": true, "first_choice": "AI/ML Engineer", "reviewed_at": "2026-12-24T12:04:52+07:00"}
+{"id": 344118, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:04:53+07:00"}
+{"id": 355428, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T12:04:59+07:00"}
+{"id": 360591, "decision": "accepted", "role": "Data Engineer", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T12:05:02+07:00"}
+{"id": 366505, "decision": "accepted", "role": "Data Scientist", "blind": true, "first_choice": "Data Scientist", "reviewed_at": "2026-12-24T12:05:05+07:00"}
+{"id": 368078, "decision": "accepted", "role": "BI", "blind": true, "first_choice": "BI", "reviewed_at": "2026-12-24T12:05:06+07:00"}
+{"id": 378136, "decision": "edited", "role": "Data Analyst", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T12:05:12+07:00"}
+{"id": 379575, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:05:14+07:00"}
+{"id": 379898, "decision": "accepted", "role": "Data Analyst", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T12:05:18+07:00"}
+{"id": 380447, "decision": "accepted", "role": "Data Analyst", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:05:22+07:00"}
+{"id": 384902, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:05:24+07:00"}
+{"id": 387216, "decision": "accepted", "role": "Data Analyst", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T12:05:26+07:00"}
+{"id": 388787, "decision": "edited", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:05:29+07:00"}
+{"id": 390227, "decision": "accepted", "role": "Database Administrator", "blind": true, "first_choice": "Database Administrator", "reviewed_at": "2026-12-24T12:05:30+07:00"}
+{"id": 405528, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T12:05:34+07:00"}
+{"id": 408971, "decision": "accepted", "role": "BI", "blind": true, "first_choice": "BI", "reviewed_at": "2026-12-24T12:05:37+07:00"}
+{"id": 411847, "decision": "accepted", "role": "BI", "blind": true, "first_choice": "BI", "reviewed_at": "2026-12-24T12:05:38+07:00"}
+{"id": 411848, "decision": "accepted", "role": "BI", "blind": true, "first_choice": "BI", "reviewed_at": "2026-12-24T12:05:38+07:00"}
+{"id": 417333, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:05:40+07:00"}
+{"id": 430401, "decision": "accepted", "role": "Data Engineer", "blind": true, "first_choice": "Data Engineer", "reviewed_at": "2026-12-24T12:05:42+07:00"}
+{"id": 440917, "decision": "edited", "role": "Data Analyst", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T12:05:46+07:00"}
+{"id": 447846, "decision": "accepted", "role": "Data Engineer", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T12:05:50+07:00"}
+{"id": 463402, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:05:52+07:00"}
+{"id": 480344, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:05:53+07:00"}
+{"id": 485251, "decision": "accepted", "role": "BI", "blind": true, "first_choice": "BI", "reviewed_at": "2026-12-24T12:05:54+07:00"}
+{"id": 493137, "decision": "accepted", "role": "AI/ML Engineer", "blind": true, "first_choice": "Data Engineer", "reviewed_at": "2026-12-24T12:05:59+07:00"}
+{"id": 504080, "decision": "accepted", "role": "Data Scientist", "blind": true, "first_choice": "Data Scientist", "reviewed_at": "2026-12-24T12:06:01+07:00"}
+{"id": 508279, "decision": "accepted", "role": "BI", "blind": true, "first_choice": "BI", "reviewed_at": "2026-12-24T12:06:02+07:00"}
+{"id": 530701, "decision": "accepted", "role": "AI/ML Engineer", "blind": true, "first_choice": "AI/ML Engineer", "reviewed_at": "2026-12-24T12:06:04+07:00"}
+{"id": 543027, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:06:06+07:00"}
+{"id": 543714, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:06:08+07:00"}
+{"id": 544081, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:06:09+07:00"}
+{"id": 545458, "decision": "accepted", "role": "AI/ML Engineer", "blind": true, "first_choice": "AI/ML Engineer", "reviewed_at": "2026-12-24T12:06:11+07:00"}
+{"id": 553478, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:06:12+07:00"}
+{"id": 554688, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:06:14+07:00"}
+{"id": 558736, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:06:16+07:00"}
+{"id": 563020, "decision": "accepted", "role": "Database Administrator", "blind": true, "first_choice": "Database Administrator", "reviewed_at": "2026-12-24T12:06:18+07:00"}
+{"id": 563025, "decision": "accepted", "role": "Database Administrator", "blind": true, "first_choice": "Database Administrator", "reviewed_at": "2026-12-24T12:06:19+07:00"}
+{"id": 563751, "decision": "accepted", "role": "Data Analyst", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:06:22+07:00"}
+{"id": 569895, "decision": "accepted", "role": "AI/ML Engineer", "blind": true, "first_choice": "AI/ML Engineer", "reviewed_at": "2026-12-24T12:06:24+07:00"}
+{"id": 572336, "decision": "edited", "role": "Data Analyst", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T12:06:27+07:00"}
+{"id": 575779, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:06:29+07:00"}
+{"id": 579087, "decision": "accepted", "role": "Data Analyst", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T12:06:31+07:00"}
+{"id": 584019, "decision": "accepted", "role": "Data Engineer", "blind": true, "first_choice": "Data Engineer", "reviewed_at": "2026-12-24T12:06:33+07:00"}
+{"id": 597874, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:06:34+07:00"}
+{"id": 600708, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:06:35+07:00"}
+{"id": 603403, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:06:36+07:00"}
+{"id": 603960, "decision": "accepted", "role": "Data Engineer", "blind": true, "first_choice": "Data Engineer", "reviewed_at": "2026-12-24T12:06:38+07:00"}
+{"id": 604019, "decision": "accepted", "role": "Database Administrator", "blind": true, "first_choice": "Data Engineer", "reviewed_at": "2026-12-24T12:06:42+07:00"}
+{"id": 604397, "decision": "accepted", "role": "Data Analyst", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:06:44+07:00"}
+{"id": 604603, "decision": "accepted", "role": "AI/ML Engineer", "blind": true, "first_choice": "AI/ML Engineer", "reviewed_at": "2026-12-24T12:06:47+07:00"}
+{"id": 604979, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:06:48+07:00"}
+{"id": 604991, "decision": "accepted", "role": "Data Engineer", "blind": true, "first_choice": "Data Engineer", "reviewed_at": "2026-12-24T12:06:51+07:00"}
+{"id": 605019, "decision": "accepted", "role": "Database Administrator", "blind": true, "first_choice": "Database Administrator", "reviewed_at": "2026-12-24T12:06:53+07:00"}
+{"id": 605062, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:06:55+07:00"}
+{"id": 605307, "decision": "accepted", "role": "AI/ML Engineer", "blind": true, "first_choice": "AI/ML Engineer", "reviewed_at": "2026-12-24T12:06:56+07:00"}
+{"id": 605643, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T12:07:02+07:00"}
+{"id": 605742, "decision": "accepted", "role": "AI/ML Engineer", "blind": true, "first_choice": "AI/ML Engineer", "reviewed_at": "2026-12-24T12:07:04+07:00"}
+{"id": 605915, "decision": "accepted", "role": "Data Analyst", "blind": true, "first_choice": "Data Analyst", "reviewed_at": "2026-12-24T12:07:06+07:00"}
+{"id": 606222, "decision": "accepted", "role": "Khác", "blind": true, "first_choice": "Khác", "reviewed_at": "2026-12-24T12:07:07+07:00"}
+{"id": 606523, "decision": "accepted", "role": "Data Engineer", "blind": true, "first_choice": "Data Engineer", "reviewed_at": "2026-12-24T12:07:09+07:00"}
