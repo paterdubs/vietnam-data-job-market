@@ -97,6 +97,8 @@ flowchart LR
 
 ## 4. Dữ liệu
 
+> Số trong mục này (trừ số kiểm soát) đo ở giai đoạn thăm dò, trước khi có bộ đọc và phân tích đầy đủ. Số cuối nằm trong `reports/results/`; các chỗ khác nhau được liệt kê ở `reports/number_audit.md`.
+
 | Nguồn | Nội dung | Giấy phép | Dùng để |
 |---|---|---|---|
 | [tinixai/vietnamese-job-descriptions](https://huggingface.co/datasets/tinixai/vietnamese-job-descriptions) | 606.878 tin, 14 cột, 2022–2026 | CC BY-NC 4.0 | Dữ liệu chính |
@@ -193,6 +195,8 @@ SHA-256: `tinix.parquet` là `4d5e11b5…f834`, `VietJobs.csv` là `85862b06…d
 Test dbt bắt buộc: khóa duy nhất, không NULL, khóa ngoại, giá trị cho phép, tổng trọng số tỉnh bằng 1, lương min ≤ max, và số kiểm soát.
 
 ## 7. Phân tích
+
+> Số trong mục này (trừ số kiểm soát) đo ở giai đoạn thăm dò, trước khi có bộ đọc và phân tích đầy đủ. Số cuối nằm trong `reports/results/`; các chỗ khác nhau được liệt kê ở `reports/number_audit.md`.
 
 **A. Dữ liệu có đáng tin không?**
 - A1. Cơ cấu nhóm nguồn theo năm.

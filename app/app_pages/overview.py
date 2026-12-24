@@ -186,7 +186,7 @@ def one_year() -> None:
     st.markdown(
         "Đổi cách đếm thì thứ tự giữa Data/AI và mọi ngành cũng đổi, nên bảng này không cho "
         "biết bên nào dễ vào hơn. **Khi tìm việc, đừng kết luận chỉ từ dòng “1 năm”:** xem tiêu "
-        "đề có ghi thực tập, fresher không và đọc phần yêu cầu."
+        "đề có ghi thực tập, fresher không, và luôn đọc phần yêu cầu vì tiêu đề chỉ giúp một phần."
     )
     st.markdown(
         "**Nguồn nhóm C, 2025–2026** (nơi có phần lớn tin Data/AI hai năm này): tỷ lệ thấp hơn "
