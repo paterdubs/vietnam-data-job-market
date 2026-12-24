@@ -1,0 +1,316 @@
+{
+  "seed": 20261224,
+  "scikit_learn": "1.10.0",
+  "data": {
+    "tech_rows": 8452,
+    "data_ai_rows": 753,
+    "data_ai_2025_2026_rows": 503,
+    "extra_rows": 20000,
+    "titles_stating_money": 366,
+    "titles_stating_money_share": 0.0433
+  },
+  "split": {
+    "rows": 8452,
+    "groups": 4338,
+    "largest_group": 154,
+    "train_rows": 6761,
+    "test_rows": 1691,
+    "test_share": 0.2001,
+    "train_rows_after_purge": 6223,
+    "near_copy_rows_across_groups": 1439,
+    "shared_between_train_and_test": {
+      "company_key": 0,
+      "content_md5": 0,
+      "title_with_salary": 0
+    }
+  },
+  "chosen": {
+    "form": {
+      "version": "form",
+      "family": "boosting",
+      "params": "max_leaf_nodes=15 learning_rate=0.05 max_iter=200 min_samples_leaf=30",
+      "year_mode": "none",
+      "training_data": "tech",
+      "n": 6761,
+      "mae": 6.2087,
+      "within_25pct": 0.4706,
+      "raw_interval_coverage": 0.7696,
+      "calibrated_median_width": 16.804,
+      "selected": true,
+      "log_offsets": [
+        -0.0264,
+        0.0264
+      ]
+    },
+    "full": {
+      "version": "full",
+      "family": "ridge",
+      "params": "alpha=10",
+      "year_mode": "feature",
+      "training_data": "tech+other",
+      "n": 6761,
+      "mae": 5.4194,
+      "within_25pct": 0.5402,
+      "raw_interval_coverage": null,
+      "calibrated_median_width": 14.3379,
+      "selected": true,
+      "log_offsets": [
+        -0.4399,
+        0.4959
+      ]
+    }
+  },
+  "best_baseline": "role_experience_median",
+  "test": {
+    "all_tech": {
+      "n": 1691,
+      "groups": 845,
+      "conclusive": true,
+      "form": {
+        "mae": 6.0245,
+        "mae_ci95": [
+          5.4324,
+          6.6469
+        ],
+        "within_25pct": 0.4926,
+        "coverage": 0.8054,
+        "coverage_ci95": [
+          0.7801,
+          0.8304
+        ],
+        "median_width": 17.0351,
+        "mae_improvement": 0.124,
+        "mae_improvement_ci95": [
+          0.0857,
+          0.1633
+        ]
+      },
+      "full": {
+        "mae": 4.9883,
+        "mae_ci95": [
+          4.4375,
+          5.5917
+        ],
+        "within_25pct": 0.5701,
+        "coverage": 0.819,
+        "coverage_ci95": [
+          0.7922,
+          0.8426
+        ],
+        "median_width": 14.3884,
+        "mae_improvement": 0.2746,
+        "mae_improvement_ci95": [
+          0.2331,
+          0.3114
+        ]
+      },
+      "overall_median": {
+        "mae": 7.5848,
+        "mae_ci95": [
+          6.7912,
+          8.4394
+        ],
+        "within_25pct": 0.3844
+      },
+      "role_experience_median": {
+        "mae": 6.877,
+        "mae_ci95": [
+          6.1094,
+          7.6987
+        ],
+        "within_25pct": 0.4305
+      }
+    },
+    "2025_2026": {
+      "n": 868,
+      "groups": 471,
+      "conclusive": true,
+      "form": {
+        "mae": 7.3397,
+        "mae_ci95": [
+          6.3359,
+          8.3544
+        ],
+        "within_25pct": 0.477,
+        "coverage": 0.765,
+        "coverage_ci95": [
+          0.7262,
+          0.804
+        ],
+        "median_width": 18.2665,
+        "mae_improvement": 0.1527,
+        "mae_improvement_ci95": [
+          0.1017,
+          0.2034
+        ]
+      },
+      "full": {
+        "mae": 5.9298,
+        "mae_ci95": [
+          4.9905,
+          6.9428
+        ],
+        "within_25pct": 0.5599,
+        "coverage": 0.7915,
+        "coverage_ci95": [
+          0.7515,
+          0.832
+        ],
+        "median_width": 16.1388,
+        "mae_improvement": 0.3154,
+        "mae_improvement_ci95": [
+          0.2634,
+          0.3623
+        ]
+      },
+      "overall_median": {
+        "mae": 9.3854,
+        "mae_ci95": [
+          8.0246,
+          10.7882
+        ],
+        "within_25pct": 0.3629
+      },
+      "role_experience_median": {
+        "mae": 8.662,
+        "mae_ci95": [
+          7.3468,
+          10.0299
+        ],
+        "within_25pct": 0.3848
+      }
+    },
+    "data_ai": {
+      "n": 134,
+      "groups": 90,
+      "conclusive": true,
+      "form": {
+        "mae": 6.9728,
+        "mae_ci95": [
+          5.1888,
+          8.7705
+        ],
+        "within_25pct": 0.5299,
+        "coverage": 0.791,
+        "coverage_ci95": [
+          0.7133,
+          0.8655
+        ],
+        "median_width": 23.945,
+        "mae_improvement": 0.1591,
+        "mae_improvement_ci95": [
+          -0.0117,
+          0.287
+        ]
+      },
+      "full": {
+        "mae": 6.4526,
+        "mae_ci95": [
+          4.7715,
+          8.1426
+        ],
+        "within_25pct": 0.5224,
+        "coverage": 0.7836,
+        "coverage_ci95": [
+          0.6937,
+          0.8686
+        ],
+        "median_width": 17.865,
+        "mae_improvement": 0.2218,
+        "mae_improvement_ci95": [
+          0.0301,
+          0.3648
+        ]
+      },
+      "overall_median": {
+        "mae": 9.1376,
+        "mae_ci95": [
+          6.3812,
+          12.1556
+        ],
+        "within_25pct": 0.306
+      },
+      "role_experience_median": {
+        "mae": 8.2922,
+        "mae_ci95": [
+          5.9907,
+          10.6861
+        ],
+        "within_25pct": 0.4104
+      }
+    },
+    "data_ai_2025_2026": {
+      "n": 95,
+      "groups": 64,
+      "conclusive": true,
+      "form": {
+        "mae": 7.7968,
+        "mae_ci95": [
+          5.4096,
+          10.147
+        ],
+        "within_25pct": 0.5158,
+        "coverage": 0.7895,
+        "coverage_ci95": [
+          0.6891,
+          0.8874
+        ],
+        "median_width": 25.6451,
+        "mae_improvement": 0.1949,
+        "mae_improvement_ci95": [
+          -0.0015,
+          0.3296
+        ]
+      },
+      "full": {
+        "mae": 7.2565,
+        "mae_ci95": [
+          5.0022,
+          9.6088
+        ],
+        "within_25pct": 0.5263,
+        "coverage": 0.7895,
+        "coverage_ci95": [
+          0.687,
+          0.8804
+        ],
+        "median_width": 18.842,
+        "mae_improvement": 0.2507,
+        "mae_improvement_ci95": [
+          0.027,
+          0.3993
+        ]
+      },
+      "overall_median": {
+        "mae": 10.6103,
+        "mae_ci95": [
+          6.9461,
+          14.1821
+        ],
+        "within_25pct": 0.2947
+      },
+      "role_experience_median": {
+        "mae": 9.6846,
+        "mae_ci95": [
+          6.677,
+          12.5654
+        ],
+        "within_25pct": 0.3789
+      }
+    }
+  },
+  "web_gate": {
+    "version": "form",
+    "required_improvement": 0.1,
+    "improvement": 0.124,
+    "improvement_passed": true,
+    "required_coverage": [
+      0.75,
+      0.85
+    ],
+    "coverage": 0.8054,
+    "coverage_passed": true,
+    "passed": true
+  },
+  "model_file_bytes": 352414
+}

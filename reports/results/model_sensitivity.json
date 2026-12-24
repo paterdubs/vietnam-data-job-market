@@ -1,0 +1,66 @@
+{
+  "low_salary_rows": 4,
+  "wide_range_rows": 13,
+  "train_rows_removed": 15,
+  "test_rows_removed": 2,
+  "best_baseline": "role_experience_median",
+  "test": {
+    "n": 1689,
+    "groups": 843,
+    "conclusive": true,
+    "form": {
+      "mae": 6.0519,
+      "mae_ci95": [
+        5.4464,
+        6.7105
+      ],
+      "within_25pct": 0.4843,
+      "coverage": 0.8034,
+      "coverage_ci95": [
+        0.7778,
+        0.8294
+      ],
+      "median_width": 17.0508,
+      "mae_improvement": 0.1193,
+      "mae_improvement_ci95": [
+        0.0782,
+        0.1585
+      ]
+    },
+    "full": {
+      "mae": 4.9747,
+      "mae_ci95": [
+        4.4222,
+        5.5961
+      ],
+      "within_25pct": 0.5702,
+      "coverage": 0.8224,
+      "coverage_ci95": [
+        0.797,
+        0.8479
+      ],
+      "median_width": 14.512,
+      "mae_improvement": 0.276,
+      "mae_improvement_ci95": [
+        0.234,
+        0.3149
+      ]
+    },
+    "overall_median": {
+      "mae": 7.578,
+      "mae_ci95": [
+        6.7605,
+        8.4525
+      ],
+      "within_25pct": 0.3848
+    },
+    "role_experience_median": {
+      "mae": 6.8715,
+      "mae_ci95": [
+        6.0966,
+        7.6932
+      ],
+      "within_25pct": 0.4298
+    }
+  }
+}

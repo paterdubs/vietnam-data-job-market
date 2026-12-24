@@ -27,6 +27,16 @@ HANDLERS["build"] = build.run
 HANDLERS["check"] = check.run
 
 
+def _train() -> None:
+    # Imported here so that the other commands do not wait for scikit-learn.
+    from vnjobs.salary_model import train
+
+    train.run()
+
+
+HANDLERS["train"] = _train
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="vnjobs", description="Vietnam data and AI job market pipeline."
