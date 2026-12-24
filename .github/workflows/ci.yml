@@ -1,0 +1,109 @@
+name: CI
+
+# Everything runs on the made-up fixture and the published aggregates: no real data is
+# downloaded and no secret is used.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  DBT_SEND_ANONYMOUS_USAGE_STATS: "false"
+
+# A newer push makes the older run pointless.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Lint, committed data, dbt build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      # The fixture is written here, never into the folders of the real data.
+      VNJOBS_RAW_DIR: data/work/ci/raw
+      VNJOBS_INTERIM_DIR: data/work/ci/interim
+      VNJOBS_DB: data/work/ci/warehouse.duckdb
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.12.6"
+          python-version: "3.12"
+          enable-cache: true
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - name: Nothing private is committed under data/
+        run: uv run python scripts/ci.py data
+      - name: dbt build on the fixture
+        run: uv run python scripts/ci.py warehouse
+
+  tests:
+    name: Tests (${{ matrix.group }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        # The groups are defined in scripts/ci.py.
+        group: [model-app, warehouse, rest]
+    env:
+      GROUP: ${{ matrix.group }}
+      COVERAGE_FILE: .coverage.${{ matrix.group }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.12.6"
+          python-version: "3.12"
+          enable-cache: true
+      - run: uv sync --locked
+      - name: pytest
+        run: |
+          uv run python scripts/ci.py test-files "$GROUP" > test-files.txt
+          mapfile -t files < test-files.txt
+          uv run pytest "${files[@]}" --cov=vnjobs --cov-report= --junitxml=junit.xml --durations=10
+      - name: No test was skipped
+        run: uv run python scripts/ci.py no-skips junit.xml
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: coverage-${{ matrix.group }}
+          path: .coverage.${{ matrix.group }}
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 1
+
+  coverage:
+    name: Coverage of src/vnjobs
+    needs: tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.12.6"
+          python-version: "3.12"
+          enable-cache: true
+      - run: uv sync --locked
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: coverage-*
+          merge-multiple: true
+      - name: At least 85% over all groups together
+        run: |
+          # Naming the package makes modules that no test imported count as not covered.
+          printf '[run]\nsource_pkgs = vnjobs\n' > coveragerc
+          uv run coverage combine --rcfile=coveragerc
+          uv run coverage report --rcfile=coveragerc --show-missing --fail-under=85
