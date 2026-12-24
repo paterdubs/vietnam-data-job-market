@@ -41,6 +41,13 @@ def _require_raw_file() -> None:
         raise VnjobsError(f"{raw_file} is missing, run `vnjobs ingest` first")
 
 
+def _require_inflation_file() -> None:
+    # The marts need it on data of real size; without this the build fails only at its end.
+    cpi_file = config.raw_dir() / config.CPI_FILENAME
+    if not cpi_file.is_file():
+        raise VnjobsError(f"{cpi_file} is missing, run `vnjobs ingest` first")
+
+
 def _dbt_command(selection: list[str], variables: Mapping | None) -> list[str]:
     project = str(config.DBT_DIR)
     command = [sys.executable, "-m", "dbt.cli.main", "--no-use-colors", "build"]
@@ -87,6 +94,8 @@ def run(dbt_variables: Mapping | None = None) -> None:
     """Build the warehouse. ``dbt_variables`` overrides project variables for other data."""
     _require_dbt()
     _require_raw_file()
+    if dbt_variables is None:  # the project's own variables, so the real data
+        _require_inflation_file()
     config.interim_dir().mkdir(parents=True, exist_ok=True)
     _run_dbt("staging", ["--exclude", *MARTS_SELECTION], dbt_variables)
     enrich.run()
