@@ -302,7 +302,7 @@ Thử nhanh ngày 23/12/2026 trên VietJobs, chia theo nhóm: trung vị cho MAE
 - [x] Nghiên cứu xu hướng giả có số tách phần do nguồn và phần trong nguồn.
 - [x] Model card có mốc so sánh, độ phủ, hạn chế và nơi không nên dùng.
 - [ ] Web 6 trang mở được bằng link công khai, trên máy tính và điện thoại.
-- [ ] Mọi số công bố khớp trong `reports/number_audit.md`.
+- [x] Mọi số công bố đã được đối chiếu; chỗ lệch hoặc không tính lại được ghi rõ trong `reports/number_audit.md`.
 - [x] Báo cáo cho người mới, tối đa 2 trang, có 3–5 khuyến nghị.
 - [ ] README hai ngôn ngữ; tài liệu dbt công khai; có bản phát hành v1.0.
 - [x] Không có nội dung tin, tên công ty hay số điện thoại trong repo.

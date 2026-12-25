@@ -94,6 +94,7 @@ uv run python reports/audit/run_all.py
 
 ## 6. Cuộc kiểm này không bao phủ
 
+- **README.** Số trong hai bản README được so với các báo cáo và tệp kết quả, không được tính lại riêng từ dữ liệu gốc.
 - **Lỗi của bộ trích xuất.** Cả số công bố lẫn số tính lại đều dùng chung kết quả đọc lương, vị trí, tỉnh, kinh nghiệm và kỹ năng. Đọc sai ở đó thì hai bên sai giống nhau.
 - **Nhóm nguồn A, B, C có đúng là nguồn thật không.** Chỉ kiểm rằng quy tắc được áp đúng.
 - **Chất lượng nhãn** và kết quả trên tập kiểm tra.
